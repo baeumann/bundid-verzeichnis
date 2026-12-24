@@ -41,6 +41,11 @@ jobs:
           python -m pip install -r requirements-build.txt
           if [ "${{ runner.os }}" = "Linux" ]; then sudo apt-get update && sudo apt-get install -y patchelf; fi
 
+      - name: Get nyx (nyx.py and build.py, as nyx.lock says)
+        run: python tools/get_nyx.py
+        env:
+          NYX_TOKEN: ${{ secrets.NYX_TOKEN }}     # only needed while the nyx repository is private
+
       - name: Choose the certificate
         shell: bash
         env:
@@ -57,7 +62,7 @@ jobs:
 
       - name: Build
         shell: bash
-        run: python build.py bundid.nyx --name bundid-verzeichnis --lto $CERTIFICATE_ARGUMENTS
+        run: python build.py --name bundid-verzeichnis --lto $CERTIFICATE_ARGUMENTS
 
       - uses: actions/upload-artifact@v5
         with:

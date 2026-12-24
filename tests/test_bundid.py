@@ -13,6 +13,10 @@ import data_check
 
 NYX_FILE = os.path.join(ROOT, "bundid.nyx")
 
+# nyx.py is not kept in this repository: fetch it as nyx.lock says (unless a built program is tested)
+if not os.environ.get("NYX_RUN") and not os.path.exists(os.path.join(ROOT, "nyx.py")):
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "get_nyx.py")], check=True)
+
 
 def free_port():
     with socket.socket() as s:
@@ -89,7 +93,7 @@ def load_text_table():
 
 
 PAGES = ["/", "/verzeichnis", "/start", "/land", "/land/HH", "/thema/family", "/thema/work", "/thema/education",
-         "/thema/housing", "/thema/mobility", "/thema/documents", "/thema/business", "/e/i-kfz", "/about"]
+         "/thema/housing", "/thema/mobility", "/thema/documents", "/thema/business", "/e/i-kfz", "/about", "/staedte", "/staedte/essen", "/staedte/bonn"]
 
 
 class DataTests(unittest.TestCase):
@@ -328,6 +332,64 @@ class ServerTests(unittest.TestCase):
         self.assertTrue(secondary)
         _, _, body = self.get("/e/" + secondary[0]["id"] + "?lang=en")
         self.assertRegex(body.lower(), r"secondary|not (yet )?confirmed|unconfirmed|not directly")
+
+    # --- city ratings --------------------------------------------------------------------------------------------
+    def expected_ratings(self):
+        block = self.data["city_ratings"]
+        rows = []
+        for city in block["cities"]:
+            states = [item["status"] for item in city["items"].values()]
+            done = sum(1 for state in states if state != "unchecked")
+            verified = states.count("verified")
+            rows.append((city["id"], verified, done, round(100 * verified / done) if done >= block["min_checks"] else None))
+        return rows
+
+    def test_city_api_matches_the_rules(self):
+        body = json.loads(self.get("/api/cities")[2])
+        by_id = {c["id"]: c for c in body["cities"]}
+        self.assertEqual(sorted(by_id), sorted(c["id"] for c in self.data["city_ratings"]["cities"]))
+        for city_id, verified, done, score in self.expected_ratings():
+            city = by_id[city_id]
+            self.assertEqual((city["confirmed"], city["checks_completed"], city["score"]), (verified, done, score), city_id)
+            self.assertEqual(city["band"] == "none", score is None)
+        ranked = [c for c in body["cities"] if c["score"] is not None]
+        self.assertEqual([c["rank"] for c in ranked], list(range(1, len(ranked) + 1)))
+        self.assertEqual([c["score"] for c in ranked], sorted((c["score"] for c in ranked), reverse=True))
+        self.assertTrue(all(c["rank"] is None for c in body["cities"] if c["score"] is None))
+
+    def test_unrated_cities_get_no_number(self):
+        _, _, body = self.get("/staedte?lang=en")
+        unrated = [row for row in self.expected_ratings() if row[3] is None]
+        self.assertTrue(unrated)
+        _, _, detail = self.get("/staedte/" + unrated[0][0] + "?lang=en")
+        self.assertIn("Too few checks", detail)
+        self.assertNotIn("<meter", detail)
+
+    def test_every_confirmed_item_links_its_evidence(self):
+        for city in self.data["city_ratings"]["cities"]:
+            _, _, body = self.get("/staedte/" + city["id"] + "?lang=en")
+            body = body.replace("&amp;", "&")
+            for key, item in city["items"].items():
+                if item["status"] in ("verified", "online"):
+                    self.assertIn('href="%s"' % item["url"], body, (city["id"], key))
+            self.assertIn("not a credit score", body)
+
+    def test_the_header_is_the_same_on_every_page(self):
+        def header_of(path):
+            body = self.get(path + ("&" if "?" in path else "?") + "lang=en")[2]
+            part = re.search(r'<header class="top".*?</header>', body, re.S).group(0)
+            part = re.sub(r'\s*class="(on)?"', "", part)                    # the active item is the one thing that may differ
+            return re.sub(r'href="[^"]*lang=[^"]*"', 'href="LANGUAGE"', part)   # the language links point at the current page
+        base = header_of("/")
+        for path in PAGES:
+            self.assertEqual(header_of(path), base, path)
+
+    def test_active_nav_item_does_not_change_the_layout(self):
+        css = self.get(re.search(r'href="(/assets/app\.css[^"]*)"', self.get("/")[2]).group(1))[2]
+        active = re.search(r"\.top nav a\.on \{([^}]*)\}", css).group(1)
+        self.assertNotIn("font-weight", active)       # a bolder active item is wider and moves its neighbours
+        self.assertNotIn("padding", active)
+        self.assertIn("scrollbar-gutter: stable", css)
 
     def test_stylesheet_is_cached_for_a_year(self):
         _, _, body = self.get("/verzeichnis")

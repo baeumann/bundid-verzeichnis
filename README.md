@@ -5,7 +5,9 @@ online services and portals where you can log in with **BundID**, grouped by wha
 work, studying, housing, cars, documents, business, and "my city / my state".
 
 It is a single [nyx](https://github.com/baeumann/nyx) app: one file (`bundid.nyx`), Python standard library only, no
-JavaScript, no database, no tracker. It can run with `python nyx.py` or be built into one native program.
+JavaScript, no tracker. The framework itself is not copied into this repository: `tools/get_nyx.py` downloads `nyx.py`
+and `build.py` from the nyx repository (see "Run it"). The app can run with `python nyx.py` or be built into one
+native program.
 
 > Deutsche Fassung: [weiter unten](#deutsch).
 
@@ -33,10 +35,26 @@ Contributions that add verified entries are the best way to improve this. See "A
 
 Python 3.9 or newer, nothing to install:
 
-    python nyx.py bundid.nyx --no-tls                 # http://127.0.0.1:8000
+    python tools/get_nyx.py                           # once: fetches nyx.py and build.py from the nyx repository
+    python nyx.py --no-tls                            # http://127.0.0.1:8000 (the only .nyx file here is the app)
 
 Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `--no-tls`. All options of nyx work
 (`--host`, `--workers`, `--log`, ...), see the nyx README.
+
+### Where nyx comes from
+
+`nyx.lock` names the nyx repository and the version this app runs on (`repo`, `ref`, `min_version`). `nyx.py` and
+`build.py` are downloaded next to `bundid.nyx` and are ignored by git, so a fix in nyx reaches this app by running
+`python tools/get_nyx.py --force`, not by copying files.
+
+    python tools/get_nyx.py --force                   # download again (update)
+    python tools/get_nyx.py --pin                     # pin ref to its commit and write a hash per file into nyx.lock
+    python tools/get_nyx.py --check                   # are the files there, and do they match the pins? (no network)
+
+`ref = main` follows the nyx repository; after `--pin` the lock names one commit and a changed file is refused. The
+download uses only the standard library. If the nyx repository is private, set `NYX_TOKEN` to a token that can read
+it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.2.0 or newer, so publish nyx 3.2.0
+before the first download.
 
 ## What is in the app
 
@@ -47,9 +65,10 @@ Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `-
 | `/land`, `/land/<code>` | All 16 states, and what exists in one state |
 | `/start` | How to get a BundID in five steps, trust levels, safety note |
 | `/verzeichnis` | Search and filters (area, level, state, usage), paging |
+| `/staedte`, `/staedte/<id>` | City ranking by confirmed BundID coverage, and the ten checks of one city with the evidence |
 | `/e/<id>` | One entry with source and check date |
 | `/about` | Method, limits, privacy |
-| `/api/services`, `/api/services/<id>`, `/api/lifeevents`, `/api/meta` | JSON, open CORS |
+| `/api/services`, `/api/services/<id>`, `/api/lifeevents`, `/api/cities`, `/api/meta` | JSON, open CORS |
 | `/health`, `/metrics` | Health and runtime metrics from nyx |
 
 Language: `?lang=de` or `?lang=en` (kept in a cookie), otherwise the browser's `Accept-Language`, otherwise German.
@@ -62,6 +81,27 @@ JSON API example:
 
 Filters: `q` (all words must match, German or English), `category`, `level` (`federal`, `state`, `municipal`),
 `region` (`DE` or a state code), `usage` (`login`, `mailbox`).
+
+## City ratings
+
+`/staedte` ranks cities by how many of **ten everyday services** we could confirm as "online, and the login accepts
+BundID": register or change residence, residence certificate, housing benefit, vehicle registration, day-care place,
+civil-status certificates, trade registration, resident parking permit, dog tax, notice of marriage.
+
+- Each check has one of four results: *confirmed* (a page of the city shows the online application and names BundID, or
+  the city's portal states that it uses BundID only), *online, BundID not shown*, *not found*, or *could not be
+  checked* (the page was not reachable for us).
+- **Score = confirmed / checks that could be completed**, in percent. Checks we could not make count neither for nor
+  against a city. A city needs at least 6 completed checks to be rated; the others are listed as "not rated yet",
+  because a number for them would mostly show which web pages were reachable.
+- It is not an official verdict, not a credit score, and says nothing about the quality or speed of an administration.
+  "Not found" means no evidence in our check, not that the service does not exist.
+- Current state (2026-12-24): 9 cities researched (Berlin, Hamburg, Köln, Bonn, Essen, Neuss, München, Nürnberg,
+  Schwerin), **5 rated** and 4 not rated yet (Bonn, Hamburg, Neuss, Schwerin). Several city portals could not be read
+  by the research tool, so the ranking is indicative. Adding evidence for the unchecked cells is the best way to improve it.
+- The data is in `data/services.json` under `city_ratings`; every confirmed or online cell carries the URL it rests on.
+  To add or change a check, edit that cell (status `verified`, `online`, `notfound`, `unchecked`, plus `url`), then run
+  the data check, `tools/embed_data.py` and the tests.
 
 ## Performance and privacy
 
@@ -86,9 +126,12 @@ Filters: `q` (all words must match, German or English), `category`, `level` (`fe
 
 ## Build one native program
 
+    python tools/get_nyx.py                           # if not done yet
     pip install -r requirements-build.txt             # nuitka, zstandard (and a C compiler)
-    python build.py bundid.nyx --self-signed localhost --name bundid-verzeichnis
+    python build.py --self-signed localhost --name bundid-verzeichnis
     ./dist/bundid-verzeichnis --port 8443
+
+There is no file name to give: the folder has one app, and `build.py` builds the only `.nyx` file in it.
 
 `build.py` checks the app, compiles every page ahead of time, embeds app and certificate, starts the result once and
 tests it. For your own certificate use `--certificate server.pem --private-key server.key`. The GitHub workflow
@@ -132,6 +175,7 @@ The data is inside `bundid.nyx`, so the program needs no data folder.
 
 ## Tests
 
+    python tests/test_get_nyx.py                      # the nyx download tool (no network needed)
     python tests/test_bundid.py                       # starts the real server on a free port
     NYX_AOT_SELFTEST=1 python tests/test_bundid.py    # same, with pages compiled ahead of time
     NYX_RUN="./dist/bundid-verzeichnis" python tests/test_bundid.py    # test a built program
@@ -162,6 +206,8 @@ betrieben. Nicht aufgenommen wurden Angebote, deren BundID-Anbindung nicht beleg
 DRV-Kundenportal, Digitale Rentenübersicht, Bremen, Schleswig-Holstein, hochschulstart.de). Nicht untersucht wurden
 BAMF, Auswärtiges Amt, Zoll, BZSt, Wehrdienst, Ausländerbehörden und alle Städte und Kreise außer den aufgeführten.
 
-Starten: `python nyx.py bundid.nyx --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
+Starten: `python tools/get_nyx.py` (lädt nyx aus dem nyx-Repository, siehe `nyx.lock`), dann `python nyx.py --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
 `python tools/data_check.py`, `python tools/embed_data.py` und `python tests/test_bundid.py` ausführen (siehe oben).
-Native Programmdatei: `python build.py bundid.nyx --self-signed localhost`.
+Native Programmdatei: `python build.py --self-signed localhost` (ohne Dateinamen, der Ordner hat genau eine App).
+
+**Städte-Wertung:** `/staedte` zählt bei zehn Alltagsleistungen, wie viele wir als „online mit BundID-Anmeldung“ belegen konnten (bestätigt geteilt durch die abgeschlossenen Prüfungen). Das ist kein amtliches Urteil und keine Schufa-Note; „nicht gefunden“ heißt nicht „gibt es nicht“. Städte mit weniger als 6 abgeschlossenen Prüfungen werden nicht bewertet.

@@ -27,6 +27,9 @@ def block(data):
         parts.append('"%s":%s' % (key, line(data[key])))
     parts.append('"featured":%s' % line(data["featured"]))
     parts.append('"lifeevents":[\n' + ",\n".join(line(e) for e in data["lifeevents"]) + "\n]")
+    rating = data["city_ratings"]
+    parts.append('"city_ratings":{"min_checks":%s,"checklist":%s,"cities":[\n%s\n]}' % (
+        line(rating["min_checks"]), line(rating["checklist"]), ",\n".join(line(c) for c in rating["cities"])))
     parts.append('"not_included":%s' % line(data["not_included"]))
     parts.append('"not_researched":%s' % line(data["not_researched"]))
     parts.append('"services":[\n' + ",\n".join(line(s) for s in data["services"]) + "\n]}")

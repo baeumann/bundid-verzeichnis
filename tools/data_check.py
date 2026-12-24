@@ -132,8 +132,65 @@ def check(data):
         if "<" in text or ">" in text or TRIPLE in text:
             problems.append(name + ": the characters < and > and a triple quote are not allowed")
 
+    problems += check_city_ratings(data, ids)
     if not data.get("services"):
         problems.append("no services")
+    return problems
+
+
+CITY_STATUS = {"verified", "online", "notfound", "unchecked"}
+
+
+def check_city_ratings(data, ids):
+    """The per-city checklist: every city has one status for each of the checklist services."""
+    problems = []
+    block = data.get("city_ratings")
+    if not block:
+        return ["city_ratings is missing"]
+    if not isinstance(block.get("min_checks"), int) or not 1 <= block["min_checks"] <= len(block.get("checklist", [])):
+        problems.append("city_ratings.min_checks must be a number between 1 and the length of the checklist")
+    keys = []
+    for item in block.get("checklist", []):
+        keys.append(item.get("id"))
+        for lang in ("de", "en"):
+            if not isinstance(item.get("name"), dict) or not str(item["name"].get(lang, "")).strip():
+                problems.append("city_ratings.checklist.%s: needs de and en name" % item.get("id"))
+                break
+    if len(set(keys)) != len(keys) or not keys:
+        problems.append("city_ratings.checklist: ids must be unique")
+    seen = set()
+    for city in block.get("cities", []):
+        name = "city_ratings.%s" % city.get("id")
+        if not re.fullmatch(r"[a-z0-9-]+", str(city.get("id", ""))) or city["id"] in seen:
+            problems.append(name + ": id must be a unique slug")
+        seen.add(city.get("id"))
+        if not isinstance(city.get("name"), dict) or set(city["name"]) != {"de", "en"}:
+            problems.append(name + ": needs de and en name")
+        if city.get("region") not in data.get("regions", {}) or city.get("region") == "DE":
+            problems.append(name + ": region must be a state code")
+        if city.get("portal") not in ids:
+            problems.append(name + ": portal must be the id of a service entry")
+        try:
+            datetime.date.fromisoformat(city.get("checked", ""))
+        except ValueError:
+            problems.append(name + ": checked must be a date like 2026-12-24")
+        items = city.get("items", {})
+        if sorted(items) != sorted(keys):
+            problems.append(name + ": items must have exactly the checklist keys")
+        for key, item in items.items():
+            where = "%s.%s" % (name, key)
+            if item.get("status") not in CITY_STATUS:
+                problems.append(where + ": unknown status")
+            for field in ("url", "login_url"):
+                if field in item and not web_address(item[field]):
+                    problems.append("%s: %s must be an https address" % (where, field))
+            if item.get("status") in ("verified", "online") and "url" not in item:
+                problems.append(where + ": a verified or online item needs the url of the page it rests on")
+            if item.get("status") in ("notfound", "unchecked") and "login_url" in item:
+                problems.append(where + ": login_url only belongs to verified items")
+    text = json.dumps(block, ensure_ascii=False)
+    if "<" in text or ">" in text or TRIPLE in text:
+        problems.append("city_ratings: the characters < and > and a triple quote are not allowed")
     return problems
 
 

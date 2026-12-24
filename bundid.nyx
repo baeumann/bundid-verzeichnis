@@ -42,6 +42,17 @@
         {"id":"documents","icon":"📄","hue":"teal","title":{"de":"Dokumente & Bescheinigungen","en":"Documents & certificates"},"lead":{"de":"Führungszeugnis digital erhalten und Verlorenes im digitalen Fundbüro suchen.","en":"Receive a certificate of good conduct digitally and search the digital lost property office."},"services":["fuehrungszeugnis","verlustsache"],"tips":[{"de":"Das digitale Führungszeugnis kommt als PDF in Ihr BundID-Postfach. Die Papierform bleibt weiter möglich.","en":"The digital certificate of good conduct arrives as a PDF in your BundID mailbox. The paper version remains available.","source":"https://www.berliner-zeitung.de/article/10456617"}]},
         {"id":"business","icon":"🏢","hue":"slate","title":{"de":"Selbstständig & Unternehmen","en":"Self-employed & business"},"lead":{"de":"Gewerbe und Förderanträge: Unternehmen nutzen meist Mein Unternehmenskonto, manche Portale nehmen auch die BundID.","en":"Trade registration and funding: businesses mostly use Mein Unternehmenskonto, some portals also accept BundID."},"services":["nrw-wsp","thueringen-foerderportal"],"tips":[{"de":"Das Wirtschafts-Service-Portal NRW erlaubt die Anmeldung mit BundID oder mit Mein Unternehmenskonto. Niedersachsen beschreibt Mein Unternehmenskonto als Anmeldung für Organisationen und Einzelunternehmer.","en":"The business service portal NRW allows login with BundID or Mein Unternehmenskonto. Lower Saxony describes Mein Unternehmenskonto as the login for organisations and sole traders.","source":"https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index"}]}
         ],
+        "city_ratings":{"min_checks":6,"checklist":[{"id":"anmeldung","name":{"de":"Wohnsitz an- und ummelden","en":"Register or change your residence"}},{"id":"meldebescheinigung","name":{"de":"Meldebescheinigung oder Melderegisterauskunft","en":"Residence certificate or register extract"}},{"id":"wohngeld","name":{"de":"Wohngeld beantragen","en":"Apply for housing benefit"}},{"id":"kfz","name":{"de":"Fahrzeug online zulassen","en":"Register a vehicle online"}},{"id":"kita","name":{"de":"Kita-Platz anmelden","en":"Register for a day-care place"}},{"id":"urkunden","name":{"de":"Personenstandsurkunden bestellen","en":"Order civil-status certificates"}},{"id":"gewerbe","name":{"de":"Gewerbe anmelden","en":"Register a business"}},{"id":"parkausweis","name":{"de":"Bewohnerparkausweis beantragen","en":"Apply for a resident parking permit"}},{"id":"hundesteuer","name":{"de":"Hund anmelden (Hundesteuer)","en":"Register a dog (dog tax)"}},{"id":"eheschliessung","name":{"de":"Eheschließung anmelden","en":"Give notice of marriage"}}],"cities":[
+        {"id":"berlin","name":{"de":"Berlin","en":"Berlin"},"region":"BE","portal":"berlin","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://service.berlin.de/online/wohnsitz-anmelden/"},"meldebescheinigung":{"status":"online","url":"https://service.berlin.de/dienstleistung/120702/"},"wohngeld":{"status":"online","url":"https://service.berlin.de/dienstleistung/120656/"},"kfz":{"status":"verified","url":"https://www.berlin.de/labo/mobilitaet/kfz-zulassung/"},"kita":{"status":"unchecked"},"urkunden":{"status":"online","url":"https://service.berlin.de/online-erledigen/"},"gewerbe":{"status":"unchecked"},"parkausweis":{"status":"online","url":"https://service.berlin.de/dienstleistung/121721/"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"hamburg","name":{"de":"Hamburg","en":"Hamburg"},"region":"HH","portal":"hamburg-servicekonto","checked":"2026-12-24","items":{"anmeldung":{"status":"unchecked"},"meldebescheinigung":{"status":"unchecked"},"wohngeld":{"status":"verified","url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362"},"kfz":{"status":"unchecked"},"kita":{"status":"unchecked"},"urkunden":{"status":"unchecked"},"gewerbe":{"status":"unchecked"},"parkausweis":{"status":"notfound"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"koeln","name":{"de":"Köln","en":"Cologne"},"region":"NW","portal":"koeln","checked":"2026-12-24","items":{"anmeldung":{"status":"online","url":"https://www.stadt-koeln.de/service/produkte/00415/index.html"},"meldebescheinigung":{"status":"notfound"},"wohngeld":{"status":"unchecked"},"kfz":{"status":"verified","url":"https://www.stadt-koeln.de/service/produkt/kfz-zulassung-online"},"kita":{"status":"unchecked"},"urkunden":{"status":"online","url":"https://www.stadt-koeln.de/service/produkte/00473/index.html"},"gewerbe":{"status":"online","url":"https://www.stadt-koeln.de/service/produkt/ab-und-ummeldung-eines-gewerbebetriebes"},"parkausweis":{"status":"online","url":"https://www.stadt-koeln.de/service/produkte/bewohnerparkausweis"},"hundesteuer":{"status":"online","url":"https://www.stadt-koeln.de/service/produkt/anmeldung-eines-hundes"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"bonn","name":{"de":"Bonn","en":"Bonn"},"region":"NW","portal":"bonn","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://www.bonn.de/pressemitteilungen/juli-2026/neuer-digital-service-der-stadt-bonn-elektronische-wohnsitzanmeldung.php?loc=en"},"meldebescheinigung":{"status":"unchecked"},"wohngeld":{"status":"unchecked"},"kfz":{"status":"unchecked"},"kita":{"status":"unchecked"},"urkunden":{"status":"unchecked"},"gewerbe":{"status":"unchecked"},"parkausweis":{"status":"unchecked"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"essen","name":{"de":"Essen","en":"Essen"},"region":"NW","portal":"essen","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/3509009/show"},"meldebescheinigung":{"status":"unchecked"},"wohngeld":{"status":"verified","url":"https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/42883/show"},"kfz":{"status":"verified","url":"https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/41793/show"},"kita":{"status":"notfound"},"urkunden":{"status":"unchecked"},"gewerbe":{"status":"notfound"},"parkausweis":{"status":"notfound"},"hundesteuer":{"status":"verified","url":"https://media.essen.de/media/wwwessende/aemter/21/hundesteuer/Flyer-21-DL6s-Digitale-Hundesteuermarke-SCREEN.pdf","login_url":"https://service.essen.de/detail/-/vr-bis-detail/dokument/3519598/download"},"eheschliessung":{"status":"notfound"}}},
+        {"id":"neuss","name":{"de":"Neuss","en":"Neuss"},"region":"NW","portal":"neuss","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://neuss.de/fileadmin/Pressedienst/pdf/20241029-0_04.pdf"},"meldebescheinigung":{"status":"unchecked"},"wohngeld":{"status":"notfound"},"kfz":{"status":"unchecked"},"kita":{"status":"unchecked"},"urkunden":{"status":"unchecked"},"gewerbe":{"status":"verified","url":"https://neuss.de/fileadmin/Pressedienst/pdf/20240626-0.pdf","login_url":"https://serviceportal-neuss.de/hilfe"},"parkausweis":{"status":"unchecked"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"muenchen","name":{"de":"München","en":"Munich"},"region":"BY","portal":"muenchen","checked":"2026-12-24","items":{"anmeldung":{"status":"online","url":"https://stadt.muenchen.de/service/info/wohnsitz-anmelden-oder-ummelden/1063475/n0/"},"meldebescheinigung":{"status":"online","url":"https://stadt.muenchen.de/service/info/meldebescheinigung/1063576/n0/"},"wohngeld":{"status":"online","url":"https://stadt.muenchen.de/service/info/bewilligungsstelle-fuer-wohngeld/10245406/"},"kfz":{"status":"verified","url":"https://stadt.muenchen.de/service/info/kfz-zulassungsstelle/1064310/"},"kita":{"status":"unchecked"},"urkunden":{"status":"online","url":"https://stadt.muenchen.de/service/info/urkundenbestellung/1063699/"},"gewerbe":{"status":"verified","url":"https://stadt.muenchen.de/service/info/hauptabteilung-iii/10164604/"},"parkausweis":{"status":"online","url":"https://stadt.muenchen.de/service/info/hauptabteilung-i-sicherheit-und-ordnung-praevention/1072045/"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"nuernberg","name":{"de":"Nürnberg","en":"Nuremberg"},"region":"BY","portal":"nuernberg","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/wohnungswechsel.html"},"meldebescheinigung":{"status":"online","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/melderegister_bescheinigung.html"},"wohngeld":{"status":"verified","url":"https://www.nuernberg.de/internet/sozialamt/antragwohngeld.html"},"kfz":{"status":"unchecked"},"kita":{"status":"unchecked"},"urkunden":{"status":"online","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/urkundenausstellung.html"},"gewerbe":{"status":"unchecked"},"parkausweis":{"status":"online","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/bewohnerparkausweis.html"},"hundesteuer":{"status":"online","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/hundesteuer.html"},"eheschliessung":{"status":"unchecked"}}},
+        {"id":"schwerin","name":{"de":"Schwerin","en":"Schwerin"},"region":"MV","portal":"schwerin","checked":"2026-12-24","items":{"anmeldung":{"status":"verified","url":"https://www.schwerin.de/export/sites/default/.galleries/Dokumente/Formulare/BuergerBuero/Flyer-Wohnsitzanmeldung-Schwerin.pdf"},"meldebescheinigung":{"status":"unchecked"},"wohngeld":{"status":"unchecked"},"kfz":{"status":"unchecked"},"kita":{"status":"notfound"},"urkunden":{"status":"unchecked"},"gewerbe":{"status":"unchecked"},"parkausweis":{"status":"unchecked"},"hundesteuer":{"status":"unchecked"},"eheschliessung":{"status":"unchecked"}}}
+        ]},
         "not_included":[{"name":{"de":"Deutsche Rentenversicherung: Kundenportal","en":"German Pension Insurance: customer portal"},"reason":{"de":"Die gefundenen Quellen nennen nur eID und eIDAS als Anmeldung. Die BundID wurde als künftige Möglichkeit angekündigt.","en":"The sources found list only eID and eIDAS for login. BundID was announced as a future option."}},{"name":{"de":"Digitale Rentenübersicht","en":"Digital pension overview"},"reason":{"de":"Amtliche Quellen nennen Online-Ausweis und Steuer-ID. Ein Beleg für die BundID wurde nicht gefunden.","en":"Official sources mention the online ID card and tax ID. No evidence for BundID was found."}},{"name":{"de":"Serviceportal Bremen","en":"Service portal Bremen"},"reason":{"de":"Die Anbindung an die BundID ist laut Portalseite zurückgestellt.","en":"According to the portal page the connection to BundID has been postponed."},"url":"https://www.service.bremen.de/das-neue-serviceportal/das-neue-serviceportal-anbindung-bund-id-196026","region":"HB"},{"name":{"de":"Serviceportal Schleswig-Holstein","en":"Service portal Schleswig-Holstein"},"reason":{"de":"Das Land verweist auf sein eigenes Servicekonto. Ein amtlicher Beleg für die BundID wurde nicht gefunden.","en":"The state points to its own service account. No official proof for BundID was found."},"region":"SH"},{"name":{"de":"hochschulstart.de (DoSV)","en":"hochschulstart.de (DoSV)"},"reason":{"de":"Die Bewerbung läuft über ein eigenes Konto mit BID und BAN, nicht über die BundID.","en":"Applications use their own account with BID and BAN, not BundID."}}],
         "not_researched":[{"de":"Bundesamt für Migration und Flüchtlinge (BAMF)","en":"Federal Office for Migration and Refugees (BAMF)"},{"de":"Auswärtiges Amt","en":"Federal Foreign Office"},{"de":"Zoll","en":"Customs"},{"de":"Bundeszentralamt für Steuern","en":"Federal Central Tax Office"},{"de":"Wehrdienst","en":"Military service"},{"de":"Ausländerbehörden","en":"Immigration offices"},{"de":"alle Städte, Landkreise und Gemeinden außer den genannten","en":"all cities, districts and municipalities except those listed"}],
         "services":[
@@ -107,8 +118,43 @@
             "skip":           {"de": "Zum Inhalt springen", "en": "Skip to content"},
             "nav_home":       {"de": "Start", "en": "Home"},
             "nav_directory":  {"de": "Verzeichnis", "en": "Directory"},
-            "nav_start":      {"de": "BundID einrichten", "en": "Get a BundID"},
-            "nav_states":     {"de": "Bundesländer", "en": "States"},
+            "nav_start":      {"de": "BundID holen", "en": "Get BundID"},
+            "nav_states":     {"de": "Länder", "en": "States"},
+            "nav_cities":     {"de": "Städte", "en": "Cities"},
+            "title_cities":   {"de": "Städte im Vergleich", "en": "Cities compared"},
+            "cities_lead":    {"de": "Wie viele alltägliche Behördengänge lassen sich in einer Stadt online mit der BundID erledigen? Der Wert zeigt, was wir belegen konnten.",
+                               "en": "How many everyday errands can be done online with BundID in a city? The score shows what we were able to confirm."},
+            "cities_caution_title": {"de": "So ist der Wert zu lesen", "en": "How to read the score"},
+            "cities_caution": {"de": "Der Wert ist kein amtliches Urteil und keine Schufa-Note. Er zählt nur, bei wie vielen von zehn Standard-Leistungen wir eine Online-Beantragung mit BundID-Anmeldung belegen konnten. Er sagt nichts über Qualität oder Tempo einer Verwaltung. Nicht belegt heißt nicht, dass es das Angebot nicht gibt: Viele Portale ließen sich nicht abrufen, und Dienste wechseln schnell.",
+                               "en": "The score is not an official verdict and not a credit score. It only counts for how many of ten standard services we could confirm an online application with BundID login. It says nothing about the quality or speed of an administration. Not confirmed does not mean the service does not exist: many portals could not be read, and services change quickly."},
+            "cities_ranked":  {"de": "Bewertete Städte", "en": "Rated cities"},
+            "cities_unrated": {"de": "Noch nicht bewertet", "en": "Not rated yet"},
+            "cities_unrated_note": {"de": "Für diese Städte konnten zu wenige Prüfungen abgeschlossen werden. Eine Zahl wäre unfair, weil sie vor allem zeigen würde, welche Seiten erreichbar waren.",
+                                    "en": "Too few checks could be completed for these cities. A number would be unfair, because it would mostly show which pages were reachable."},
+            "cities_how_title": {"de": "So wird gezählt", "en": "How it is counted"},
+            "cities_how": {"de": "Für jede Stadt prüfen wir dieselben zehn Leistungen. Wert = bestätigte Leistungen geteilt durch die Prüfungen, die wir abschließen konnten (mindestens {minimum}), in Prozent. Bestätigt heißt: eine Seite der Stadt zeigt die Online-Beantragung und nennt die BundID als Anmeldung, oder das Portal der Stadt nutzt ausdrücklich nur BundID. Nicht prüfbare Leistungen zählen weder dafür noch dagegen.",
+                           "en": "We check the same ten services for every city. Score = confirmed services divided by the checks we could complete (at least {minimum}), as a percentage. Confirmed means: a page of the city shows the online application and names BundID as the login, or the city portal explicitly uses BundID only. Services we could not check count neither for nor against."},
+            "cities_checklist": {"de": "Die zehn Leistungen", "en": "The ten services"},
+            "band_broad":     {"de": "Breit belegt", "en": "Broadly confirmed"},
+            "band_partial":   {"de": "Teilweise belegt", "en": "Partly confirmed"},
+            "band_little":    {"de": "Wenig belegt", "en": "Little confirmed"},
+            "band_none":      {"de": "Zu wenige Prüfungen", "en": "Too few checks"},
+            "score_label":    {"de": "Wert", "en": "Score"},
+            "rank_label":     {"de": "Platz {n}", "en": "Rank {n}"},
+            "checks_done":    {"de": "{verified} von {done} Prüfungen bestätigt", "en": "{verified} of {done} checks confirmed"},
+            "checks_few":     {"de": "Nur {done} von {total} Prüfungen möglich, nötig sind {minimum}.", "en": "Only {done} of {total} checks were possible, {minimum} are needed."},
+            "city_status_verified":  {"de": "BundID bestätigt", "en": "BundID confirmed"},
+            "city_status_online":    {"de": "Online, BundID nicht ausgewiesen", "en": "Online, BundID not shown"},
+            "city_status_notfound":  {"de": "Nicht gefunden", "en": "Not found"},
+            "city_status_unchecked": {"de": "Nicht prüfbar", "en": "Could not be checked"},
+            "city_service":   {"de": "Leistung", "en": "Service"},
+            "city_result":    {"de": "Ergebnis", "en": "Result"},
+            "city_evidence":  {"de": "Beleg", "en": "Evidence"},
+            "city_login_page": {"de": "Anmeldung", "en": "Login"},
+            "city_portal":    {"de": "Serviceportal der Stadt", "en": "The city's service portal"},
+            "city_checked":   {"de": "Geprüft am {date}", "en": "Checked on {date}"},
+            "city_all":       {"de": "Alle Städte", "en": "All cities"},
+            "city_full_page": {"de": "Seite ansehen", "en": "Open page"},
             "nav_about":      {"de": "Methode", "en": "Method"},
             "nav_api":        {"de": "Daten (JSON)", "en": "Data (JSON)"},
             "meta_description": {
@@ -385,6 +431,47 @@
         FEDERAL_COUNT = sum(1 for entry in SERVICES if entry["level"] == "federal")
 
 
+        # --- city ratings: the same checklist for every city -------------------------------------------------------------------
+        RATING = DATA["city_ratings"]
+        CHECKLIST = RATING["checklist"]
+        MIN_CHECKS = RATING["min_checks"]
+
+
+        def rate_city(city):
+            """Counts, score and band of one city.  The score is confirmed / checks that could be completed (None when too few)."""
+            states = [city["items"][item["id"]]["status"] for item in CHECKLIST]
+            done = sum(1 for state in states if state != "unchecked")
+            verified = states.count("verified")
+            score = round(100 * verified / done) if done >= MIN_CHECKS else None
+            band = "none" if score is None else "broad" if score >= 60 else "partial" if score >= 30 else "little"
+            return dict(done=done, verified=verified, online=states.count("online"),
+                        notfound=states.count("notfound"), unchecked=states.count("unchecked"), score=score, band=band)
+
+
+        RATINGS = {city["id"]: rate_city(city) for city in RATING["cities"]}
+        CITY_BY_ID = {city["id"]: city for city in RATING["cities"]}
+        # best first: the score, then the number of confirmed services, then the number of completed checks; unrated cities last
+        CITY_ORDER = sorted(CITY_BY_ID, key=lambda cid: (RATINGS[cid]["score"] is None, -(RATINGS[cid]["score"] or 0), -RATINGS[cid]["verified"],
+                                                         -RATINGS[cid]["done"], CITY_BY_ID[cid]["name"]["de"]))
+
+
+        def describe_city(city, lang):
+            counts = RATINGS[city["id"]]
+            rank = CITY_ORDER.index(city["id"]) + 1 if counts["score"] is not None else 0
+            rows = []
+            for item in CHECKLIST:
+                found = city["items"][item["id"]]
+                rows.append(SimpleNamespace(key=item["id"], label=item["name"][lang], status=found["status"],
+                                            url=found.get("url", ""), login_url=found.get("login_url", "")))
+            return SimpleNamespace(id=city["id"], name=city["name"][lang], rank=rank, rows=rows, portal=city["portal"],
+                                   state=DATA["regions"][city["region"]][lang], checked=format_date(city["checked"], lang), total=len(CHECKLIST),
+                                   **counts)
+
+
+        CITY_VIEWS = {lang: [describe_city(CITY_BY_ID[cid], lang) for cid in CITY_ORDER] for lang in ("de", "en")}
+        CITY_VIEW_BY_ID = {lang: {view.id: view for view in views} for lang, views in CITY_VIEWS.items()}
+
+
         def start_page(request, set_cookie, set_header):
             """Everything a page needs about language, state and wording.  Returns `ui`: ui.lang, ui.t(...), ui.pick(...), ui.region ..."""
             lang = choose_language(request, set_cookie)
@@ -527,7 +614,7 @@
         .hue-slate  { --c: #475569; }
 
         * { box-sizing: border-box; }
-        html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+        html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scrollbar-gutter: stable; }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
         body {
@@ -544,14 +631,14 @@
         .wrap { max-width: 66rem; margin: 0 auto; padding: 0 1rem; }
 
         /* ---- header ---- */
-        .top { background: var(--card); border-bottom: 1px solid var(--line); }
+        .top { background: var(--card); border-bottom: 1px solid var(--line); view-transition-name: site-header; }
         .top .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; padding-top: 0.7rem; padding-bottom: 0.7rem; }
         .brand { font-weight: 800; font-size: 1.15rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
         .tag { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 999px; padding: 0.02em 0.65em; font-size: 0.75rem; font-weight: 700; }
-        .top nav { display: flex; gap: 0.2rem 0.4rem; flex: 1; flex-wrap: wrap; }
-        .top nav a { color: var(--ink); text-decoration: none; padding: 0.3em 0.7em; border-radius: 999px; font-size: 0.95rem; }
+        .top nav { display: flex; gap: 0.2rem 0.3rem; flex: 1; flex-wrap: nowrap; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+        .top nav a { white-space: nowrap; color: var(--ink); text-decoration: none; padding: 0.3em 0.7em; border-radius: 999px; font-size: 0.95rem; font-weight: 500; }
         .top nav a:hover { background: var(--soft-bg); }
-        .top nav a.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+        .top nav a.on { background: var(--accent-soft); color: var(--accent); }
         .languages { display: flex; gap: 0.3rem; }
         .languages a, .languages strong { padding: 0.15em 0.65em; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-size: 0.85rem; }
         .languages strong { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
@@ -676,6 +763,31 @@
         table.levels th, table.levels td { text-align: left; padding: 0.6rem 0.9rem; border-bottom: 1px solid var(--line); }
         table.levels th { background: var(--soft-bg); font-size: 0.85rem; color: var(--muted); }
         table.levels tr:last-child td { border-bottom: 0; }
+        ol.ranking { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+        .rank-card { display: grid; grid-template-columns: 2.2rem 1fr auto; gap: 0.9rem; align-items: center; flex-direction: row; }
+        .rank-no { font-size: 1.3rem; font-weight: 700; color: var(--muted); text-align: center; }
+        .rank-card h3, .score-card h3 { margin: 0 0 0.35rem; }
+        .rank-state { font-size: 0.85rem; font-weight: 400; color: var(--muted); margin-left: 0.4rem; }
+        .rank-facts { margin: 0.35rem 0 0; font-size: 0.92rem; color: var(--muted); }
+        .rank-score { text-align: center; min-width: 4.2rem; }
+        .rank-score strong { display: block; font-size: 1.9rem; line-height: 1.1; }
+        .rank-score span { font-size: 0.78rem; color: var(--muted); }
+        .rank-score.big strong { font-size: 2.6rem; }
+        .score-card { flex-direction: row; align-items: center; gap: 1.2rem; margin-bottom: 1.2rem; }
+        .score-card .rank-body { flex: 1; }
+        meter { width: 100%; height: 0.7rem; }
+        .badge.band-broad { background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
+        .badge.band-partial { background: var(--warn-bg); border-color: var(--warn-line); }
+        table.checks td:nth-child(3) { font-size: 0.88rem; }
+        .st { display: inline-block; font-size: 0.82rem; padding: 0.05em 0.6em; border-radius: 999px; border: 1px solid var(--line); background: var(--soft-bg); white-space: nowrap; }
+        .st::before { margin-right: 0.35em; }
+        .st-verified { background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
+        .st-verified::before { content: "\2713"; }
+        .st-online::before { content: "\25CB"; }
+        .st-notfound::before { content: "\2013"; }
+        .st-unchecked::before { content: "?"; }
+        ol.plain { margin: 0.4rem 0 0; padding-left: 1.4rem; }
+        .muted { color: var(--muted); }
 
         dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1.2rem; margin: 1rem 0; }
         dl.facts dt { color: var(--muted); font-weight: 600; }
@@ -689,9 +801,10 @@
         footer .wrap { padding-top: 1.1rem; padding-bottom: 1.2rem; color: var(--muted); font-size: 0.9rem; }
         footer p { margin: 0.3em 0; }
 
+        @media (max-width: 64rem) {
+            .top nav { order: 5; flex-basis: 100%; overflow-x: auto; scrollbar-width: none; margin: 0 -0.3rem; }
+        }
         @media (max-width: 40rem) {
-            .top nav { order: 5; flex-basis: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -0.3rem; }
-            .top nav a { white-space: nowrap; }
             .tiles { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
             .tile { padding: 0.8rem; }
             .tile-text { display: none; }
@@ -731,6 +844,7 @@
                             <a href="/" class="<show value="'on' if nav == 'home' else ''" />"><show value="ui.t('nav_home')" /></a>
                             <a href="/verzeichnis" class="<show value="'on' if nav == 'directory' else ''" />"><show value="ui.t('nav_directory')" /></a>
                             <a href="/land" class="<show value="'on' if nav == 'states' else ''" />"><show value="ui.t('nav_states')" /></a>
+                            <a href="/staedte" class="<show value="'on' if nav == 'cities' else ''" />"><show value="ui.t('nav_cities')" /></a>
                             <a href="/start" class="<show value="'on' if nav == 'start' else ''" />"><show value="ui.t('nav_start')" /></a>
                             <a href="/about" class="<show value="'on' if nav == 'about' else ''" />"><show value="ui.t('nav_about')" /></a>
                         </nav>
@@ -1143,6 +1257,142 @@
     </page>
 
 
+    <page address="/staedte" methods="GET">
+
+        <logic>
+            ui = start_page(request, set_cookie, set_header)
+            page_title = ui.t("title_cities")
+            nav = "cities"
+            data_version = DATA["version"]
+            ranked = [city for city in CITY_VIEWS[ui.lang] if city.score is not None]
+            unrated = [city for city in CITY_VIEWS[ui.lang] if city.score is None]
+            checklist = [item["name"][ui.lang] for item in CHECKLIST]
+        </logic>
+
+        <content>
+            <h1><show value="ui.t('title_cities')" /></h1>
+            <p class="lead"><show value="ui.t('cities_lead')" /></p>
+
+            <div class="notice" role="note">
+                <strong><show value="ui.t('cities_caution_title')" /></strong>
+                <p><show value="ui.t('cities_caution')" /></p>
+            </div>
+
+            <h2><show value="ui.t('cities_ranked')" /></h2>
+            <ol class="ranking">
+                <repeat for="city" in="ranked">
+                    <li class="card rank-card">
+                        <div class="rank-no"><show value="city.rank" /></div>
+                        <div class="rank-body">
+                            <h3><a href="/staedte/<show value="city.id" />"><show value="city.name" /></a>
+                                <span class="rank-state"><show value="city.state" /></span></h3>
+                            <meter min="0" max="100" value="<show value="city.score" />"><show value="city.score" />%</meter>
+                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="ui.t('band_' + city.band)" /></span>
+                                <show value="ui.t('checks_done', verified=city.verified, done=city.done)" /></p>
+                        </div>
+                        <div class="rank-score" aria-label="<show value="ui.t('score_label')" />">
+                            <strong><show value="city.score" /></strong><span><show value="ui.t('score_label')" /></span>
+                        </div>
+                    </li>
+                </repeat>
+            </ol>
+
+            <h2><show value="ui.t('cities_unrated')" /></h2>
+            <p><show value="ui.t('cities_unrated_note')" /></p>
+            <ul class="list">
+                <repeat for="city" in="unrated">
+                    <li class="card">
+                        <h3><a href="/staedte/<show value="city.id" />"><show value="city.name" /></a>
+                            <span class="rank-state"><show value="city.state" /></span></h3>
+                        <p class="rank-facts"><span class="badge"><show value="ui.t('band_none')" /></span>
+                            <show value="ui.t('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
+                    </li>
+                </repeat>
+            </ul>
+
+            <h2><show value="ui.t('cities_how_title')" /></h2>
+            <p><show value="ui.t('cities_how', minimum=MIN_CHECKS)" /></p>
+            <h3 class="small"><show value="ui.t('cities_checklist')" /></h3>
+            <ol class="plain">
+                <repeat for="name" in="checklist">
+                    <li><show value="name" /></li>
+                </repeat>
+            </ol>
+        </content>
+
+    </page>
+
+
+    <page address="/staedte/{city_id}" methods="GET">
+
+        <logic>
+            ui = start_page(request, set_cookie, set_header)
+            nav = "cities"
+            data_version = DATA["version"]
+            city = CITY_VIEW_BY_ID[ui.lang].get(route_parameters["city_id"])
+            if city is None:
+                set_status(404)
+                page_title = ui.t("not_found_title")
+            else:
+                page_title = city.name + " | " + ui.t("title_cities")
+                portal = VIEWS[ui.lang][city.portal]
+        </logic>
+
+        <content>
+            <if condition="city is None">
+                <h1><show value="ui.t('not_found_title')" /></h1>
+                <p><a href="/staedte"><show value="ui.t('title_cities')" /></a></p>
+            <otherwise />
+                <p class="crumbs"><a href="/staedte"><show value="ui.t('city_all')" /></a></p>
+                <h1><show value="city.name" /> <span class="rank-state"><show value="city.state" /></span></h1>
+
+                <div class="card score-card">
+                    <if condition="city.score is not None">
+                        <div class="rank-score big"><strong><show value="city.score" /></strong><span><show value="ui.t('score_label')" /></span></div>
+                        <div class="rank-body">
+                            <meter min="0" max="100" value="<show value="city.score" />"><show value="city.score" />%</meter>
+                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="ui.t('band_' + city.band)" /></span>
+                                <show value="ui.t('checks_done', verified=city.verified, done=city.done)" />
+                                <if condition="city.rank">&middot; <show value="ui.t('rank_label', n=city.rank)" /></if></p>
+                        </div>
+                    <otherwise />
+                        <div class="rank-body">
+                            <p class="rank-facts"><span class="badge"><show value="ui.t('band_none')" /></span>
+                                <show value="ui.t('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
+                        </div>
+                    </if>
+                </div>
+
+                <table class="levels checks">
+                    <thead>
+                        <tr><th scope="col"><show value="ui.t('city_service')" /></th><th scope="col"><show value="ui.t('city_result')" /></th><th scope="col"><show value="ui.t('city_evidence')" /></th></tr>
+                    </thead>
+                    <tbody>
+                        <repeat for="row" in="city.rows">
+                            <tr>
+                                <td><show value="row.label" /></td>
+                                <td><span class="st st-<show value="row.status" />"><show value="ui.t('city_status_' + row.status)" /></span></td>
+                                <td>
+                                    <if condition="row.url"><a href="<show value="row.url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('city_full_page')" /> (<show value="host_of(row.url)" />)</a></if>
+                                    <if condition="row.login_url"><br /><a href="<show value="row.login_url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('city_login_page')" /> (<show value="host_of(row.login_url)" />)</a></if>
+                                </td>
+                            </tr>
+                        </repeat>
+                    </tbody>
+                </table>
+
+                <p class="muted"><show value="ui.t('city_checked', date=city.checked)" />. <a href="/e/<show value="city.portal" />"><show value="ui.t('city_portal')" />: <show value="portal.name" /></a></p>
+
+                <div class="notice" role="note">
+                    <strong><show value="ui.t('cities_caution_title')" /></strong>
+                    <p><show value="ui.t('cities_caution')" /></p>
+                </div>
+            </if>
+        </content>
+
+    </page>
+
+
     <!-- ===================================================================================================== -->
     <!--  Directory with search and filters                                                                     -->
     <!-- ===================================================================================================== -->
@@ -1486,6 +1736,21 @@
         <logic>
             set_header("Access-Control-Allow-Origin", "*")
             respond_with_json({"version": DATA["version"], "lifeevents": DATA["lifeevents"]})
+        </logic>
+    </action>
+
+    <action address="/api/cities" methods="GET">
+        <logic>
+            set_header("Access-Control-Allow-Origin", "*")
+            cities = []
+            for city in CITY_VIEWS["en"]:
+                raw = CITY_BY_ID[city.id]
+                cities.append({
+                    "id": city.id, "name": raw["name"], "region": raw["region"], "rank": city.rank or None, "score": city.score,
+                    "band": city.band, "confirmed": city.verified, "checks_completed": city.done, "checks_total": city.total,
+                    "checked": raw["checked"], "items": raw["items"],
+                })
+            respond_with_json({"version": DATA["version"], "min_checks": MIN_CHECKS, "checklist": CHECKLIST, "cities": cities})
         </logic>
     </action>
 

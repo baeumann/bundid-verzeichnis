@@ -1201,5 +1201,496 @@
     }
    ]
   }
- ]
+ ],
+ "city_ratings": {
+  "min_checks": 6,
+  "checklist": [
+   {
+    "id": "anmeldung",
+    "name": {
+     "de": "Wohnsitz an- und ummelden",
+     "en": "Register or change your residence"
+    }
+   },
+   {
+    "id": "meldebescheinigung",
+    "name": {
+     "de": "Meldebescheinigung oder Melderegisterauskunft",
+     "en": "Residence certificate or register extract"
+    }
+   },
+   {
+    "id": "wohngeld",
+    "name": {
+     "de": "Wohngeld beantragen",
+     "en": "Apply for housing benefit"
+    }
+   },
+   {
+    "id": "kfz",
+    "name": {
+     "de": "Fahrzeug online zulassen",
+     "en": "Register a vehicle online"
+    }
+   },
+   {
+    "id": "kita",
+    "name": {
+     "de": "Kita-Platz anmelden",
+     "en": "Register for a day-care place"
+    }
+   },
+   {
+    "id": "urkunden",
+    "name": {
+     "de": "Personenstandsurkunden bestellen",
+     "en": "Order civil-status certificates"
+    }
+   },
+   {
+    "id": "gewerbe",
+    "name": {
+     "de": "Gewerbe anmelden",
+     "en": "Register a business"
+    }
+   },
+   {
+    "id": "parkausweis",
+    "name": {
+     "de": "Bewohnerparkausweis beantragen",
+     "en": "Apply for a resident parking permit"
+    }
+   },
+   {
+    "id": "hundesteuer",
+    "name": {
+     "de": "Hund anmelden (Hundesteuer)",
+     "en": "Register a dog (dog tax)"
+    }
+   },
+   {
+    "id": "eheschliessung",
+    "name": {
+     "de": "Eheschließung anmelden",
+     "en": "Give notice of marriage"
+    }
+   }
+  ],
+  "cities": [
+   {
+    "id": "berlin",
+    "name": {
+     "de": "Berlin",
+     "en": "Berlin"
+    },
+    "region": "BE",
+    "portal": "berlin",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://service.berlin.de/online/wohnsitz-anmelden/"
+     },
+     "meldebescheinigung": {
+      "status": "online",
+      "url": "https://service.berlin.de/dienstleistung/120702/"
+     },
+     "wohngeld": {
+      "status": "online",
+      "url": "https://service.berlin.de/dienstleistung/120656/"
+     },
+     "kfz": {
+      "status": "verified",
+      "url": "https://www.berlin.de/labo/mobilitaet/kfz-zulassung/"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "online",
+      "url": "https://service.berlin.de/online-erledigen/"
+     },
+     "gewerbe": {
+      "status": "unchecked"
+     },
+     "parkausweis": {
+      "status": "online",
+      "url": "https://service.berlin.de/dienstleistung/121721/"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "hamburg",
+    "name": {
+     "de": "Hamburg",
+     "en": "Hamburg"
+    },
+    "region": "HH",
+    "portal": "hamburg-servicekonto",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "unchecked"
+     },
+     "meldebescheinigung": {
+      "status": "unchecked"
+     },
+     "wohngeld": {
+      "status": "verified",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362"
+     },
+     "kfz": {
+      "status": "unchecked"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "unchecked"
+     },
+     "gewerbe": {
+      "status": "unchecked"
+     },
+     "parkausweis": {
+      "status": "notfound"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "koeln",
+    "name": {
+     "de": "Köln",
+     "en": "Cologne"
+    },
+    "region": "NW",
+    "portal": "koeln",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "online",
+      "url": "https://www.stadt-koeln.de/service/produkte/00415/index.html"
+     },
+     "meldebescheinigung": {
+      "status": "notfound"
+     },
+     "wohngeld": {
+      "status": "unchecked"
+     },
+     "kfz": {
+      "status": "verified",
+      "url": "https://www.stadt-koeln.de/service/produkt/kfz-zulassung-online"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "online",
+      "url": "https://www.stadt-koeln.de/service/produkte/00473/index.html"
+     },
+     "gewerbe": {
+      "status": "online",
+      "url": "https://www.stadt-koeln.de/service/produkt/ab-und-ummeldung-eines-gewerbebetriebes"
+     },
+     "parkausweis": {
+      "status": "online",
+      "url": "https://www.stadt-koeln.de/service/produkte/bewohnerparkausweis"
+     },
+     "hundesteuer": {
+      "status": "online",
+      "url": "https://www.stadt-koeln.de/service/produkt/anmeldung-eines-hundes"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "bonn",
+    "name": {
+     "de": "Bonn",
+     "en": "Bonn"
+    },
+    "region": "NW",
+    "portal": "bonn",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://www.bonn.de/pressemitteilungen/juli-2026/neuer-digital-service-der-stadt-bonn-elektronische-wohnsitzanmeldung.php?loc=en"
+     },
+     "meldebescheinigung": {
+      "status": "unchecked"
+     },
+     "wohngeld": {
+      "status": "unchecked"
+     },
+     "kfz": {
+      "status": "unchecked"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "unchecked"
+     },
+     "gewerbe": {
+      "status": "unchecked"
+     },
+     "parkausweis": {
+      "status": "unchecked"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "essen",
+    "name": {
+     "de": "Essen",
+     "en": "Essen"
+    },
+    "region": "NW",
+    "portal": "essen",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/3509009/show"
+     },
+     "meldebescheinigung": {
+      "status": "unchecked"
+     },
+     "wohngeld": {
+      "status": "verified",
+      "url": "https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/42883/show"
+     },
+     "kfz": {
+      "status": "verified",
+      "url": "https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/41793/show"
+     },
+     "kita": {
+      "status": "notfound"
+     },
+     "urkunden": {
+      "status": "unchecked"
+     },
+     "gewerbe": {
+      "status": "notfound"
+     },
+     "parkausweis": {
+      "status": "notfound"
+     },
+     "hundesteuer": {
+      "status": "verified",
+      "url": "https://media.essen.de/media/wwwessende/aemter/21/hundesteuer/Flyer-21-DL6s-Digitale-Hundesteuermarke-SCREEN.pdf",
+      "login_url": "https://service.essen.de/detail/-/vr-bis-detail/dokument/3519598/download"
+     },
+     "eheschliessung": {
+      "status": "notfound"
+     }
+    }
+   },
+   {
+    "id": "neuss",
+    "name": {
+     "de": "Neuss",
+     "en": "Neuss"
+    },
+    "region": "NW",
+    "portal": "neuss",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://neuss.de/fileadmin/Pressedienst/pdf/20241029-0_04.pdf"
+     },
+     "meldebescheinigung": {
+      "status": "unchecked"
+     },
+     "wohngeld": {
+      "status": "notfound"
+     },
+     "kfz": {
+      "status": "unchecked"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "unchecked"
+     },
+     "gewerbe": {
+      "status": "verified",
+      "url": "https://neuss.de/fileadmin/Pressedienst/pdf/20240626-0.pdf",
+      "login_url": "https://serviceportal-neuss.de/hilfe"
+     },
+     "parkausweis": {
+      "status": "unchecked"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "muenchen",
+    "name": {
+     "de": "München",
+     "en": "Munich"
+    },
+    "region": "BY",
+    "portal": "muenchen",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "online",
+      "url": "https://stadt.muenchen.de/service/info/wohnsitz-anmelden-oder-ummelden/1063475/n0/"
+     },
+     "meldebescheinigung": {
+      "status": "online",
+      "url": "https://stadt.muenchen.de/service/info/meldebescheinigung/1063576/n0/"
+     },
+     "wohngeld": {
+      "status": "online",
+      "url": "https://stadt.muenchen.de/service/info/bewilligungsstelle-fuer-wohngeld/10245406/"
+     },
+     "kfz": {
+      "status": "verified",
+      "url": "https://stadt.muenchen.de/service/info/kfz-zulassungsstelle/1064310/"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "online",
+      "url": "https://stadt.muenchen.de/service/info/urkundenbestellung/1063699/"
+     },
+     "gewerbe": {
+      "status": "verified",
+      "url": "https://stadt.muenchen.de/service/info/hauptabteilung-iii/10164604/"
+     },
+     "parkausweis": {
+      "status": "online",
+      "url": "https://stadt.muenchen.de/service/info/hauptabteilung-i-sicherheit-und-ordnung-praevention/1072045/"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "nuernberg",
+    "name": {
+     "de": "Nürnberg",
+     "en": "Nuremberg"
+    },
+    "region": "BY",
+    "portal": "nuernberg",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/wohnungswechsel.html"
+     },
+     "meldebescheinigung": {
+      "status": "online",
+      "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/melderegister_bescheinigung.html"
+     },
+     "wohngeld": {
+      "status": "verified",
+      "url": "https://www.nuernberg.de/internet/sozialamt/antragwohngeld.html"
+     },
+     "kfz": {
+      "status": "unchecked"
+     },
+     "kita": {
+      "status": "unchecked"
+     },
+     "urkunden": {
+      "status": "online",
+      "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/urkundenausstellung.html"
+     },
+     "gewerbe": {
+      "status": "unchecked"
+     },
+     "parkausweis": {
+      "status": "online",
+      "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/bewohnerparkausweis.html"
+     },
+     "hundesteuer": {
+      "status": "online",
+      "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/hundesteuer.html"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   },
+   {
+    "id": "schwerin",
+    "name": {
+     "de": "Schwerin",
+     "en": "Schwerin"
+    },
+    "region": "MV",
+    "portal": "schwerin",
+    "checked": "2026-12-24",
+    "items": {
+     "anmeldung": {
+      "status": "verified",
+      "url": "https://www.schwerin.de/export/sites/default/.galleries/Dokumente/Formulare/BuergerBuero/Flyer-Wohnsitzanmeldung-Schwerin.pdf"
+     },
+     "meldebescheinigung": {
+      "status": "unchecked"
+     },
+     "wohngeld": {
+      "status": "unchecked"
+     },
+     "kfz": {
+      "status": "unchecked"
+     },
+     "kita": {
+      "status": "notfound"
+     },
+     "urkunden": {
+      "status": "unchecked"
+     },
+     "gewerbe": {
+      "status": "unchecked"
+     },
+     "parkausweis": {
+      "status": "unchecked"
+     },
+     "hundesteuer": {
+      "status": "unchecked"
+     },
+     "eheschliessung": {
+      "status": "unchecked"
+     }
+    }
+   }
+  ]
+ }
 }
