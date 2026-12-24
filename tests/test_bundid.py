@@ -329,6 +329,26 @@ class ServerTests(unittest.TestCase):
         _, _, body = self.get("/e/" + secondary[0]["id"] + "?lang=en")
         self.assertRegex(body.lower(), r"secondary|not (yet )?confirmed|unconfirmed|not directly")
 
+    def test_stylesheet_is_cached_for_a_year(self):
+        _, _, body = self.get("/verzeichnis")
+        link = re.search(r'<link rel="stylesheet" href="(/assets/app\.css\?v=[0-9a-f]{10})">', body)
+        self.assertTrue(link, "the stylesheet link must name its version")
+        status, headers, css = self.get(link.group(1))
+        self.assertEqual(status, 200)
+        self.assertIn("immutable", header(headers, "cache-control")[0])
+        self.assertIn("content-visibility", css)
+
+    def test_pages_are_prefetched_on_hover_without_javascript(self):
+        _, headers, _ = self.get("/")
+        self.assertEqual(header(headers, "speculation-rules"), ['"/assets/speculation.json"'])
+        status, headers, body = self.get("/assets/speculation.json")
+        self.assertEqual(status, 200)
+        self.assertEqual(header(headers, "content-type"), ["application/speculationrules+json"])
+        rules = json.loads(body)["prefetch"][0]
+        self.assertEqual(rules["eagerness"], "moderate")
+        # links that carry a query (language switch, state picker) change a cookie: they must never be prefetched
+        self.assertIn("[href*='?']", json.dumps(rules))
+
     def test_pages_are_fast_enough(self):
         self.get("/")
         started = time.perf_counter()

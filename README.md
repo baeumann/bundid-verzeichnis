@@ -65,7 +65,15 @@ Filters: `q` (all words must match, German or English), `category`, `level` (`fe
 
 ## Performance and privacy
 
-- Every page is server-rendered HTML with **zero JavaScript**. The only request after the page is one stylesheet.
+- Every page is server-rendered HTML with **zero JavaScript**. The only request after the page is one stylesheet, which
+  is cached for a year (its address carries a version: `/assets/app.css?v=...`).
+- The database is not used for pages at all: the data is in memory, prepared at start. nyx's own metrics
+  (`/metrics`, `latency_ms`) show about 1 ms per page on the development machine; a full page load in Chrome takes
+  about 40 to 50 ms there. If a page feels slower on your machine, compare `latency_ms` with the "Waiting for server
+  response" time in the browser's network tab: the difference is the browser, not the server.
+- Chrome and Edge prefetch a page when you hover a link (a rule file sent in the `Speculation-Rules` header, no
+  JavaScript), and page changes fade smoothly (CSS view transitions). Links that carry a query (language switch, state
+  picker) are never prefetched because they set a cookie. Long lists skip drawing cards that are off screen.
 - The texts of all entries are prepared once when the program starts, so a page is a few template lookups:
   roughly 2 to 4 ms per page on the development machine (`tests` check that a search page takes under 250 ms).
 - Light and dark mode follow the system setting; the layout works from phones to wide screens; keyboard navigation and
