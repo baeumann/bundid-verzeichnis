@@ -1,0 +1,9 @@
+# What build.py needs on the computer that builds the native program.
+#   pip install -r requirements-build.txt
+# (A C compiler is needed as well: Linux apt install build-essential patchelf, macOS xcode-select --install,
+#  Windows: Nuitka offers to download one.)
+nuitka
+zstandard                  # makes the finished program smaller
+# Optional: lets the program use PostgreSQL (without it the program uses SQLite only).
+# Remove the "#" in front of the next line to include it.
+# psycopg[binary]

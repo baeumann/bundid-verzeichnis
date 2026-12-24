@@ -1,0 +1,1205 @@
+{
+ "version": "2026-12-23",
+ "categories": {
+  "portal": {
+   "de": "Verwaltungsportale",
+   "en": "Administrative portals"
+  },
+  "work": {
+   "de": "Arbeit & Soziales",
+   "en": "Work & social benefits"
+  },
+  "family": {
+   "de": "Familie",
+   "en": "Family"
+  },
+  "education": {
+   "de": "Bildung & Ausbildung",
+   "en": "Education & training"
+  },
+  "mobility": {
+   "de": "Mobilität & Fahrzeuge",
+   "en": "Mobility & vehicles"
+  },
+  "housing": {
+   "de": "Wohnen",
+   "en": "Housing"
+  },
+  "justice": {
+   "de": "Recht & Register",
+   "en": "Justice & registers"
+  },
+  "business": {
+   "de": "Wirtschaft & Förderung",
+   "en": "Business & funding"
+  },
+  "other": {
+   "de": "Weitere Dienste",
+   "en": "Other services"
+  }
+ },
+ "levels": {
+  "federal": {
+   "de": "Bund",
+   "en": "Federal"
+  },
+  "state": {
+   "de": "Land",
+   "en": "State"
+  },
+  "municipal": {
+   "de": "Kommune",
+   "en": "Municipal"
+  }
+ },
+ "regions": {
+  "DE": {
+   "de": "Bundesweit",
+   "en": "Nationwide"
+  },
+  "BW": {
+   "de": "Baden-Württemberg",
+   "en": "Baden-Württemberg"
+  },
+  "BY": {
+   "de": "Bayern",
+   "en": "Bavaria"
+  },
+  "BE": {
+   "de": "Berlin",
+   "en": "Berlin"
+  },
+  "BB": {
+   "de": "Brandenburg",
+   "en": "Brandenburg"
+  },
+  "HB": {
+   "de": "Bremen",
+   "en": "Bremen"
+  },
+  "HH": {
+   "de": "Hamburg",
+   "en": "Hamburg"
+  },
+  "HE": {
+   "de": "Hessen",
+   "en": "Hesse"
+  },
+  "MV": {
+   "de": "Mecklenburg-Vorpommern",
+   "en": "Mecklenburg-Western Pomerania"
+  },
+  "NI": {
+   "de": "Niedersachsen",
+   "en": "Lower Saxony"
+  },
+  "NW": {
+   "de": "Nordrhein-Westfalen",
+   "en": "North Rhine-Westphalia"
+  },
+  "RP": {
+   "de": "Rheinland-Pfalz",
+   "en": "Rhineland-Palatinate"
+  },
+  "SL": {
+   "de": "Saarland",
+   "en": "Saarland"
+  },
+  "SN": {
+   "de": "Sachsen",
+   "en": "Saxony"
+  },
+  "ST": {
+   "de": "Sachsen-Anhalt",
+   "en": "Saxony-Anhalt"
+  },
+  "SH": {
+   "de": "Schleswig-Holstein",
+   "en": "Schleswig-Holstein"
+  },
+  "TH": {
+   "de": "Thüringen",
+   "en": "Thuringia"
+  }
+ },
+ "services": [
+  {
+   "id": "ba-eservices",
+   "name": {
+    "de": "Bundesagentur für Arbeit: eServices",
+    "en": "Federal Employment Agency: eServices"
+   },
+   "operator": "Bundesagentur für Arbeit",
+   "desc": {
+    "de": "Online-Portal der Agentur für Arbeit, mit dem sich zum Beispiel Bankverbindung und Adresse ändern lassen. Die Anmeldung mit BundID ist eine von mehreren Anmeldeoptionen; für manche eServices ist sie Pflicht.",
+    "en": "Online portal of the employment agency, used for example to change bank details or address. Logging in with BundID is one of several login options and is required for some eServices."
+   },
+   "category": "work",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.arbeitsagentur.de/bundid",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.arbeitsagentur.de/anmeldung-varianten",
+    "label": "arbeitsagentur.de: Anmeldung mit BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "familienkasse",
+   "name": {
+    "de": "Familienkasse: Kindergeld und Kinderzuschlag online",
+    "en": "Family Benefits Office: child benefit online"
+   },
+   "operator": "Bundesagentur für Arbeit, Familienkasse",
+   "desc": {
+    "de": "eServices der Familienkasse, etwa Kindergeld und Kinderzuschlag. Seit dem 22. Juli 2024 ist die Anmeldung mit BundID möglich.",
+    "en": "eServices of the Family Benefits Office, such as child benefit (Kindergeld) and child supplement (Kinderzuschlag). Logging in with BundID has been possible since 22 July 2024."
+   },
+   "category": "family",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.arbeitsagentur.de/familie-und-kinder/eservices-fuer-familien",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.arbeitsagentur.de/en/press/2024-33-bundid-access-to-digital-services-of-the-federal-employment-agency-via-a-central-user-account",
+    "label": "Bundesagentur für Arbeit, press release 33/2024"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "jobcenter-digital",
+   "name": {
+    "de": "jobcenter.digital: Grundsicherung online",
+    "en": "jobcenter.digital: basic income support online"
+   },
+   "operator": "Jobcenter, Bundesagentur für Arbeit",
+   "desc": {
+    "de": "Online-Services der Jobcenter, zum Beispiel für den Antrag auf Grundsicherung. Je nach Online-Angebot kann die Anmeldung mit BundID verlangt werden.",
+    "en": "Online services of the job centers, for example the application for basic income support. Depending on the service, a BundID login may be required."
+   },
+   "category": "work",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.arbeitsagentur.de/grundsicherung/online-services-im-ueberblick",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.arbeitsagentur.de/anmeldung-varianten",
+    "label": "arbeitsagentur.de: Anmeldung mit BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "bafoeg-digital",
+   "name": {
+    "de": "BAföG Digital",
+    "en": "BAföG Digital"
+   },
+   "operator": "Bund und Länder (Studierendenwerke, Ämter für Ausbildungsförderung)",
+   "desc": {
+    "de": "Antrag auf Ausbildungsförderung (BAföG) online. Der Zugang erfolgt über die BundID.",
+    "en": "Apply for student financial aid (BAföG) online. Access is through BundID."
+   },
+   "category": "education",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.bafoeg-digital.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://personalausweisportal.de/Webs/PA/EN/citizens/electronic-identification/bund-id/bund_id-node.html",
+    "label": "personalausweisportal.de: BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "afbg-digital",
+   "name": {
+    "de": "AFBG Digital (Aufstiegs-BAföG)",
+    "en": "AFBG Digital (upgrading training aid)"
+   },
+   "operator": "Bund und Länder",
+   "desc": {
+    "de": "Online-Antrag auf Aufstiegs-BAföG für die berufliche Fortbildung. Die Anmeldung erfolgt mit der BundID.",
+    "en": "Online application for upgrading training aid for advanced vocational training. Login is with BundID."
+   },
+   "category": "education",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://afbg-digital.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.bayernportal.de/dokumente/onlineverfahren/7395112939235",
+    "label": "BayernPortal: AFBG online"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "elterngeld",
+   "name": {
+    "de": "Elterngeld Digital (mein-elterngeldantrag.de)",
+    "en": "Elterngeld Digital (parental allowance online)"
+   },
+   "operator": "Bund und Länder (Elterngeldstellen)",
+   "desc": {
+    "de": "Online-Antrag auf Elterngeld. Der Dienst hieß früher Elterngeld Digital und trägt jetzt den Namen mein-elterngeldantrag.de. Ein BundID-Konto wird benötigt; welche Länder angebunden sind, unterscheidet sich.",
+    "en": "Online application for parental allowance (Elterngeld). The service used to be called Elterngeld Digital and is now mein-elterngeldantrag.de. A BundID account is needed; which states are connected differs."
+   },
+   "category": "family",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://mein-elterngeldantrag.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://service.berlin.de/dienstleistung/326079/",
+    "label": "service.berlin.de: Elterngeld beantragen"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "fuehrungszeugnis",
+   "name": {
+    "de": "Digitales Führungszeugnis",
+    "en": "Digital certificate of good conduct"
+   },
+   "operator": "Bundesamt für Justiz",
+   "desc": {
+    "de": "Beantragt wird im Online-Portal des Bundesamts für Justiz mit der Online-Ausweisfunktion. Die digitale Zustellung als PDF in das BundID-Postfach ist seit dem 1. Oktober 2026 möglich und braucht ein BundID-Konto.",
+    "en": "You apply in the online portal of the Federal Office of Justice using the online ID function. Digital delivery as a PDF to the BundID mailbox has been available since 1 October 2026 and needs a BundID account."
+   },
+   "category": "justice",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.fuehrungszeugnis.bund.de",
+   "usage": "mailbox",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.zdfheute.de/ratgeber/fuehrungszeugnis-online-beantragen-bund-id-pdf-100.html",
+    "label": "ZDFheute, 8 Oct 2026"
+   },
+   "checked": "2026-12-23",
+   "note": {
+    "de": "BundID dient hier für die Zustellung ins Postfach. Der Antrag selbst läuft über die Online-Ausweisfunktion.",
+    "en": "BundID is used here for delivery to the mailbox. The application itself runs through the online ID function."
+   }
+  },
+  {
+   "id": "verlustsache",
+   "name": {
+    "de": "Digitales Fundbüro (verlustsache.de)",
+    "en": "Digital lost property office (verlustsache.de)"
+   },
+   "operator": "Kommunale Fundbüros, Freistaat Sachsen, Rubicon IT",
+   "desc": {
+    "de": "Zentrale Suche nach Fundsachen in kommunalen Fundbüros. Die Fundbüro-Software ist an die BundID angebunden; 2024 wurden rund 1.200 kommunale Fundbüros genannt.",
+    "en": "Central search for found items in municipal lost property offices. The software is connected to BundID; about 1,200 municipal offices were named in 2024."
+   },
+   "category": "other",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.verlustsache.de",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.l-iz.de/melder/wortmelder/2024/04/suchen-und-finden-jetzt-auch-mit-bundid-583843",
+    "label": "Leipziger Zeitung, April 2024"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "i-kfz",
+   "name": {
+    "de": "i-Kfz: Fahrzeug online zulassen",
+    "en": "i-Kfz: register a vehicle online"
+   },
+   "operator": "Kommunale Zulassungsbehörden",
+   "desc": {
+    "de": "Internetbasierte Fahrzeugzulassung. Privatpersonen melden sich über die BundID an (mit ELSTER-Zertifikat oder Online-Ausweis). Die Portale betreibt jede Zulassungsbehörde selbst.",
+    "en": "Internet-based vehicle registration. Private persons log in with BundID (using an ELSTER certificate or the online ID function). Each registration authority runs its own portal."
+   },
+   "category": "mobility",
+   "level": "federal",
+   "region": "DE",
+   "url": "https://www.bmv.de/i-kfz",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.bmv.de/i-kfz",
+    "label": "Bundesverkehrsministerium: i-Kfz"
+   },
+   "checked": "2026-12-23",
+   "note": {
+    "de": "Der Link führt zur Bundesinformation; das Zulassungsportal finden Sie bei Ihrer Zulassungsbehörde. In Bayern ist alternativ die BayernID üblich.",
+    "en": "The link leads to the federal information page; find the portal at your registration authority. In Bavaria BayernID is a common alternative."
+   }
+  },
+  {
+   "id": "service-bw",
+   "name": {
+    "de": "service-bw (Baden-Württemberg)",
+    "en": "service-bw (Baden-Württemberg)"
+   },
+   "operator": "Land Baden-Württemberg",
+   "desc": {
+    "de": "Serviceportal des Landes. Die Anmeldung ist mit BundID oder Mein Unternehmenskonto möglich.",
+    "en": "The state's service portal. Login is possible with BundID or Mein Unternehmenskonto."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "BW",
+   "url": "https://www.service-bw.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/service-bw-erleichtert-anmeldung-mit-bundid-und-mein-unternehmenskonto",
+    "label": "Innenministerium Baden-Württemberg, press release"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "bayernportal",
+   "name": {
+    "de": "BayernPortal und BayernID",
+    "en": "BayernPortal and BayernID"
+   },
+   "operator": "Freistaat Bayern",
+   "desc": {
+    "de": "Das BayernPortal nutzt vor allem die eigene BayernID. Die BundID ist die deutschlandweite Variante und funktioniert für ausgewählte Verfahren, zum Beispiel bei der Online-Kfz-Zulassung.",
+    "en": "BayernPortal mainly uses its own BayernID. BundID is the nationwide variant and works for selected procedures, for example online vehicle registration."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "BY",
+   "url": "https://www.bayernportal.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.landkreis-muenchen.de/buergerservice/online-services-nutzen/",
+    "label": "Landkreis München: Online-Services nutzen"
+   },
+   "checked": "2026-12-23",
+   "note": {
+    "de": "In Bayern akzeptiert nicht jedes Verfahren die BundID. Der Online-Antrag zeigt die möglichen Konten.",
+    "en": "In Bavaria not every procedure accepts BundID. The online form shows which accounts it accepts."
+   }
+  },
+  {
+   "id": "berlin",
+   "name": {
+    "de": "Service-Portal Berlin",
+    "en": "Service portal Berlin"
+   },
+   "operator": "Land Berlin",
+   "desc": {
+    "de": "Das Berliner Service-Portal bietet die BundID als Nutzerkonto für Privatpersonen, auch als Gast-Anmeldung.",
+    "en": "The Berlin service portal offers BundID as the user account for private persons, including a guest login."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "BE",
+   "url": "https://service.berlin.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://service.berlin.de/nutzerkonten/bundid/",
+    "label": "service.berlin.de: BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "hamburg-servicekonto",
+   "name": {
+    "de": "Hamburg: Servicekonten im Überblick",
+    "en": "Hamburg: overview of service accounts"
+   },
+   "operator": "Freie und Hansestadt Hamburg",
+   "desc": {
+    "de": "Hamburg beschreibt auf hamburg.de, welche Konten für Online-Dienste gelten, darunter die BundID für Privatpersonen und Mein Unternehmenskonto für Unternehmen.",
+    "en": "Hamburg explains on hamburg.de which accounts apply to online services, including BundID for private persons and Mein Unternehmenskonto for businesses."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "HH",
+   "url": "https://www.hamburg.de/service/ueberblick-servicekonten-973660",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.hamburg.de/service/ueberblick-servicekonten-973660",
+    "label": "hamburg.de: Voraussetzungen für Online-Dienste"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "hamburg-wohngeld-app",
+   "name": {
+    "de": "Hamburg: Wohngeld App",
+    "en": "Hamburg: housing benefit app"
+   },
+   "operator": "Behörde für Stadtentwicklung und Wohnen, Hamburg",
+   "desc": {
+    "de": "Wohngeld per Smartphone beantragen und die digitale Wohngeldakte einsehen. Für die Anmeldung wird ein BundID-Konto mit der Option Online-Ausweis verlangt.",
+    "en": "Apply for housing benefit on a smartphone and view the digital file. Login requires a BundID account with the online ID option."
+   },
+   "category": "housing",
+   "level": "state",
+   "region": "HH",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766",
+    "label": "hamburg.de: Wohngeld App"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "hamburg-wohngeld-online",
+   "name": {
+    "de": "Hamburg: Wohngeld online beantragen",
+    "en": "Hamburg: apply for housing benefit online"
+   },
+   "operator": "Behörde für Stadtentwicklung und Wohnen, Hamburg",
+   "desc": {
+    "de": "Online-Antrag auf Wohngeld im Serviceportal. Die Anmeldung geht zum Beispiel mit der BundID oder mit einem neuen persönlichen Servicekonto.",
+    "en": "Online application for housing benefit in the service portal. You can log in with BundID, for example, or register a new personal service account."
+   },
+   "category": "housing",
+   "level": "state",
+   "region": "HH",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362",
+    "label": "hamburg.de: Online application"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "hessen",
+   "name": {
+    "de": "Verwaltungsportal Hessen",
+    "en": "Administrative portal Hesse"
+   },
+   "operator": "Land Hessen",
+   "desc": {
+    "de": "Das hessische Verwaltungsportal bietet eine eigene Seite zur Anmeldung mit der BundID.",
+    "en": "The Hessian administrative portal has a dedicated page on logging in with BundID."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "HE",
+   "url": "https://verwaltungsportal.hessen.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://verwaltungsportal.hessen.de/en/bundid",
+    "label": "verwaltungsportal.hessen.de: BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "niedersachsen-navo",
+   "name": {
+    "de": "NAVO Niedersachsen",
+    "en": "NAVO Lower Saxony"
+   },
+   "operator": "Land Niedersachsen",
+   "desc": {
+    "de": "Online-Portal des Landes Niedersachsen. Die Anmeldung geht über das BundID-Konto (Privatpersonen) oder über Mein Unternehmenskonto (Organisationen und Einzelunternehmer).",
+    "en": "Online portal of Lower Saxony. Login is through a BundID account (private persons) or Mein Unternehmenskonto (organisations and sole traders)."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "NI",
+   "url": "https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index",
+    "label": "navo.niedersachsen.de: Anmeldung über das BundID-Konto"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nrw-wsp",
+   "name": {
+    "de": "Wirtschafts-Service-Portal.NRW",
+    "en": "Business service portal NRW (WSP.NRW)"
+   },
+   "operator": "Land Nordrhein-Westfalen, Wirtschaftsministerium",
+   "desc": {
+    "de": "Zentrale Plattform für über 80 Online-Dienste für Gewerbe, freie Berufe und die Anerkennung ausländischer Berufsqualifikationen. Anmeldung mit BundID oder Mein Unternehmenskonto.",
+    "en": "Central platform for more than 80 online services for trades, liberal professions and recognition of foreign professional qualifications. Login with BundID or Mein Unternehmenskonto."
+   },
+   "category": "business",
+   "level": "state",
+   "region": "NW",
+   "url": "https://service.wirtschaft.nrw/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://service.wirtschaft.nrw/en/hilfe/nutzerkonto/",
+    "label": "service.wirtschaft.nrw: user account"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "koeln",
+   "name": {
+    "de": "Stadt Köln: Online-Anträge mit BundID",
+    "en": "City of Cologne: online applications with BundID"
+   },
+   "operator": "Stadt Köln",
+   "desc": {
+    "de": "Köln erklärt die BundID für seine Online-Anträge. Bei manchen Anträgen ist sie Pflicht, bei anderen freiwillig. Die Stadt setzt auf das höchste Vertrauensniveau mit Online-Ausweis.",
+    "en": "Cologne explains BundID for its online applications. It is mandatory for some applications and optional for others. The city relies on the highest trust level with the online ID card."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "NW",
+   "url": "https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis",
+    "label": "stadt-koeln.de: Was ist die BundID?"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "bonn",
+   "name": {
+    "de": "Serviceportal der Stadt Bonn",
+    "en": "Service portal of the City of Bonn"
+   },
+   "operator": "Bundesstadt Bonn",
+   "desc": {
+    "de": "Seit Mitte Mai 2024 ersetzt die BundID das Servicekonto.NRW im Bonner Serviceportal. Die Registrierung läuft über die BundID.",
+    "en": "Since mid-May 2024 BundID has replaced Servicekonto.NRW in Bonn's service portal. Registration goes through BundID."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "NW",
+   "url": "https://service.bonn.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.bonn.de/service-bieten/stadtverwaltung-a-bis-z/serviceportal-der-stadt-bonn.php?loc=en",
+    "label": "bonn.de: Serviceportal der Stadt Bonn"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "essen",
+   "name": {
+    "de": "Serviceportal der Stadt Essen",
+    "en": "Service portal of the City of Essen"
+   },
+   "operator": "Stadt Essen",
+   "desc": {
+    "de": "Das Essener Serviceportal nutzt die BundID als Nutzerkonto. Die Stadt bietet eine Anleitung zur Anmeldung mit der Online-Ausweisfunktion.",
+    "en": "Essen's service portal uses BundID as its user account. The city publishes a guide to logging in with the online ID function."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "NW",
+   "url": "https://service.essen.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://service.essen.de/detail/-/vr-bis-detail/dokument/3519598/download",
+    "label": "service.essen.de: Anleitung BundID mit Online-Ausweis (16.07.2024)"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "neuss",
+   "name": {
+    "de": "Serviceportal der Stadt Neuss",
+    "en": "Service portal of the City of Neuss"
+   },
+   "operator": "Stadt Neuss",
+   "desc": {
+    "de": "Am 5. Juni 2024 stellte Neuss die Anmeldung im Serviceportal von Servicekonto.NRW auf die BundID um.",
+    "en": "On 5 June 2024 Neuss switched the login in its service portal from Servicekonto.NRW to BundID."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "NW",
+   "url": "https://neuss.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://neuss.de/fileadmin/Pressedienst/pdf/20240604-0_01.pdf",
+    "label": "Stadt Neuss, press release 4 Jun 2024"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "amt24-sachsen",
+   "name": {
+    "de": "Amt24 (Sachsen)",
+    "en": "Amt24 (Saxony)"
+   },
+   "operator": "Freistaat Sachsen",
+   "desc": {
+    "de": "Zentrales Serviceportal des Freistaates. Amt24 setzt bei vielen Verfahren auf die BundID und Mein Unternehmenskonto. Die Umstellung der Online-Dienste erfolgt schrittweise.",
+    "en": "The state's central service portal. Amt24 uses BundID and Mein Unternehmenskonto for many procedures. Online services are being converted step by step."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "SN",
+   "url": "https://amt24.sachsen.de/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://medienservice.sachsen.de/medien/news/1090479/download_pdf",
+    "label": "Sächsische Staatskanzlei, 11 Sep 2025"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "sachsen-anhalt",
+   "name": {
+    "de": "Serviceportal Sachsen-Anhalt",
+    "en": "Service portal Saxony-Anhalt"
+   },
+   "operator": "Land Sachsen-Anhalt",
+   "desc": {
+    "de": "Die BundID ist als Fremdkonto an das Servicekonto des Landes angebunden. Das Land beschreibt die Anbindung für Online-Dienste im OZG-Bereich.",
+    "en": "BundID is connected as an external account to the state's service account. The state describes the connection for online services in its OZG section."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "ST",
+   "url": "https://ozg.sachsen-anhalt.de/aktuelles/wechsel-zur-bundid",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://ozg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/OZG/Bilder/Aktuelles/BundID_Anleitung.pdf",
+    "label": "ozg.sachsen-anhalt.de: BundID Anleitung"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "thueringen-foerderportal",
+   "name": {
+    "de": "Thüringer Förderportal",
+    "en": "Thuringia funding portal"
+   },
+   "operator": "Thüringer Aufbaubank",
+   "desc": {
+    "de": "Anträge auf Förderung. Privatpersonen melden sich mit der BundID an, Unternehmen mit Mein Unternehmenskonto.",
+    "en": "Funding applications. Private persons log in with BundID, businesses with Mein Unternehmenskonto."
+   },
+   "category": "business",
+   "level": "state",
+   "region": "TH",
+   "url": "https://thueringer-foerderportal.eu/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://aufbaubank.de/dokumente/dokumente%20f%C3%BCr%20portal/15828.pdf",
+    "label": "Thüringer Aufbaubank: Anmeldung und Registrierung"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "thueringen-serviceportal",
+   "name": {
+    "de": "Serviceportal Thüringen",
+    "en": "Service portal Thuringia"
+   },
+   "operator": "Freistaat Thüringen",
+   "desc": {
+    "de": "Das frühere Thüringer Servicekonto wurde Ende 2024 durch die BundID abgelöst, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Seite dazu wurde nicht gefunden.",
+    "en": "The former Thuringian service account was replaced by BundID at the end of 2024, according to a citizen-service directory. No official page for this was found."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "TH",
+   "url": "https://www.thueringen.de/serviceportal",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.buergerservice.info/thueringen/",
+    "label": "buergerservice.info: Thüringen"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "rheinland-pfalz",
+   "name": {
+    "de": "Serviceportal Rheinland-Pfalz",
+    "en": "Service portal Rhineland-Palatinate"
+   },
+   "operator": "Land Rheinland-Pfalz",
+   "desc": {
+    "de": "Die BundID soll Anfang 2024 das frühere Nutzerkonto Rheinland-Pfalz abgelöst haben, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Bestätigung wurde nicht gefunden.",
+    "en": "BundID is reported to have replaced the former Nutzerkonto Rheinland-Pfalz in early 2024, according to a citizen-service directory. No official confirmation was found."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "RP",
+   "url": "https://service.rlp.de/",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.buergerservice.info/?p=1157",
+    "label": "buergerservice.info: Rheinland-Pfalz"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "muenchen",
+   "name": {
+    "de": "Landeshauptstadt München: Online-Services",
+    "en": "City of Munich: online services"
+   },
+   "operator": "Landeshauptstadt München",
+   "desc": {
+    "de": "Für die Anmeldung bei den Online-Services können BayernID, BundID oder das ELSTER Unternehmenskonto genutzt werden. Bescheide kommen in das Postfach von BayernID oder BundID.",
+    "en": "You can log in to the online services with BayernID, BundID or the ELSTER business account. Notices arrive in the mailbox of BayernID or BundID."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "BY",
+   "url": "https://stadt.muenchen.de/infos/anmeldung-online-services.html",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://stadt.muenchen.de/infos/anmeldung-online-services.html",
+    "label": "stadt.muenchen.de: Anmeldung für Online-Services"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "landkreis-muenchen",
+   "name": {
+    "de": "Landkreis München: Online-Services",
+    "en": "Munich district: online services"
+   },
+   "operator": "Landratsamt München",
+   "desc": {
+    "de": "Die Anmeldung bei den Online-Services geht mit BayernID, BundID oder ELSTER Unternehmenskonto. Für einige Services ist der Online-Ausweis nötig.",
+    "en": "Login to the online services works with BayernID, BundID or the ELSTER business account. Some services require the online ID card."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "BY",
+   "url": "https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/",
+    "label": "landkreis-muenchen.de: Anmeldung für Online-Services"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nuernberg",
+   "name": {
+    "de": "Stadt Nürnberg: BundID",
+    "en": "City of Nuremberg: BundID"
+   },
+   "operator": "Stadt Nürnberg",
+   "desc": {
+    "de": "Die Stadt informiert in ihrem Behördenwegweiser über die BundID für Online-Anträge und bietet eine Anleitung zur Kontoerstellung.",
+    "en": "The city's authority guide explains BundID for online applications and offers a guide to creating the account."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "BY",
+   "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html",
+   "usage": "login",
+   "confidence": "official",
+   "source": {
+    "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html",
+    "label": "nuernberg.de: BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "mecklenburg-vorpommern",
+   "name": {
+    "de": "MV-Serviceportal",
+    "en": "MV service portal"
+   },
+   "operator": "Land Mecklenburg-Vorpommern",
+   "desc": {
+    "de": "Das zentrale Verwaltungsportal des Landes. Ein Bürgerservice-Verzeichnis nennt die BundID als zentrales Nutzerkonto, die Mein-Unternehmenskonto-Anmeldung für Firmen bestätigt die IHK Schwerin. Eine amtliche Seite zur BundID für Privatpersonen wurde nicht gefunden.",
+    "en": "The state's central administrative portal. A citizen-service directory names BundID as the central user account; the IHK Schwerin confirms Mein Unternehmenskonto for companies. No official page about BundID for private persons was found."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "MV",
+   "url": "https://www.mv-serviceportal.de/",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.buergerservice.info/mecklenburg-vorpommern/",
+    "label": "buergerservice.info: Mecklenburg-Vorpommern"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "schwerin",
+   "name": {
+    "de": "Serviceportal der Landeshauptstadt Schwerin",
+    "en": "Service portal of the City of Schwerin"
+   },
+   "operator": "Landeshauptstadt Schwerin",
+   "desc": {
+    "de": "Die Stadt Schwerin stellte ihr Portal auf die BundID um. Der Nordkurier berichtete über die Löschung der alten Konten.",
+    "en": "The city of Schwerin switched its portal to BundID. The newspaper Nordkurier reported on the deletion of the old accounts."
+   },
+   "category": "portal",
+   "level": "municipal",
+   "region": "MV",
+   "url": "https://www.schwerin.de/",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.nordkurier.de/regional/schwerin/konten-werden-geloescht-schwerin-startet-neues-portal-fuer-behoerdengaenge-3028599",
+    "label": "Nordkurier: Umstellung auf BundID"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "brandenburg",
+   "name": {
+    "de": "Serviceportal Brandenburg",
+    "en": "Service portal Brandenburg"
+   },
+   "operator": "Land Brandenburg",
+   "desc": {
+    "de": "Ein Bürgerservice-Verzeichnis nennt die BundID für Online-Anträge in Brandenburg. Für Unternehmen empfiehlt das Landesamt für Umwelt Mein Unternehmenskonto. Eine amtliche Seite zur BundID wurde nicht gefunden.",
+    "en": "A citizen-service directory names BundID for online applications in Brandenburg. For companies the State Office for the Environment recommends Mein Unternehmenskonto. No official page about BundID was found."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "BB",
+   "url": "https://service.brandenburg.de/",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.buergerservice.info/brandenburg/",
+    "label": "buergerservice.info: Brandenburg"
+   },
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "saarland",
+   "name": {
+    "de": "Serviceportal Saarland",
+    "en": "Service portal Saarland"
+   },
+   "operator": "Saarland",
+   "desc": {
+    "de": "Ein Bürgerservice-Verzeichnis nennt die BundID als Nutzerkonto für das Serviceportal des Saarlandes. Eine amtliche Bestätigung wurde nicht gefunden.",
+    "en": "A citizen-service directory names BundID as the user account for Saarland's service portal. No official confirmation was found."
+   },
+   "category": "portal",
+   "level": "state",
+   "region": "SL",
+   "url": "https://service.saarland.de/",
+   "usage": "login",
+   "confidence": "secondary",
+   "source": {
+    "url": "https://www.buergerservice.info/saarland/",
+    "label": "buergerservice.info: Saarland"
+   },
+   "checked": "2026-12-23"
+  }
+ ],
+ "not_included": [
+  {
+   "name": {
+    "de": "Deutsche Rentenversicherung: Kundenportal",
+    "en": "German Pension Insurance: customer portal"
+   },
+   "reason": {
+    "de": "Die gefundenen Quellen nennen nur eID und eIDAS als Anmeldung. Die BundID wurde als künftige Möglichkeit angekündigt.",
+    "en": "The sources found list only eID and eIDAS for login. BundID was announced as a future option."
+   }
+  },
+  {
+   "name": {
+    "de": "Digitale Rentenübersicht",
+    "en": "Digital pension overview"
+   },
+   "reason": {
+    "de": "Amtliche Quellen nennen Online-Ausweis und Steuer-ID. Ein Beleg für die BundID wurde nicht gefunden.",
+    "en": "Official sources mention the online ID card and tax ID. No evidence for BundID was found."
+   }
+  },
+  {
+   "name": {
+    "de": "Serviceportal Bremen",
+    "en": "Service portal Bremen"
+   },
+   "reason": {
+    "de": "Die Anbindung an die BundID ist laut Portalseite zurückgestellt.",
+    "en": "According to the portal page the connection to BundID has been postponed."
+   },
+   "url": "https://www.service.bremen.de/das-neue-serviceportal/das-neue-serviceportal-anbindung-bund-id-196026",
+   "region": "HB"
+  },
+  {
+   "name": {
+    "de": "Serviceportal Schleswig-Holstein",
+    "en": "Service portal Schleswig-Holstein"
+   },
+   "reason": {
+    "de": "Das Land verweist auf sein eigenes Servicekonto. Ein amtlicher Beleg für die BundID wurde nicht gefunden.",
+    "en": "The state points to its own service account. No official proof for BundID was found."
+   },
+   "region": "SH"
+  },
+  {
+   "name": {
+    "de": "hochschulstart.de (DoSV)",
+    "en": "hochschulstart.de (DoSV)"
+   },
+   "reason": {
+    "de": "Die Bewerbung läuft über ein eigenes Konto mit BID und BAN, nicht über die BundID.",
+    "en": "Applications use their own account with BID and BAN, not BundID."
+   }
+  }
+ ],
+ "not_researched": [
+  {
+   "de": "Bundesamt für Migration und Flüchtlinge (BAMF)",
+   "en": "Federal Office for Migration and Refugees (BAMF)"
+  },
+  {
+   "de": "Auswärtiges Amt",
+   "en": "Federal Foreign Office"
+  },
+  {
+   "de": "Zoll",
+   "en": "Customs"
+  },
+  {
+   "de": "Bundeszentralamt für Steuern",
+   "en": "Federal Central Tax Office"
+  },
+  {
+   "de": "Wehrdienst",
+   "en": "Military service"
+  },
+  {
+   "de": "Ausländerbehörden",
+   "en": "Immigration offices"
+  },
+  {
+   "de": "alle Städte, Landkreise und Gemeinden außer den genannten",
+   "en": "all cities, districts and municipalities except those listed"
+  }
+ ],
+ "featured": [
+  "familienkasse",
+  "ba-eservices",
+  "bafoeg-digital",
+  "elterngeld",
+  "i-kfz",
+  "fuehrungszeugnis"
+ ],
+ "lifeevents": [
+  {
+   "id": "family",
+   "icon": "👶",
+   "hue": "orange",
+   "title": {
+    "de": "Familie & Kinder",
+    "en": "Family & children"
+   },
+   "lead": {
+    "de": "Kindergeld, Kinderzuschlag und Elterngeld: Mit der BundID melden Sie sich bei den Online-Diensten dafür an.",
+    "en": "Child benefit, child supplement and parental allowance: BundID is how you log in to the online services for them."
+   },
+   "services": [
+    "familienkasse",
+    "elterngeld"
+   ],
+   "tips": [
+    {
+     "de": "Kindergeld und Kinderzuschlag laufen über die Familienkasse der Bundesagentur für Arbeit. Die Anmeldung mit BundID gibt es dort seit dem 22. Juli 2024.",
+     "en": "Child benefit and child supplement go through the Family Benefits Office of the Federal Employment Agency. Login with BundID has been available there since 22 July 2024.",
+     "source": "https://www.arbeitsagentur.de/en/press/2024-33-bundid-access-to-digital-services-of-the-federal-employment-agency-via-a-central-user-account"
+    },
+    {
+     "de": "Beim Elterngeld unterscheidet sich je nach Land, wie der Online-Antrag eingebunden ist. Ihre Elterngeldstelle nennt die Einzelheiten.",
+     "en": "For parental allowance, how the online application is connected differs by state. Your parental allowance office has the details.",
+     "source": "https://service.berlin.de/dienstleistung/326079/"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "icon": "💼",
+   "hue": "blue",
+   "title": {
+    "de": "Arbeit & Arbeitslosigkeit",
+    "en": "Work & unemployment"
+   },
+   "lead": {
+    "de": "Agentur für Arbeit und Jobcenter: Anträge, Adressänderung und Bankverbindung online erledigen.",
+    "en": "Employment agency and job center: handle applications, address changes and bank details online."
+   },
+   "services": [
+    "ba-eservices",
+    "jobcenter-digital"
+   ],
+   "tips": [
+    {
+     "de": "Für die Änderung von Bankverbindung oder Adresse ist die Anmeldung mit der BundID notwendig.",
+     "en": "Changing your bank details or address requires logging in with BundID.",
+     "source": "https://www.arbeitsagentur.de/bundid"
+    },
+    {
+     "de": "Die Bundesagentur bietet mehrere Anmeldearten an. Höhere Vertrauensniveaus, die einzelne Dienste verlangen, erreichen Sie nur mit der BundID.",
+     "en": "The Federal Employment Agency offers several login methods. Higher trust levels, which some services require, are only reached through BundID.",
+     "source": "https://www.arbeitsagentur.de/anmeldung-varianten"
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "icon": "🎓",
+   "hue": "violet",
+   "title": {
+    "de": "Studium & Weiterbildung",
+    "en": "Study & training"
+   },
+   "lead": {
+    "de": "BAföG und Aufstiegs-BAföG beantragen Sie online mit der BundID.",
+    "en": "You apply for BAföG and upgrading training aid online with BundID."
+   },
+   "services": [
+    "bafoeg-digital",
+    "afbg-digital"
+   ],
+   "tips": [
+    {
+     "de": "Die Studienplatzbewerbung über hochschulstart.de nutzt ein eigenes Konto mit BID und BAN, nicht die BundID.",
+     "en": "Applying for a university place through hochschulstart.de uses its own account with BID and BAN, not BundID.",
+     "source": "https://www.uni-assist.de/bewerben/bewerbung-planen/hochschulstart-dosv/"
+    }
+   ]
+  },
+  {
+   "id": "housing",
+   "icon": "🏠",
+   "hue": "green",
+   "title": {
+    "de": "Wohnen & Umzug",
+    "en": "Housing & moving"
+   },
+   "lead": {
+    "de": "Wohngeld und Behördengänge rund ums Wohnen laufen über das Portal Ihrer Stadt oder Ihres Landes.",
+    "en": "Housing benefit and other housing errands run through the portal of your city or state."
+   },
+   "services": [
+    "hamburg-wohngeld-app",
+    "hamburg-wohngeld-online"
+   ],
+   "tips": [
+    {
+     "de": "Wohngeld beantragen Sie bei der Wohngeldbehörde vor Ort. Beispiele mit BundID gibt es bisher aus Hamburg. Für andere Orte hilft das Portal Ihres Landes weiter unten.",
+     "en": "You apply for housing benefit at the local housing benefit office. Examples with BundID so far come from Hamburg. For other places the portal of your state below helps.",
+     "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362"
+    },
+    {
+     "de": "Die Stadt Nürnberg nennt die Wohnsitzanmeldung als Beispiel für einen Antrag mit der BundID.",
+     "en": "The city of Nuremberg names registering a residence as an example of an application with BundID.",
+     "source": "https://www.nuernberg.de/imperia/md/referat1/dokumente/bundid_mit_datum.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mobility",
+   "icon": "🚗",
+   "hue": "red",
+   "title": {
+    "de": "Auto & Führerschein",
+    "en": "Car & driving licence"
+   },
+   "lead": {
+    "de": "Fahrzeug online zulassen: Privatpersonen melden sich dafür mit der BundID an.",
+    "en": "Register a vehicle online: private persons log in with BundID for this."
+   },
+   "services": [
+    "i-kfz",
+    "bayernportal",
+    "landkreis-muenchen"
+   ],
+   "tips": [
+    {
+     "de": "Die Portale für die Online-Zulassung betreibt jede Zulassungsbehörde selbst. Die Bundesseite erklärt den Ablauf.",
+     "en": "Each registration authority runs its own portal for online registration. The federal page explains the process.",
+     "source": "https://www.bmv.de/i-kfz"
+    },
+    {
+     "de": "Die Stadt Nürnberg nennt Führerscheinantrag und Fahrzeuganmeldung als Beispiele für BundID-Anträge.",
+     "en": "The city of Nuremberg names driving licence applications and vehicle registration as examples of BundID applications.",
+     "source": "https://www.nuernberg.de/imperia/md/referat1/dokumente/bundid_mit_datum.pdf"
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "icon": "📄",
+   "hue": "teal",
+   "title": {
+    "de": "Dokumente & Bescheinigungen",
+    "en": "Documents & certificates"
+   },
+   "lead": {
+    "de": "Führungszeugnis digital erhalten und Verlorenes im digitalen Fundbüro suchen.",
+    "en": "Receive a certificate of good conduct digitally and search the digital lost property office."
+   },
+   "services": [
+    "fuehrungszeugnis",
+    "verlustsache"
+   ],
+   "tips": [
+    {
+     "de": "Das digitale Führungszeugnis kommt als PDF in Ihr BundID-Postfach. Die Papierform bleibt weiter möglich.",
+     "en": "The digital certificate of good conduct arrives as a PDF in your BundID mailbox. The paper version remains available.",
+     "source": "https://www.berliner-zeitung.de/article/10456617"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "icon": "🏢",
+   "hue": "slate",
+   "title": {
+    "de": "Selbstständig & Unternehmen",
+    "en": "Self-employed & business"
+   },
+   "lead": {
+    "de": "Gewerbe und Förderanträge: Unternehmen nutzen meist Mein Unternehmenskonto, manche Portale nehmen auch die BundID.",
+    "en": "Trade registration and funding: businesses mostly use Mein Unternehmenskonto, some portals also accept BundID."
+   },
+   "services": [
+    "nrw-wsp",
+    "thueringen-foerderportal"
+   ],
+   "tips": [
+    {
+     "de": "Das Wirtschafts-Service-Portal NRW erlaubt die Anmeldung mit BundID oder mit Mein Unternehmenskonto. Niedersachsen beschreibt Mein Unternehmenskonto als Anmeldung für Organisationen und Einzelunternehmer.",
+     "en": "The business service portal NRW allows login with BundID or Mein Unternehmenskonto. Lower Saxony describes Mein Unternehmenskonto as the login for organisations and sole traders.",
+     "source": "https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index"
+    }
+   ]
+  }
+ ]
+}

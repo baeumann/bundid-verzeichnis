@@ -1,0 +1,66 @@
+name: Build native programs
+
+# Builds bundid.nyx into ONE native program (nyx + your app + certificates, compiled with Nuitka) on Linux, macOS and
+# Windows.  Each program is started once and has to answer over https with its built-in certificate before the run is
+# green.  The programs are kept as downloads of the run.
+#
+# Run it from the Actions tab ("Run workflow"), or push a tag like v1.0.
+#
+# Your own certificate: add the repository secrets TLS_CERTIFICATE and TLS_PRIVATE_KEY (the contents of the PEM files).
+# Without them a self-signed certificate for localhost is used, which is fine for a first try.
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux-x86_64,   os: ubuntu-22.04 }
+          - { name: macos-arm64,    os: macos-latest }
+          - { name: windows-x86_64, os: windows-latest }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install the build tools
+        shell: bash
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-build.txt
+          if [ "${{ runner.os }}" = "Linux" ]; then sudo apt-get update && sudo apt-get install -y patchelf; fi
+
+      - name: Choose the certificate
+        shell: bash
+        env:
+          CERTIFICATE: ${{ secrets.TLS_CERTIFICATE }}
+          PRIVATE_KEY: ${{ secrets.TLS_PRIVATE_KEY }}
+        run: |
+          if [ -n "$CERTIFICATE" ]; then
+            printf '%s\n' "$CERTIFICATE" > server.pem
+            printf '%s\n' "$PRIVATE_KEY" > server.key
+            echo "CERTIFICATE_ARGUMENTS=--certificate server.pem --private-key server.key" >> "$GITHUB_ENV"
+          else
+            echo "CERTIFICATE_ARGUMENTS=--self-signed localhost" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build
+        shell: bash
+        run: python build.py bundid.nyx --name bundid-verzeichnis --lto $CERTIFICATE_ARGUMENTS
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: bundid-verzeichnis-${{ matrix.name }}
+          path: dist/
+          if-no-files-found: error

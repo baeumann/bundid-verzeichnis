@@ -1,0 +1,159 @@
+# BundID directory / BundID-Verzeichnis
+
+An **unofficial**, bilingual (German / English) web app that helps people use German government services online. It lists
+online services and portals where you can log in with **BundID**, grouped by what a citizen wants to get done: family,
+work, studying, housing, cars, documents, business, and "my city / my state".
+
+It is a single [nyx](https://github.com/baeumann/nyx) app: one file (`bundid.nyx`), Python standard library only, no
+JavaScript, no database, no tracker. It can run with `python nyx.py` or be built into one native program.
+
+> Deutsche Fassung: [weiter unten](#deutsch).
+
+## What it is, and what it is not
+
+- **It is not complete, and cannot be.** The Federal Ministry of the Interior named more than 1,600 connected services
+  and portals in 2024 and does not publish a full list. This directory has **34 entries (26 from official sources, 8 from
+  secondary sources)**, each with a link to its source and the date it was checked (2026-12-23).
+  The official place to search is [verwaltung.bund.de](https://verwaltung.bund.de).
+- **It is not official.** It is not run by the federal government, a state or any authority. The page says so on every
+  screen ("Unofficial"), uses its own colours, and never uses government logos.
+- **Not included** because the BundID connection could not be verified: DRV customer portal, digital pension overview,
+  the Bremen portal (connection "postponed"), the Schleswig-Holstein portal, hochschulstart.de.
+- **Not researched:** BAMF, Federal Foreign Office, customs, Federal Central Tax Office, military service, immigration
+  offices, and all cities and districts except the seven listed (Köln, Bonn, Essen, Neuss, München, Landkreis München,
+  Nürnberg) plus Schwerin.
+- Entries marked *secondary* come from a source that is not the operator's own page (for example a news report or a
+  third-party page). Check them on the operator's site before relying on them.
+- The home page URL of one portal (`https://www.service-bw.de/`) was added from general knowledge and not from a page
+  that was fetched during research. Its source link is the state ministry's press release about the BundID login, which is a fetched page.
+
+Contributions that add verified entries are the best way to improve this. See "Add an entry".
+
+## Run it
+
+Python 3.9 or newer, nothing to install:
+
+    python nyx.py bundid.nyx --no-tls                 # http://127.0.0.1:8000
+
+Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `--no-tls`. All options of nyx work
+(`--host`, `--workers`, `--log`, ...), see the nyx README.
+
+## What is in the app
+
+| Address | What |
+|---|---|
+| `/` | Search, 7 life situations, "my city, my state", the BundID call to action, popular services |
+| `/thema/<topic>` | One life situation: three generic steps, the services, local portals (pick your state), tips with source |
+| `/land`, `/land/<code>` | All 16 states, and what exists in one state |
+| `/start` | How to get a BundID in five steps, trust levels, safety note |
+| `/verzeichnis` | Search and filters (area, level, state, usage), paging |
+| `/e/<id>` | One entry with source and check date |
+| `/about` | Method, limits, privacy |
+| `/api/services`, `/api/services/<id>`, `/api/lifeevents`, `/api/meta` | JSON, open CORS |
+| `/health`, `/metrics` | Health and runtime metrics from nyx |
+
+Language: `?lang=de` or `?lang=en` (kept in a cookie), otherwise the browser's `Accept-Language`, otherwise German.
+State: `?land=HH` (kept in a cookie), `?land=-` clears it. These are the only two cookies.
+
+JSON API example:
+
+    curl 'http://127.0.0.1:8000/api/services?region=HH&level=state'
+    curl 'http://127.0.0.1:8000/api/services?q=wohngeld'
+
+Filters: `q` (all words must match, German or English), `category`, `level` (`federal`, `state`, `municipal`),
+`region` (`DE` or a state code), `usage` (`login`, `mailbox`).
+
+## Performance and privacy
+
+- Every page is server-rendered HTML with **zero JavaScript**. The only request after the page is one stylesheet.
+- The texts of all entries are prepared once when the program starts, so a page is a few template lookups:
+  roughly 2 to 4 ms per page on the development machine (`tests` check that a search page takes under 250 ms).
+- Light and dark mode follow the system setting; the layout works from phones to wide screens; keyboard navigation and
+  a skip link are built in.
+- A strict Content-Security-Policy (`default-src 'none'`, own stylesheet only), `Referrer-Policy: no-referrer`, and
+  `rel="noopener noreferrer"` on every external link. Nothing is loaded from another host.
+- No analytics and no third-party requests. Cookies: `lang` and `land`, only when you choose.
+- The native program is **not** faster than `python nyx.py` (see the nyx README, "One native program"). You build it
+  to ship one file, not for speed.
+
+## Build one native program
+
+    pip install -r requirements-build.txt             # nuitka, zstandard (and a C compiler)
+    python build.py bundid.nyx --self-signed localhost --name bundid-verzeichnis
+    ./dist/bundid-verzeichnis --port 8443
+
+`build.py` checks the app, compiles every page ahead of time, embeds app and certificate, starts the result once and
+tests it. For your own certificate use `--certificate server.pem --private-key server.key`. The GitHub workflow
+`.github/workflows/build.yml` builds for Linux, macOS and Windows (run it from the Actions tab or push a tag `v*`).
+The data is inside `bundid.nyx`, so the program needs no data folder.
+
+## The data
+
+`data/services.json` is the source of truth. `bundid.nyx` contains a generated copy between the lines
+`# --- DATA BEGIN` and `# --- DATA END`; never edit that block by hand.
+
+### Add an entry
+
+1. Add an object to `services` in `data/services.json`:
+
+        {
+         "id": "my-portal",
+         "name": {"de": "Mein Portal", "en": "My portal"},
+         "operator": "Operator name",
+         "desc": {"de": "Eine Zeile.", "en": "One line."},
+         "category": "family",          // portal, work, family, education, mobility, housing, justice, business, other
+         "level": "state",              // federal, state, municipal
+         "region": "HH",                // DE for federal, otherwise a state code
+         "url": "https://example.org/",
+         "usage": "login",              // login, or mailbox when only the BundID mailbox is used
+         "confidence": "official",      // official, or secondary when the source is not the operator
+         "source": {"url": "https://example.org/page-that-says-BundID", "label": "Where it says so"},
+         "checked": "2026-12-24"
+        }
+
+   (JSON has no comments; leave them out.) Use only the page that states the BundID connection as `source`.
+2. To show it on a life-situation page, add its id to `services` of that item in `lifeevents`. To make it a popular
+   service on the home page, add it to `featured`.
+3. Run:
+
+        python tools/data_check.py        # validates every field; prints "ok" or the problems
+        python tools/embed_data.py        # copies the data into bundid.nyx
+        python tests/test_bundid.py       # all tests
+
+   Texts must not contain `<`, `>` or three single quotes in a row (the data lives inside the `.nyx` file).
+
+## Tests
+
+    python tests/test_bundid.py                       # starts the real server on a free port
+    NYX_AOT_SELFTEST=1 python tests/test_bundid.py    # same, with pages compiled ahead of time
+    NYX_RUN="./dist/bundid-verzeichnis" python tests/test_bundid.py    # test a built program
+
+They cover the data (schema, sources, embedded copy up to date, texts complete in both languages), every page in both
+languages, search and filters, the JSON API, 404s, the cookies, security headers, escaping of user input, "no inline
+script or style", "every external link is safe", and the honesty statements.
+
+## Licence
+
+MIT, see `LICENSE`. The directory data are facts with links to their sources; the linked services belong to their
+operators.
+
+---
+
+## Deutsch
+
+Ein **inoffizielles**, zweisprachiges (Deutsch / Englisch) Web-Verzeichnis, das hilft, Behördengänge digital zu
+erledigen. Es zeigt Online-Dienste und Portale, bei denen die Anmeldung mit der **BundID** möglich ist, sortiert nach
+dem, was man erledigen möchte: Familie, Arbeit, Studium, Wohnen, Auto, Dokumente, Selbstständigkeit und „Meine Stadt,
+mein Land“.
+
+**Ehrlich zum Umfang:** Das Verzeichnis ist **nicht vollständig** und kann es nicht sein. Das Bundesinnenministerium
+nannte 2024 über 1.600 angebundene Dienste und führt keine vollständige Liste. Hier stehen **34 Einträge** (26 aus
+amtlichen Quellen, 8 aus Sekundärquellen), jeder mit Quellenlink und Prüfdatum (23.12.2026). Die amtliche Suche ist
+[verwaltung.bund.de](https://verwaltung.bund.de). Das Verzeichnis ist **nicht amtlich** und wird von keiner Behörde
+betrieben. Nicht aufgenommen wurden Angebote, deren BundID-Anbindung nicht belegt werden konnte (zum Beispiel
+DRV-Kundenportal, Digitale Rentenübersicht, Bremen, Schleswig-Holstein, hochschulstart.de). Nicht untersucht wurden
+BAMF, Auswärtiges Amt, Zoll, BZSt, Wehrdienst, Ausländerbehörden und alle Städte und Kreise außer den aufgeführten.
+
+Starten: `python nyx.py bundid.nyx --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
+`python tools/data_check.py`, `python tools/embed_data.py` und `python tests/test_bundid.py` ausführen (siehe oben).
+Native Programmdatei: `python build.py bundid.nyx --self-signed localhost`.
