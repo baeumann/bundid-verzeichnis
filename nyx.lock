@@ -1,9 +1,9 @@
-# Which nyx this app runs on.  nyx.py and build.py are not kept in this repository: tools/get_nyx.py downloads them
-# from https://github.com/<repo> (they are listed in .gitignore).
+# Which nyx this app runs on.  nyx.py and build.py are not kept in this repository: get_nyx.py downloads them
+# (and itself) from https://github.com/<repo>; they are listed in .gitignore.
 #
-#   python tools/get_nyx.py            download what is missing
-#   python tools/get_nyx.py --pin      pin the current commit and the hash of each file, here
-#   python tools/get_nyx.py --force    download again (after changing ref, or to update)
+#   python get_nyx.py            download again (every run replaces the files and says what changed)
+#   python get_nyx.py --pin      pin the current commit and the hash of each file, here
+#   python get_nyx.py --check    are the files there and do they match the pins?
 #
 repo = baeumann/nyx
 ref = main

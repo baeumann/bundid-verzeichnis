@@ -5,7 +5,7 @@ online services and portals where you can log in with **BundID**, grouped by wha
 work, studying, housing, cars, documents, business, and "my city / my state".
 
 It is a single [nyx](https://github.com/baeumann/nyx) app: one file (`bundid.nyx`), Python standard library only, no
-JavaScript, no tracker. The framework itself is not copied into this repository: `tools/get_nyx.py` downloads `nyx.py`
+JavaScript, no tracker. The framework itself is not copied into this repository: `get_nyx.py` downloads `nyx.py`
 and `build.py` from the nyx repository (see "Run it"). The app can run with `python nyx.py` or be built into one
 native program.
 
@@ -35,7 +35,7 @@ Contributions that add verified entries are the best way to improve this. See "A
 
 Python 3.9 or newer, nothing to install:
 
-    python tools/get_nyx.py                           # once: fetches nyx.py and build.py from the nyx repository
+    python get_nyx.py                                 # fetches nyx.py and build.py from the nyx repository
     python nyx.py --no-tls                            # http://127.0.0.1:8000 (the only .nyx file here is the app)
 
 Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `--no-tls`. All options of nyx work
@@ -44,17 +44,22 @@ Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `-
 ### Where nyx comes from
 
 `nyx.lock` names the nyx repository and the version this app runs on (`repo`, `ref`, `min_version`). `nyx.py` and
-`build.py` are downloaded next to `bundid.nyx` and are ignored by git, so a fix in nyx reaches this app by running
-`python tools/get_nyx.py --force`, not by copying files.
+`build.py` are downloaded next to `bundid.nyx` and are ignored by git. `get_nyx.py` is a copy of the script that lives in
+the nyx repository; it is committed here and updates itself, so a fix in nyx reaches this app by running it, not by
+copying files.
 
-    python tools/get_nyx.py --force                   # download again (update)
-    python tools/get_nyx.py --pin                     # pin ref to its commit and write a hash per file into nyx.lock
-    python tools/get_nyx.py --check                   # are the files there, and do they match the pins? (no network)
+    python get_nyx.py                                 # forced download: nyx.py, build.py and get_nyx.py itself
+    python get_nyx.py --pin                           # pin ref to its commit and write a hash per file into nyx.lock
+    python get_nyx.py --ref v3.2.0                    # follow another branch, tag or commit
+    python get_nyx.py --check                         # are the files there, and do they match the pins? (no network)
 
-`ref = main` follows the nyx repository; after `--pin` the lock names one commit and a changed file is refused. The
-download uses only the standard library. If the nyx repository is private, set `NYX_TOKEN` to a token that can read
-it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.2.0 or newer, so publish nyx 3.2.0
-before the first download.
+Every run downloads everything again and replaces the files, and prints what changed (`downloaded again, unchanged`, or
+`nyx.py: updated 3.2.0 -> 3.3.0`). Nothing is replaced unless all downloads and checks succeeded; with no connection it
+fails and leaves the project as it was. After `--pin` the lock names one commit and a download that does not match the
+hashes is refused. Only the standard library is used. If the nyx repository is private, set `NYX_TOKEN` to a token that
+can read it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.2.0 or newer, so publish
+nyx 3.2.0 before the first download. To start without the script: download `get_nyx.py` from the nyx repository once
+(the command is in its docstring and in the nyx README).
 
 ## What is in the app
 
@@ -126,7 +131,7 @@ civil-status certificates, trade registration, resident parking permit, dog tax,
 
 ## Build one native program
 
-    python tools/get_nyx.py                           # if not done yet
+    python get_nyx.py                                 # if not done yet
     pip install -r requirements-build.txt             # nuitka, zstandard (and a C compiler)
     python build.py --self-signed localhost --name bundid-verzeichnis
     ./dist/bundid-verzeichnis --port 8443
@@ -175,7 +180,6 @@ The data is inside `bundid.nyx`, so the program needs no data folder.
 
 ## Tests
 
-    python tests/test_get_nyx.py                      # the nyx download tool (no network needed)
     python tests/test_bundid.py                       # starts the real server on a free port
     NYX_AOT_SELFTEST=1 python tests/test_bundid.py    # same, with pages compiled ahead of time
     NYX_RUN="./dist/bundid-verzeichnis" python tests/test_bundid.py    # test a built program
@@ -206,7 +210,7 @@ betrieben. Nicht aufgenommen wurden Angebote, deren BundID-Anbindung nicht beleg
 DRV-Kundenportal, Digitale Rentenübersicht, Bremen, Schleswig-Holstein, hochschulstart.de). Nicht untersucht wurden
 BAMF, Auswärtiges Amt, Zoll, BZSt, Wehrdienst, Ausländerbehörden und alle Städte und Kreise außer den aufgeführten.
 
-Starten: `python tools/get_nyx.py` (lädt nyx aus dem nyx-Repository, siehe `nyx.lock`), dann `python nyx.py --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
+Starten: `python get_nyx.py` (lädt nyx aus dem nyx-Repository herunter, siehe `nyx.lock`), dann `python nyx.py --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
 `python tools/data_check.py`, `python tools/embed_data.py` und `python tests/test_bundid.py` ausführen (siehe oben).
 Native Programmdatei: `python build.py --self-signed localhost` (ohne Dateinamen, der Ordner hat genau eine App).
 

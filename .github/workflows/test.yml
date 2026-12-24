@@ -23,11 +23,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Get nyx (nyx.py and build.py, as nyx.lock says)
-        run: python tools/get_nyx.py
+        run: python get_nyx.py
         env:
           NYX_TOKEN: ${{ secrets.NYX_TOKEN }}     # only needed while the nyx repository is private
-      - name: Tests of the fetch tool
-        run: python tests/test_get_nyx.py
       - name: Check the data
         run: |
           python tools/data_check.py

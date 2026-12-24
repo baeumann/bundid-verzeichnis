@@ -15,7 +15,7 @@ NYX_FILE = os.path.join(ROOT, "bundid.nyx")
 
 # nyx.py is not kept in this repository: fetch it as nyx.lock says (unless a built program is tested)
 if not os.environ.get("NYX_RUN") and not os.path.exists(os.path.join(ROOT, "nyx.py")):
-    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "get_nyx.py")], check=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "get_nyx.py")], check=True)
 
 
 def free_port():
