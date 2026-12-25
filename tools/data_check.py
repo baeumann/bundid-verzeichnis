@@ -13,7 +13,7 @@ USAGES = {"login", "mailbox"}
 CONFIDENCE = {"official", "secondary"}
 HUES = {"orange", "blue", "violet", "green", "red", "teal", "slate"}
 TRIPLE = "'" * 3
-REQUIRED = ("id", "name", "operator", "desc", "category", "level", "region", "url", "usage", "confidence", "source", "checked")
+REQUIRED = ("id", "name", "operator", "description", "category", "level", "region", "url", "usage", "confidence", "source", "checked")
 
 
 def load(path=DATA_FILE):
@@ -53,7 +53,7 @@ def check(data):
         seen.add(name)
 
         need_both_languages(name + ".name", entry["name"])
-        need_both_languages(name + ".desc", entry["desc"])
+        need_both_languages(name + ".description", entry["description"])
         if "note" in entry:
             need_both_languages(name + ".note", entry["note"])
 
@@ -152,8 +152,8 @@ def check_city_ratings(data, ids):
     keys = []
     for item in block.get("checklist", []):
         keys.append(item.get("id"))
-        for lang in ("de", "en"):
-            if not isinstance(item.get("name"), dict) or not str(item["name"].get(lang, "")).strip():
+        for language in ("de", "en"):
+            if not isinstance(item.get("name"), dict) or not str(item["name"].get(language, "")).strip():
                 problems.append("city_ratings.checklist.%s: needs de and en name" % item.get("id"))
                 break
     if len(set(keys)) != len(keys) or not keys:

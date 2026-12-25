@@ -57,8 +57,8 @@ Every run downloads everything again and replaces the files, and prints what cha
 `nyx.py: updated 3.2.0 -> 3.3.0`). Nothing is replaced unless all downloads and checks succeeded; with no connection it
 fails and leaves the project as it was. After `--pin` the lock names one commit and a download that does not match the
 hashes is refused. Only the standard library is used. If the nyx repository is private, set `NYX_TOKEN` to a token that
-can read it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.2.0 or newer, so publish
-nyx 3.2.0 before the first download. To start without the script: download `get_nyx.py` from the nyx repository once
+can read it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.3.0 or newer, so publish
+nyx 3.3.0 before the first download. To start without the script: download `get_nyx.py` from the nyx repository once
 (the command is in its docstring and in the nyx README).
 
 ## What is in the app
@@ -71,20 +71,20 @@ nyx 3.2.0 before the first download. To start without the script: download `get_
 | `/start` | How to get a BundID in five steps, trust levels, safety note |
 | `/verzeichnis` | Search and filters (area, level, state, usage), paging |
 | `/staedte`, `/staedte/<id>` | City ranking by confirmed BundID coverage, and the ten checks of one city with the evidence |
-| `/e/<id>` | One entry with source and check date |
+| `/entry/<id>` | One entry with source and check date |
 | `/about` | Method, limits, privacy |
 | `/api/services`, `/api/services/<id>`, `/api/lifeevents`, `/api/cities`, `/api/meta` | JSON, open CORS |
 | `/health`, `/metrics` | Health and runtime metrics from nyx |
 
-Language: `?lang=de` or `?lang=en` (kept in a cookie), otherwise the browser's `Accept-Language`, otherwise German.
+Language: `?language=de` or `?language=en` (kept in a cookie), otherwise the browser's `Accept-Language`, otherwise German.
 State: `?land=HH` (kept in a cookie), `?land=-` clears it. These are the only two cookies.
 
 JSON API example:
 
     curl 'http://127.0.0.1:8000/api/services?region=HH&level=state'
-    curl 'http://127.0.0.1:8000/api/services?q=wohngeld'
+    curl 'http://127.0.0.1:8000/api/services?search=wohngeld'
 
-Filters: `q` (all words must match, German or English), `category`, `level` (`federal`, `state`, `municipal`),
+Filters: `search` (all words must match, German or English), `category`, `level` (`federal`, `state`, `municipal`),
 `region` (`DE` or a state code), `usage` (`login`, `mailbox`).
 
 ## City ratings
@@ -125,7 +125,7 @@ civil-status certificates, trade registration, resident parking permit, dog tax,
   a skip link are built in.
 - A strict Content-Security-Policy (`default-src 'none'`, own stylesheet only), `Referrer-Policy: no-referrer`, and
   `rel="noopener noreferrer"` on every external link. Nothing is loaded from another host.
-- No analytics and no third-party requests. Cookies: `lang` and `land`, only when you choose.
+- No analytics and no third-party requests. Cookies: `language` and `land`, only when you choose.
 - The native program is **not** faster than `python nyx.py` (see the nyx README, "One native program"). You build it
   to ship one file, not for speed.
 
@@ -156,7 +156,7 @@ The data is inside `bundid.nyx`, so the program needs no data folder.
          "id": "my-portal",
          "name": {"de": "Mein Portal", "en": "My portal"},
          "operator": "Operator name",
-         "desc": {"de": "Eine Zeile.", "en": "One line."},
+         "description": {"de": "Eine Zeile.", "en": "One line."},
          "category": "family",          // portal, work, family, education, mobility, housing, justice, business, other
          "level": "state",              // federal, state, municipal
          "region": "HH",                // DE for federal, otherwise a state code

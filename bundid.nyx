@@ -56,40 +56,40 @@
         "not_included":[{"name":{"de":"Deutsche Rentenversicherung: Kundenportal","en":"German Pension Insurance: customer portal"},"reason":{"de":"Die gefundenen Quellen nennen nur eID und eIDAS als Anmeldung. Die BundID wurde als künftige Möglichkeit angekündigt.","en":"The sources found list only eID and eIDAS for login. BundID was announced as a future option."}},{"name":{"de":"Digitale Rentenübersicht","en":"Digital pension overview"},"reason":{"de":"Amtliche Quellen nennen Online-Ausweis und Steuer-ID. Ein Beleg für die BundID wurde nicht gefunden.","en":"Official sources mention the online ID card and tax ID. No evidence for BundID was found."}},{"name":{"de":"Serviceportal Bremen","en":"Service portal Bremen"},"reason":{"de":"Die Anbindung an die BundID ist laut Portalseite zurückgestellt.","en":"According to the portal page the connection to BundID has been postponed."},"url":"https://www.service.bremen.de/das-neue-serviceportal/das-neue-serviceportal-anbindung-bund-id-196026","region":"HB"},{"name":{"de":"Serviceportal Schleswig-Holstein","en":"Service portal Schleswig-Holstein"},"reason":{"de":"Das Land verweist auf sein eigenes Servicekonto. Ein amtlicher Beleg für die BundID wurde nicht gefunden.","en":"The state points to its own service account. No official proof for BundID was found."},"region":"SH"},{"name":{"de":"hochschulstart.de (DoSV)","en":"hochschulstart.de (DoSV)"},"reason":{"de":"Die Bewerbung läuft über ein eigenes Konto mit BID und BAN, nicht über die BundID.","en":"Applications use their own account with BID and BAN, not BundID."}}],
         "not_researched":[{"de":"Bundesamt für Migration und Flüchtlinge (BAMF)","en":"Federal Office for Migration and Refugees (BAMF)"},{"de":"Auswärtiges Amt","en":"Federal Foreign Office"},{"de":"Zoll","en":"Customs"},{"de":"Bundeszentralamt für Steuern","en":"Federal Central Tax Office"},{"de":"Wehrdienst","en":"Military service"},{"de":"Ausländerbehörden","en":"Immigration offices"},{"de":"alle Städte, Landkreise und Gemeinden außer den genannten","en":"all cities, districts and municipalities except those listed"}],
         "services":[
-        {"id":"ba-eservices","name":{"de":"Bundesagentur für Arbeit: eServices","en":"Federal Employment Agency: eServices"},"operator":"Bundesagentur für Arbeit","desc":{"de":"Online-Portal der Agentur für Arbeit, mit dem sich zum Beispiel Bankverbindung und Adresse ändern lassen. Die Anmeldung mit BundID ist eine von mehreren Anmeldeoptionen; für manche eServices ist sie Pflicht.","en":"Online portal of the employment agency, used for example to change bank details or address. Logging in with BundID is one of several login options and is required for some eServices."},"category":"work","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/bundid","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/anmeldung-varianten","label":"arbeitsagentur.de: Anmeldung mit BundID"},"checked":"2026-12-23"},
-        {"id":"familienkasse","name":{"de":"Familienkasse: Kindergeld und Kinderzuschlag online","en":"Family Benefits Office: child benefit online"},"operator":"Bundesagentur für Arbeit, Familienkasse","desc":{"de":"eServices der Familienkasse, etwa Kindergeld und Kinderzuschlag. Seit dem 22. Juli 2024 ist die Anmeldung mit BundID möglich.","en":"eServices of the Family Benefits Office, such as child benefit (Kindergeld) and child supplement (Kinderzuschlag). Logging in with BundID has been possible since 22 July 2024."},"category":"family","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/familie-und-kinder/eservices-fuer-familien","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/en/press/2024-33-bundid-access-to-digital-services-of-the-federal-employment-agency-via-a-central-user-account","label":"Bundesagentur für Arbeit, press release 33/2024"},"checked":"2026-12-23"},
-        {"id":"jobcenter-digital","name":{"de":"jobcenter.digital: Grundsicherung online","en":"jobcenter.digital: basic income support online"},"operator":"Jobcenter, Bundesagentur für Arbeit","desc":{"de":"Online-Services der Jobcenter, zum Beispiel für den Antrag auf Grundsicherung. Je nach Online-Angebot kann die Anmeldung mit BundID verlangt werden.","en":"Online services of the job centers, for example the application for basic income support. Depending on the service, a BundID login may be required."},"category":"work","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/grundsicherung/online-services-im-ueberblick","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/anmeldung-varianten","label":"arbeitsagentur.de: Anmeldung mit BundID"},"checked":"2026-12-23"},
-        {"id":"bafoeg-digital","name":{"de":"BAföG Digital","en":"BAföG Digital"},"operator":"Bund und Länder (Studierendenwerke, Ämter für Ausbildungsförderung)","desc":{"de":"Antrag auf Ausbildungsförderung (BAföG) online. Der Zugang erfolgt über die BundID.","en":"Apply for student financial aid (BAföG) online. Access is through BundID."},"category":"education","level":"federal","region":"DE","url":"https://www.bafoeg-digital.de/","usage":"login","confidence":"official","source":{"url":"https://personalausweisportal.de/Webs/PA/EN/citizens/electronic-identification/bund-id/bund_id-node.html","label":"personalausweisportal.de: BundID"},"checked":"2026-12-23"},
-        {"id":"afbg-digital","name":{"de":"AFBG Digital (Aufstiegs-BAföG)","en":"AFBG Digital (upgrading training aid)"},"operator":"Bund und Länder","desc":{"de":"Online-Antrag auf Aufstiegs-BAföG für die berufliche Fortbildung. Die Anmeldung erfolgt mit der BundID.","en":"Online application for upgrading training aid for advanced vocational training. Login is with BundID."},"category":"education","level":"federal","region":"DE","url":"https://afbg-digital.de/","usage":"login","confidence":"official","source":{"url":"https://www.bayernportal.de/dokumente/onlineverfahren/7395112939235","label":"BayernPortal: AFBG online"},"checked":"2026-12-23"},
-        {"id":"elterngeld","name":{"de":"Elterngeld Digital (mein-elterngeldantrag.de)","en":"Elterngeld Digital (parental allowance online)"},"operator":"Bund und Länder (Elterngeldstellen)","desc":{"de":"Online-Antrag auf Elterngeld. Der Dienst hieß früher Elterngeld Digital und trägt jetzt den Namen mein-elterngeldantrag.de. Ein BundID-Konto wird benötigt; welche Länder angebunden sind, unterscheidet sich.","en":"Online application for parental allowance (Elterngeld). The service used to be called Elterngeld Digital and is now mein-elterngeldantrag.de. A BundID account is needed; which states are connected differs."},"category":"family","level":"federal","region":"DE","url":"https://mein-elterngeldantrag.de/","usage":"login","confidence":"official","source":{"url":"https://service.berlin.de/dienstleistung/326079/","label":"service.berlin.de: Elterngeld beantragen"},"checked":"2026-12-23"},
-        {"id":"fuehrungszeugnis","name":{"de":"Digitales Führungszeugnis","en":"Digital certificate of good conduct"},"operator":"Bundesamt für Justiz","desc":{"de":"Beantragt wird im Online-Portal des Bundesamts für Justiz mit der Online-Ausweisfunktion. Die digitale Zustellung als PDF in das BundID-Postfach ist seit dem 1. Oktober 2026 möglich und braucht ein BundID-Konto.","en":"You apply in the online portal of the Federal Office of Justice using the online ID function. Digital delivery as a PDF to the BundID mailbox has been available since 1 October 2026 and needs a BundID account."},"category":"justice","level":"federal","region":"DE","url":"https://www.fuehrungszeugnis.bund.de","usage":"mailbox","confidence":"secondary","source":{"url":"https://www.zdfheute.de/ratgeber/fuehrungszeugnis-online-beantragen-bund-id-pdf-100.html","label":"ZDFheute, 8 Oct 2026"},"checked":"2026-12-23","note":{"de":"BundID dient hier für die Zustellung ins Postfach. Der Antrag selbst läuft über die Online-Ausweisfunktion.","en":"BundID is used here for delivery to the mailbox. The application itself runs through the online ID function."}},
-        {"id":"verlustsache","name":{"de":"Digitales Fundbüro (verlustsache.de)","en":"Digital lost property office (verlustsache.de)"},"operator":"Kommunale Fundbüros, Freistaat Sachsen, Rubicon IT","desc":{"de":"Zentrale Suche nach Fundsachen in kommunalen Fundbüros. Die Fundbüro-Software ist an die BundID angebunden; 2024 wurden rund 1.200 kommunale Fundbüros genannt.","en":"Central search for found items in municipal lost property offices. The software is connected to BundID; about 1,200 municipal offices were named in 2024."},"category":"other","level":"federal","region":"DE","url":"https://www.verlustsache.de","usage":"login","confidence":"secondary","source":{"url":"https://www.l-iz.de/melder/wortmelder/2024/04/suchen-und-finden-jetzt-auch-mit-bundid-583843","label":"Leipziger Zeitung, April 2024"},"checked":"2026-12-23"},
-        {"id":"i-kfz","name":{"de":"i-Kfz: Fahrzeug online zulassen","en":"i-Kfz: register a vehicle online"},"operator":"Kommunale Zulassungsbehörden","desc":{"de":"Internetbasierte Fahrzeugzulassung. Privatpersonen melden sich über die BundID an (mit ELSTER-Zertifikat oder Online-Ausweis). Die Portale betreibt jede Zulassungsbehörde selbst.","en":"Internet-based vehicle registration. Private persons log in with BundID (using an ELSTER certificate or the online ID function). Each registration authority runs its own portal."},"category":"mobility","level":"federal","region":"DE","url":"https://www.bmv.de/i-kfz","usage":"login","confidence":"official","source":{"url":"https://www.bmv.de/i-kfz","label":"Bundesverkehrsministerium: i-Kfz"},"checked":"2026-12-23","note":{"de":"Der Link führt zur Bundesinformation; das Zulassungsportal finden Sie bei Ihrer Zulassungsbehörde. In Bayern ist alternativ die BayernID üblich.","en":"The link leads to the federal information page; find the portal at your registration authority. In Bavaria BayernID is a common alternative."}},
-        {"id":"service-bw","name":{"de":"service-bw (Baden-Württemberg)","en":"service-bw (Baden-Württemberg)"},"operator":"Land Baden-Württemberg","desc":{"de":"Serviceportal des Landes. Die Anmeldung ist mit BundID oder Mein Unternehmenskonto möglich.","en":"The state's service portal. Login is possible with BundID or Mein Unternehmenskonto."},"category":"portal","level":"state","region":"BW","url":"https://www.service-bw.de/","usage":"login","confidence":"official","source":{"url":"https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/service-bw-erleichtert-anmeldung-mit-bundid-und-mein-unternehmenskonto","label":"Innenministerium Baden-Württemberg, press release"},"checked":"2026-12-23"},
-        {"id":"bayernportal","name":{"de":"BayernPortal und BayernID","en":"BayernPortal and BayernID"},"operator":"Freistaat Bayern","desc":{"de":"Das BayernPortal nutzt vor allem die eigene BayernID. Die BundID ist die deutschlandweite Variante und funktioniert für ausgewählte Verfahren, zum Beispiel bei der Online-Kfz-Zulassung.","en":"BayernPortal mainly uses its own BayernID. BundID is the nationwide variant and works for selected procedures, for example online vehicle registration."},"category":"portal","level":"state","region":"BY","url":"https://www.bayernportal.de/","usage":"login","confidence":"official","source":{"url":"https://www.landkreis-muenchen.de/buergerservice/online-services-nutzen/","label":"Landkreis München: Online-Services nutzen"},"checked":"2026-12-23","note":{"de":"In Bayern akzeptiert nicht jedes Verfahren die BundID. Der Online-Antrag zeigt die möglichen Konten.","en":"In Bavaria not every procedure accepts BundID. The online form shows which accounts it accepts."}},
-        {"id":"berlin","name":{"de":"Service-Portal Berlin","en":"Service portal Berlin"},"operator":"Land Berlin","desc":{"de":"Das Berliner Service-Portal bietet die BundID als Nutzerkonto für Privatpersonen, auch als Gast-Anmeldung.","en":"The Berlin service portal offers BundID as the user account for private persons, including a guest login."},"category":"portal","level":"state","region":"BE","url":"https://service.berlin.de/","usage":"login","confidence":"official","source":{"url":"https://service.berlin.de/nutzerkonten/bundid/","label":"service.berlin.de: BundID"},"checked":"2026-12-23"},
-        {"id":"hamburg-servicekonto","name":{"de":"Hamburg: Servicekonten im Überblick","en":"Hamburg: overview of service accounts"},"operator":"Freie und Hansestadt Hamburg","desc":{"de":"Hamburg beschreibt auf hamburg.de, welche Konten für Online-Dienste gelten, darunter die BundID für Privatpersonen und Mein Unternehmenskonto für Unternehmen.","en":"Hamburg explains on hamburg.de which accounts apply to online services, including BundID for private persons and Mein Unternehmenskonto for businesses."},"category":"portal","level":"state","region":"HH","url":"https://www.hamburg.de/service/ueberblick-servicekonten-973660","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/service/ueberblick-servicekonten-973660","label":"hamburg.de: Voraussetzungen für Online-Dienste"},"checked":"2026-12-23"},
-        {"id":"hamburg-wohngeld-app","name":{"de":"Hamburg: Wohngeld App","en":"Hamburg: housing benefit app"},"operator":"Behörde für Stadtentwicklung und Wohnen, Hamburg","desc":{"de":"Wohngeld per Smartphone beantragen und die digitale Wohngeldakte einsehen. Für die Anmeldung wird ein BundID-Konto mit der Option Online-Ausweis verlangt.","en":"Apply for housing benefit on a smartphone and view the digital file. Login requires a BundID account with the online ID option."},"category":"housing","level":"state","region":"HH","url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766","label":"hamburg.de: Wohngeld App"},"checked":"2026-12-23"},
-        {"id":"hamburg-wohngeld-online","name":{"de":"Hamburg: Wohngeld online beantragen","en":"Hamburg: apply for housing benefit online"},"operator":"Behörde für Stadtentwicklung und Wohnen, Hamburg","desc":{"de":"Online-Antrag auf Wohngeld im Serviceportal. Die Anmeldung geht zum Beispiel mit der BundID oder mit einem neuen persönlichen Servicekonto.","en":"Online application for housing benefit in the service portal. You can log in with BundID, for example, or register a new personal service account."},"category":"housing","level":"state","region":"HH","url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362","label":"hamburg.de: Online application"},"checked":"2026-12-23"},
-        {"id":"hessen","name":{"de":"Verwaltungsportal Hessen","en":"Administrative portal Hesse"},"operator":"Land Hessen","desc":{"de":"Das hessische Verwaltungsportal bietet eine eigene Seite zur Anmeldung mit der BundID.","en":"The Hessian administrative portal has a dedicated page on logging in with BundID."},"category":"portal","level":"state","region":"HE","url":"https://verwaltungsportal.hessen.de/","usage":"login","confidence":"official","source":{"url":"https://verwaltungsportal.hessen.de/en/bundid","label":"verwaltungsportal.hessen.de: BundID"},"checked":"2026-12-23"},
-        {"id":"niedersachsen-navo","name":{"de":"NAVO Niedersachsen","en":"NAVO Lower Saxony"},"operator":"Land Niedersachsen","desc":{"de":"Online-Portal des Landes Niedersachsen. Die Anmeldung geht über das BundID-Konto (Privatpersonen) oder über Mein Unternehmenskonto (Organisationen und Einzelunternehmer).","en":"Online portal of Lower Saxony. Login is through a BundID account (private persons) or Mein Unternehmenskonto (organisations and sole traders)."},"category":"portal","level":"state","region":"NI","url":"https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index","usage":"login","confidence":"official","source":{"url":"https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index","label":"navo.niedersachsen.de: Anmeldung über das BundID-Konto"},"checked":"2026-12-23"},
-        {"id":"nrw-wsp","name":{"de":"Wirtschafts-Service-Portal.NRW","en":"Business service portal NRW (WSP.NRW)"},"operator":"Land Nordrhein-Westfalen, Wirtschaftsministerium","desc":{"de":"Zentrale Plattform für über 80 Online-Dienste für Gewerbe, freie Berufe und die Anerkennung ausländischer Berufsqualifikationen. Anmeldung mit BundID oder Mein Unternehmenskonto.","en":"Central platform for more than 80 online services for trades, liberal professions and recognition of foreign professional qualifications. Login with BundID or Mein Unternehmenskonto."},"category":"business","level":"state","region":"NW","url":"https://service.wirtschaft.nrw/","usage":"login","confidence":"official","source":{"url":"https://service.wirtschaft.nrw/en/hilfe/nutzerkonto/","label":"service.wirtschaft.nrw: user account"},"checked":"2026-12-23"},
-        {"id":"koeln","name":{"de":"Stadt Köln: Online-Anträge mit BundID","en":"City of Cologne: online applications with BundID"},"operator":"Stadt Köln","desc":{"de":"Köln erklärt die BundID für seine Online-Anträge. Bei manchen Anträgen ist sie Pflicht, bei anderen freiwillig. Die Stadt setzt auf das höchste Vertrauensniveau mit Online-Ausweis.","en":"Cologne explains BundID for its online applications. It is mandatory for some applications and optional for others. The city relies on the highest trust level with the online ID card."},"category":"portal","level":"municipal","region":"NW","url":"https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis","usage":"login","confidence":"official","source":{"url":"https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis","label":"stadt-koeln.de: Was ist die BundID?"},"checked":"2026-12-23"},
-        {"id":"bonn","name":{"de":"Serviceportal der Stadt Bonn","en":"Service portal of the City of Bonn"},"operator":"Bundesstadt Bonn","desc":{"de":"Seit Mitte Mai 2024 ersetzt die BundID das Servicekonto.NRW im Bonner Serviceportal. Die Registrierung läuft über die BundID.","en":"Since mid-May 2024 BundID has replaced Servicekonto.NRW in Bonn's service portal. Registration goes through BundID."},"category":"portal","level":"municipal","region":"NW","url":"https://service.bonn.de/","usage":"login","confidence":"official","source":{"url":"https://www.bonn.de/service-bieten/stadtverwaltung-a-bis-z/serviceportal-der-stadt-bonn.php?loc=en","label":"bonn.de: Serviceportal der Stadt Bonn"},"checked":"2026-12-23"},
-        {"id":"essen","name":{"de":"Serviceportal der Stadt Essen","en":"Service portal of the City of Essen"},"operator":"Stadt Essen","desc":{"de":"Das Essener Serviceportal nutzt die BundID als Nutzerkonto. Die Stadt bietet eine Anleitung zur Anmeldung mit der Online-Ausweisfunktion.","en":"Essen's service portal uses BundID as its user account. The city publishes a guide to logging in with the online ID function."},"category":"portal","level":"municipal","region":"NW","url":"https://service.essen.de/","usage":"login","confidence":"official","source":{"url":"https://service.essen.de/detail/-/vr-bis-detail/dokument/3519598/download","label":"service.essen.de: Anleitung BundID mit Online-Ausweis (16.07.2024)"},"checked":"2026-12-23"},
-        {"id":"neuss","name":{"de":"Serviceportal der Stadt Neuss","en":"Service portal of the City of Neuss"},"operator":"Stadt Neuss","desc":{"de":"Am 5. Juni 2024 stellte Neuss die Anmeldung im Serviceportal von Servicekonto.NRW auf die BundID um.","en":"On 5 June 2024 Neuss switched the login in its service portal from Servicekonto.NRW to BundID."},"category":"portal","level":"municipal","region":"NW","url":"https://neuss.de/","usage":"login","confidence":"official","source":{"url":"https://neuss.de/fileadmin/Pressedienst/pdf/20240604-0_01.pdf","label":"Stadt Neuss, press release 4 Jun 2024"},"checked":"2026-12-23"},
-        {"id":"amt24-sachsen","name":{"de":"Amt24 (Sachsen)","en":"Amt24 (Saxony)"},"operator":"Freistaat Sachsen","desc":{"de":"Zentrales Serviceportal des Freistaates. Amt24 setzt bei vielen Verfahren auf die BundID und Mein Unternehmenskonto. Die Umstellung der Online-Dienste erfolgt schrittweise.","en":"The state's central service portal. Amt24 uses BundID and Mein Unternehmenskonto for many procedures. Online services are being converted step by step."},"category":"portal","level":"state","region":"SN","url":"https://amt24.sachsen.de/","usage":"login","confidence":"official","source":{"url":"https://medienservice.sachsen.de/medien/news/1090479/download_pdf","label":"Sächsische Staatskanzlei, 11 Sep 2025"},"checked":"2026-12-23"},
-        {"id":"sachsen-anhalt","name":{"de":"Serviceportal Sachsen-Anhalt","en":"Service portal Saxony-Anhalt"},"operator":"Land Sachsen-Anhalt","desc":{"de":"Die BundID ist als Fremdkonto an das Servicekonto des Landes angebunden. Das Land beschreibt die Anbindung für Online-Dienste im OZG-Bereich.","en":"BundID is connected as an external account to the state's service account. The state describes the connection for online services in its OZG section."},"category":"portal","level":"state","region":"ST","url":"https://ozg.sachsen-anhalt.de/aktuelles/wechsel-zur-bundid","usage":"login","confidence":"official","source":{"url":"https://ozg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/OZG/Bilder/Aktuelles/BundID_Anleitung.pdf","label":"ozg.sachsen-anhalt.de: BundID Anleitung"},"checked":"2026-12-23"},
-        {"id":"thueringen-foerderportal","name":{"de":"Thüringer Förderportal","en":"Thuringia funding portal"},"operator":"Thüringer Aufbaubank","desc":{"de":"Anträge auf Förderung. Privatpersonen melden sich mit der BundID an, Unternehmen mit Mein Unternehmenskonto.","en":"Funding applications. Private persons log in with BundID, businesses with Mein Unternehmenskonto."},"category":"business","level":"state","region":"TH","url":"https://thueringer-foerderportal.eu/","usage":"login","confidence":"official","source":{"url":"https://aufbaubank.de/dokumente/dokumente%20f%C3%BCr%20portal/15828.pdf","label":"Thüringer Aufbaubank: Anmeldung und Registrierung"},"checked":"2026-12-23"},
-        {"id":"thueringen-serviceportal","name":{"de":"Serviceportal Thüringen","en":"Service portal Thuringia"},"operator":"Freistaat Thüringen","desc":{"de":"Das frühere Thüringer Servicekonto wurde Ende 2024 durch die BundID abgelöst, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Seite dazu wurde nicht gefunden.","en":"The former Thuringian service account was replaced by BundID at the end of 2024, according to a citizen-service directory. No official page for this was found."},"category":"portal","level":"state","region":"TH","url":"https://www.thueringen.de/serviceportal","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/thueringen/","label":"buergerservice.info: Thüringen"},"checked":"2026-12-23"},
-        {"id":"rheinland-pfalz","name":{"de":"Serviceportal Rheinland-Pfalz","en":"Service portal Rhineland-Palatinate"},"operator":"Land Rheinland-Pfalz","desc":{"de":"Die BundID soll Anfang 2024 das frühere Nutzerkonto Rheinland-Pfalz abgelöst haben, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Bestätigung wurde nicht gefunden.","en":"BundID is reported to have replaced the former Nutzerkonto Rheinland-Pfalz in early 2024, according to a citizen-service directory. No official confirmation was found."},"category":"portal","level":"state","region":"RP","url":"https://service.rlp.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/?p=1157","label":"buergerservice.info: Rheinland-Pfalz"},"checked":"2026-12-23"},
-        {"id":"muenchen","name":{"de":"Landeshauptstadt München: Online-Services","en":"City of Munich: online services"},"operator":"Landeshauptstadt München","desc":{"de":"Für die Anmeldung bei den Online-Services können BayernID, BundID oder das ELSTER Unternehmenskonto genutzt werden. Bescheide kommen in das Postfach von BayernID oder BundID.","en":"You can log in to the online services with BayernID, BundID or the ELSTER business account. Notices arrive in the mailbox of BayernID or BundID."},"category":"portal","level":"municipal","region":"BY","url":"https://stadt.muenchen.de/infos/anmeldung-online-services.html","usage":"login","confidence":"official","source":{"url":"https://stadt.muenchen.de/infos/anmeldung-online-services.html","label":"stadt.muenchen.de: Anmeldung für Online-Services"},"checked":"2026-12-23"},
-        {"id":"landkreis-muenchen","name":{"de":"Landkreis München: Online-Services","en":"Munich district: online services"},"operator":"Landratsamt München","desc":{"de":"Die Anmeldung bei den Online-Services geht mit BayernID, BundID oder ELSTER Unternehmenskonto. Für einige Services ist der Online-Ausweis nötig.","en":"Login to the online services works with BayernID, BundID or the ELSTER business account. Some services require the online ID card."},"category":"portal","level":"municipal","region":"BY","url":"https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/","usage":"login","confidence":"official","source":{"url":"https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/","label":"landkreis-muenchen.de: Anmeldung für Online-Services"},"checked":"2026-12-23"},
-        {"id":"nuernberg","name":{"de":"Stadt Nürnberg: BundID","en":"City of Nuremberg: BundID"},"operator":"Stadt Nürnberg","desc":{"de":"Die Stadt informiert in ihrem Behördenwegweiser über die BundID für Online-Anträge und bietet eine Anleitung zur Kontoerstellung.","en":"The city's authority guide explains BundID for online applications and offers a guide to creating the account."},"category":"portal","level":"municipal","region":"BY","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html","usage":"login","confidence":"official","source":{"url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html","label":"nuernberg.de: BundID"},"checked":"2026-12-23"},
-        {"id":"mecklenburg-vorpommern","name":{"de":"MV-Serviceportal","en":"MV service portal"},"operator":"Land Mecklenburg-Vorpommern","desc":{"de":"Das zentrale Verwaltungsportal des Landes. Ein Bürgerservice-Verzeichnis nennt die BundID als zentrales Nutzerkonto, die Mein-Unternehmenskonto-Anmeldung für Firmen bestätigt die IHK Schwerin. Eine amtliche Seite zur BundID für Privatpersonen wurde nicht gefunden.","en":"The state's central administrative portal. A citizen-service directory names BundID as the central user account; the IHK Schwerin confirms Mein Unternehmenskonto for companies. No official page about BundID for private persons was found."},"category":"portal","level":"state","region":"MV","url":"https://www.mv-serviceportal.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/mecklenburg-vorpommern/","label":"buergerservice.info: Mecklenburg-Vorpommern"},"checked":"2026-12-23"},
-        {"id":"schwerin","name":{"de":"Serviceportal der Landeshauptstadt Schwerin","en":"Service portal of the City of Schwerin"},"operator":"Landeshauptstadt Schwerin","desc":{"de":"Die Stadt Schwerin stellte ihr Portal auf die BundID um. Der Nordkurier berichtete über die Löschung der alten Konten.","en":"The city of Schwerin switched its portal to BundID. The newspaper Nordkurier reported on the deletion of the old accounts."},"category":"portal","level":"municipal","region":"MV","url":"https://www.schwerin.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.nordkurier.de/regional/schwerin/konten-werden-geloescht-schwerin-startet-neues-portal-fuer-behoerdengaenge-3028599","label":"Nordkurier: Umstellung auf BundID"},"checked":"2026-12-23"},
-        {"id":"brandenburg","name":{"de":"Serviceportal Brandenburg","en":"Service portal Brandenburg"},"operator":"Land Brandenburg","desc":{"de":"Ein Bürgerservice-Verzeichnis nennt die BundID für Online-Anträge in Brandenburg. Für Unternehmen empfiehlt das Landesamt für Umwelt Mein Unternehmenskonto. Eine amtliche Seite zur BundID wurde nicht gefunden.","en":"A citizen-service directory names BundID for online applications in Brandenburg. For companies the State Office for the Environment recommends Mein Unternehmenskonto. No official page about BundID was found."},"category":"portal","level":"state","region":"BB","url":"https://service.brandenburg.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/brandenburg/","label":"buergerservice.info: Brandenburg"},"checked":"2026-12-23"},
-        {"id":"saarland","name":{"de":"Serviceportal Saarland","en":"Service portal Saarland"},"operator":"Saarland","desc":{"de":"Ein Bürgerservice-Verzeichnis nennt die BundID als Nutzerkonto für das Serviceportal des Saarlandes. Eine amtliche Bestätigung wurde nicht gefunden.","en":"A citizen-service directory names BundID as the user account for Saarland's service portal. No official confirmation was found."},"category":"portal","level":"state","region":"SL","url":"https://service.saarland.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/saarland/","label":"buergerservice.info: Saarland"},"checked":"2026-12-23"}
+        {"id":"ba-eservices","name":{"de":"Bundesagentur für Arbeit: eServices","en":"Federal Employment Agency: eServices"},"operator":"Bundesagentur für Arbeit","description":{"de":"Online-Portal der Agentur für Arbeit, mit dem sich zum Beispiel Bankverbindung und Adresse ändern lassen. Die Anmeldung mit BundID ist eine von mehreren Anmeldeoptionen; für manche eServices ist sie Pflicht.","en":"Online portal of the employment agency, used for example to change bank details or address. Logging in with BundID is one of several login options and is required for some eServices."},"category":"work","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/bundid","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/anmeldung-varianten","label":"arbeitsagentur.de: Anmeldung mit BundID"},"checked":"2026-12-23"},
+        {"id":"familienkasse","name":{"de":"Familienkasse: Kindergeld und Kinderzuschlag online","en":"Family Benefits Office: child benefit online"},"operator":"Bundesagentur für Arbeit, Familienkasse","description":{"de":"eServices der Familienkasse, etwa Kindergeld und Kinderzuschlag. Seit dem 22. Juli 2024 ist die Anmeldung mit BundID möglich.","en":"eServices of the Family Benefits Office, such as child benefit (Kindergeld) and child supplement (Kinderzuschlag). Logging in with BundID has been possible since 22 July 2024."},"category":"family","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/familie-und-kinder/eservices-fuer-familien","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/en/press/2024-33-bundid-access-to-digital-services-of-the-federal-employment-agency-via-a-central-user-account","label":"Bundesagentur für Arbeit, press release 33/2024"},"checked":"2026-12-23"},
+        {"id":"jobcenter-digital","name":{"de":"jobcenter.digital: Grundsicherung online","en":"jobcenter.digital: basic income support online"},"operator":"Jobcenter, Bundesagentur für Arbeit","description":{"de":"Online-Services der Jobcenter, zum Beispiel für den Antrag auf Grundsicherung. Je nach Online-Angebot kann die Anmeldung mit BundID verlangt werden.","en":"Online services of the job centers, for example the application for basic income support. Depending on the service, a BundID login may be required."},"category":"work","level":"federal","region":"DE","url":"https://www.arbeitsagentur.de/grundsicherung/online-services-im-ueberblick","usage":"login","confidence":"official","source":{"url":"https://www.arbeitsagentur.de/anmeldung-varianten","label":"arbeitsagentur.de: Anmeldung mit BundID"},"checked":"2026-12-23"},
+        {"id":"bafoeg-digital","name":{"de":"BAföG Digital","en":"BAföG Digital"},"operator":"Bund und Länder (Studierendenwerke, Ämter für Ausbildungsförderung)","description":{"de":"Antrag auf Ausbildungsförderung (BAföG) online. Der Zugang erfolgt über die BundID.","en":"Apply for student financial aid (BAföG) online. Access is through BundID."},"category":"education","level":"federal","region":"DE","url":"https://www.bafoeg-digital.de/","usage":"login","confidence":"official","source":{"url":"https://personalausweisportal.de/Webs/PA/EN/citizens/electronic-identification/bund-id/bund_id-node.html","label":"personalausweisportal.de: BundID"},"checked":"2026-12-23"},
+        {"id":"afbg-digital","name":{"de":"AFBG Digital (Aufstiegs-BAföG)","en":"AFBG Digital (upgrading training aid)"},"operator":"Bund und Länder","description":{"de":"Online-Antrag auf Aufstiegs-BAföG für die berufliche Fortbildung. Die Anmeldung erfolgt mit der BundID.","en":"Online application for upgrading training aid for advanced vocational training. Login is with BundID."},"category":"education","level":"federal","region":"DE","url":"https://afbg-digital.de/","usage":"login","confidence":"official","source":{"url":"https://www.bayernportal.de/dokumente/onlineverfahren/7395112939235","label":"BayernPortal: AFBG online"},"checked":"2026-12-23"},
+        {"id":"elterngeld","name":{"de":"Elterngeld Digital (mein-elterngeldantrag.de)","en":"Elterngeld Digital (parental allowance online)"},"operator":"Bund und Länder (Elterngeldstellen)","description":{"de":"Online-Antrag auf Elterngeld. Der Dienst hieß früher Elterngeld Digital und trägt jetzt den Namen mein-elterngeldantrag.de. Ein BundID-Konto wird benötigt; welche Länder angebunden sind, unterscheidet sich.","en":"Online application for parental allowance (Elterngeld). The service used to be called Elterngeld Digital and is now mein-elterngeldantrag.de. A BundID account is needed; which states are connected differs."},"category":"family","level":"federal","region":"DE","url":"https://mein-elterngeldantrag.de/","usage":"login","confidence":"official","source":{"url":"https://service.berlin.de/dienstleistung/326079/","label":"service.berlin.de: Elterngeld beantragen"},"checked":"2026-12-23"},
+        {"id":"fuehrungszeugnis","name":{"de":"Digitales Führungszeugnis","en":"Digital certificate of good conduct"},"operator":"Bundesamt für Justiz","description":{"de":"Beantragt wird im Online-Portal des Bundesamts für Justiz mit der Online-Ausweisfunktion. Die digitale Zustellung als PDF in das BundID-Postfach ist seit dem 1. Oktober 2026 möglich und braucht ein BundID-Konto.","en":"You apply in the online portal of the Federal Office of Justice using the online ID function. Digital delivery as a PDF to the BundID mailbox has been available since 1 October 2026 and needs a BundID account."},"category":"justice","level":"federal","region":"DE","url":"https://www.fuehrungszeugnis.bund.de","usage":"mailbox","confidence":"secondary","source":{"url":"https://www.zdfheute.de/ratgeber/fuehrungszeugnis-online-beantragen-bund-id-pdf-100.html","label":"ZDFheute, 8 Oct 2026"},"checked":"2026-12-23","note":{"de":"BundID dient hier für die Zustellung ins Postfach. Der Antrag selbst läuft über die Online-Ausweisfunktion.","en":"BundID is used here for delivery to the mailbox. The application itself runs through the online ID function."}},
+        {"id":"verlustsache","name":{"de":"Digitales Fundbüro (verlustsache.de)","en":"Digital lost property office (verlustsache.de)"},"operator":"Kommunale Fundbüros, Freistaat Sachsen, Rubicon IT","description":{"de":"Zentrale Suche nach Fundsachen in kommunalen Fundbüros. Die Fundbüro-Software ist an die BundID angebunden; 2024 wurden rund 1.200 kommunale Fundbüros genannt.","en":"Central search for found items in municipal lost property offices. The software is connected to BundID; about 1,200 municipal offices were named in 2024."},"category":"other","level":"federal","region":"DE","url":"https://www.verlustsache.de","usage":"login","confidence":"secondary","source":{"url":"https://www.l-iz.de/melder/wortmelder/2024/04/suchen-und-finden-jetzt-auch-mit-bundid-583843","label":"Leipziger Zeitung, April 2024"},"checked":"2026-12-23"},
+        {"id":"i-kfz","name":{"de":"i-Kfz: Fahrzeug online zulassen","en":"i-Kfz: register a vehicle online"},"operator":"Kommunale Zulassungsbehörden","description":{"de":"Internetbasierte Fahrzeugzulassung. Privatpersonen melden sich über die BundID an (mit ELSTER-Zertifikat oder Online-Ausweis). Die Portale betreibt jede Zulassungsbehörde selbst.","en":"Internet-based vehicle registration. Private persons log in with BundID (using an ELSTER certificate or the online ID function). Each registration authority runs its own portal."},"category":"mobility","level":"federal","region":"DE","url":"https://www.bmv.de/i-kfz","usage":"login","confidence":"official","source":{"url":"https://www.bmv.de/i-kfz","label":"Bundesverkehrsministerium: i-Kfz"},"checked":"2026-12-23","note":{"de":"Der Link führt zur Bundesinformation; das Zulassungsportal finden Sie bei Ihrer Zulassungsbehörde. In Bayern ist alternativ die BayernID üblich.","en":"The link leads to the federal information page; find the portal at your registration authority. In Bavaria BayernID is a common alternative."}},
+        {"id":"service-bw","name":{"de":"service-bw (Baden-Württemberg)","en":"service-bw (Baden-Württemberg)"},"operator":"Land Baden-Württemberg","description":{"de":"Serviceportal des Landes. Die Anmeldung ist mit BundID oder Mein Unternehmenskonto möglich.","en":"The state's service portal. Login is possible with BundID or Mein Unternehmenskonto."},"category":"portal","level":"state","region":"BW","url":"https://www.service-bw.de/","usage":"login","confidence":"official","source":{"url":"https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/service-bw-erleichtert-anmeldung-mit-bundid-und-mein-unternehmenskonto","label":"Innenministerium Baden-Württemberg, press release"},"checked":"2026-12-23"},
+        {"id":"bayernportal","name":{"de":"BayernPortal und BayernID","en":"BayernPortal and BayernID"},"operator":"Freistaat Bayern","description":{"de":"Das BayernPortal nutzt vor allem die eigene BayernID. Die BundID ist die deutschlandweite Variante und funktioniert für ausgewählte Verfahren, zum Beispiel bei der Online-Kfz-Zulassung.","en":"BayernPortal mainly uses its own BayernID. BundID is the nationwide variant and works for selected procedures, for example online vehicle registration."},"category":"portal","level":"state","region":"BY","url":"https://www.bayernportal.de/","usage":"login","confidence":"official","source":{"url":"https://www.landkreis-muenchen.de/buergerservice/online-services-nutzen/","label":"Landkreis München: Online-Services nutzen"},"checked":"2026-12-23","note":{"de":"In Bayern akzeptiert nicht jedes Verfahren die BundID. Der Online-Antrag zeigt die möglichen Konten.","en":"In Bavaria not every procedure accepts BundID. The online form shows which accounts it accepts."}},
+        {"id":"berlin","name":{"de":"Service-Portal Berlin","en":"Service portal Berlin"},"operator":"Land Berlin","description":{"de":"Das Berliner Service-Portal bietet die BundID als Nutzerkonto für Privatpersonen, auch als Gast-Anmeldung.","en":"The Berlin service portal offers BundID as the user account for private persons, including a guest login."},"category":"portal","level":"state","region":"BE","url":"https://service.berlin.de/","usage":"login","confidence":"official","source":{"url":"https://service.berlin.de/nutzerkonten/bundid/","label":"service.berlin.de: BundID"},"checked":"2026-12-23"},
+        {"id":"hamburg-servicekonto","name":{"de":"Hamburg: Servicekonten im Überblick","en":"Hamburg: overview of service accounts"},"operator":"Freie und Hansestadt Hamburg","description":{"de":"Hamburg beschreibt auf hamburg.de, welche Konten für Online-Dienste gelten, darunter die BundID für Privatpersonen und Mein Unternehmenskonto für Unternehmen.","en":"Hamburg explains on hamburg.de which accounts apply to online services, including BundID for private persons and Mein Unternehmenskonto for businesses."},"category":"portal","level":"state","region":"HH","url":"https://www.hamburg.de/service/ueberblick-servicekonten-973660","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/service/ueberblick-servicekonten-973660","label":"hamburg.de: Voraussetzungen für Online-Dienste"},"checked":"2026-12-23"},
+        {"id":"hamburg-wohngeld-app","name":{"de":"Hamburg: Wohngeld App","en":"Hamburg: housing benefit app"},"operator":"Behörde für Stadtentwicklung und Wohnen, Hamburg","description":{"de":"Wohngeld per Smartphone beantragen und die digitale Wohngeldakte einsehen. Für die Anmeldung wird ein BundID-Konto mit der Option Online-Ausweis verlangt.","en":"Apply for housing benefit on a smartphone and view the digital file. Login requires a BundID account with the online ID option."},"category":"housing","level":"state","region":"HH","url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/wohngeld-app-1119766","label":"hamburg.de: Wohngeld App"},"checked":"2026-12-23"},
+        {"id":"hamburg-wohngeld-online","name":{"de":"Hamburg: Wohngeld online beantragen","en":"Hamburg: apply for housing benefit online"},"operator":"Behörde für Stadtentwicklung und Wohnen, Hamburg","description":{"de":"Online-Antrag auf Wohngeld im Serviceportal. Die Anmeldung geht zum Beispiel mit der BundID oder mit einem neuen persönlichen Servicekonto.","en":"Online application for housing benefit in the service portal. You can log in with BundID, for example, or register a new personal service account."},"category":"housing","level":"state","region":"HH","url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362","usage":"login","confidence":"official","source":{"url":"https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnfoerderung/wohngeld/online-antrag-968362","label":"hamburg.de: Online application"},"checked":"2026-12-23"},
+        {"id":"hessen","name":{"de":"Verwaltungsportal Hessen","en":"Administrative portal Hesse"},"operator":"Land Hessen","description":{"de":"Das hessische Verwaltungsportal bietet eine eigene Seite zur Anmeldung mit der BundID.","en":"The Hessian administrative portal has a dedicated page on logging in with BundID."},"category":"portal","level":"state","region":"HE","url":"https://verwaltungsportal.hessen.de/","usage":"login","confidence":"official","source":{"url":"https://verwaltungsportal.hessen.de/en/bundid","label":"verwaltungsportal.hessen.de: BundID"},"checked":"2026-12-23"},
+        {"id":"niedersachsen-navo","name":{"de":"NAVO Niedersachsen","en":"NAVO Lower Saxony"},"operator":"Land Niedersachsen","description":{"de":"Online-Portal des Landes Niedersachsen. Die Anmeldung geht über das BundID-Konto (Privatpersonen) oder über Mein Unternehmenskonto (Organisationen und Einzelunternehmer).","en":"Online portal of Lower Saxony. Login is through a BundID account (private persons) or Mein Unternehmenskonto (organisations and sole traders)."},"category":"portal","level":"state","region":"NI","url":"https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index","usage":"login","confidence":"official","source":{"url":"https://www.navo.niedersachsen.de/navo2/portal/desktop/0/index","label":"navo.niedersachsen.de: Anmeldung über das BundID-Konto"},"checked":"2026-12-23"},
+        {"id":"nrw-wsp","name":{"de":"Wirtschafts-Service-Portal.NRW","en":"Business service portal NRW (WSP.NRW)"},"operator":"Land Nordrhein-Westfalen, Wirtschaftsministerium","description":{"de":"Zentrale Plattform für über 80 Online-Dienste für Gewerbe, freie Berufe und die Anerkennung ausländischer Berufsqualifikationen. Anmeldung mit BundID oder Mein Unternehmenskonto.","en":"Central platform for more than 80 online services for trades, liberal professions and recognition of foreign professional qualifications. Login with BundID or Mein Unternehmenskonto."},"category":"business","level":"state","region":"NW","url":"https://service.wirtschaft.nrw/","usage":"login","confidence":"official","source":{"url":"https://service.wirtschaft.nrw/en/hilfe/nutzerkonto/","label":"service.wirtschaft.nrw: user account"},"checked":"2026-12-23"},
+        {"id":"koeln","name":{"de":"Stadt Köln: Online-Anträge mit BundID","en":"City of Cologne: online applications with BundID"},"operator":"Stadt Köln","description":{"de":"Köln erklärt die BundID für seine Online-Anträge. Bei manchen Anträgen ist sie Pflicht, bei anderen freiwillig. Die Stadt setzt auf das höchste Vertrauensniveau mit Online-Ausweis.","en":"Cologne explains BundID for its online applications. It is mandatory for some applications and optional for others. The city relies on the highest trust level with the online ID card."},"category":"portal","level":"municipal","region":"NW","url":"https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis","usage":"login","confidence":"official","source":{"url":"https://www.stadt-koeln.de/service/die-bundid-ihr-digitaler-ausweis","label":"stadt-koeln.de: Was ist die BundID?"},"checked":"2026-12-23"},
+        {"id":"bonn","name":{"de":"Serviceportal der Stadt Bonn","en":"Service portal of the City of Bonn"},"operator":"Bundesstadt Bonn","description":{"de":"Seit Mitte Mai 2024 ersetzt die BundID das Servicekonto.NRW im Bonner Serviceportal. Die Registrierung läuft über die BundID.","en":"Since mid-May 2024 BundID has replaced Servicekonto.NRW in Bonn's service portal. Registration goes through BundID."},"category":"portal","level":"municipal","region":"NW","url":"https://service.bonn.de/","usage":"login","confidence":"official","source":{"url":"https://www.bonn.de/service-bieten/stadtverwaltung-a-bis-z/serviceportal-der-stadt-bonn.php?loc=en","label":"bonn.de: Serviceportal der Stadt Bonn"},"checked":"2026-12-23"},
+        {"id":"essen","name":{"de":"Serviceportal der Stadt Essen","en":"Service portal of the City of Essen"},"operator":"Stadt Essen","description":{"de":"Das Essener Serviceportal nutzt die BundID als Nutzerkonto. Die Stadt bietet eine Anleitung zur Anmeldung mit der Online-Ausweisfunktion.","en":"Essen's service portal uses BundID as its user account. The city publishes a guide to logging in with the online ID function."},"category":"portal","level":"municipal","region":"NW","url":"https://service.essen.de/","usage":"login","confidence":"official","source":{"url":"https://service.essen.de/detail/-/vr-bis-detail/dokument/3519598/download","label":"service.essen.de: Anleitung BundID mit Online-Ausweis (16.07.2024)"},"checked":"2026-12-23"},
+        {"id":"neuss","name":{"de":"Serviceportal der Stadt Neuss","en":"Service portal of the City of Neuss"},"operator":"Stadt Neuss","description":{"de":"Am 5. Juni 2024 stellte Neuss die Anmeldung im Serviceportal von Servicekonto.NRW auf die BundID um.","en":"On 5 June 2024 Neuss switched the login in its service portal from Servicekonto.NRW to BundID."},"category":"portal","level":"municipal","region":"NW","url":"https://neuss.de/","usage":"login","confidence":"official","source":{"url":"https://neuss.de/fileadmin/Pressedienst/pdf/20240604-0_01.pdf","label":"Stadt Neuss, press release 4 Jun 2024"},"checked":"2026-12-23"},
+        {"id":"amt24-sachsen","name":{"de":"Amt24 (Sachsen)","en":"Amt24 (Saxony)"},"operator":"Freistaat Sachsen","description":{"de":"Zentrales Serviceportal des Freistaates. Amt24 setzt bei vielen Verfahren auf die BundID und Mein Unternehmenskonto. Die Umstellung der Online-Dienste erfolgt schrittweise.","en":"The state's central service portal. Amt24 uses BundID and Mein Unternehmenskonto for many procedures. Online services are being converted step by step."},"category":"portal","level":"state","region":"SN","url":"https://amt24.sachsen.de/","usage":"login","confidence":"official","source":{"url":"https://medienservice.sachsen.de/medien/news/1090479/download_pdf","label":"Sächsische Staatskanzlei, 11 Sep 2025"},"checked":"2026-12-23"},
+        {"id":"sachsen-anhalt","name":{"de":"Serviceportal Sachsen-Anhalt","en":"Service portal Saxony-Anhalt"},"operator":"Land Sachsen-Anhalt","description":{"de":"Die BundID ist als Fremdkonto an das Servicekonto des Landes angebunden. Das Land beschreibt die Anbindung für Online-Dienste im OZG-Bereich.","en":"BundID is connected as an external account to the state's service account. The state describes the connection for online services in its OZG section."},"category":"portal","level":"state","region":"ST","url":"https://ozg.sachsen-anhalt.de/aktuelles/wechsel-zur-bundid","usage":"login","confidence":"official","source":{"url":"https://ozg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/OZG/Bilder/Aktuelles/BundID_Anleitung.pdf","label":"ozg.sachsen-anhalt.de: BundID Anleitung"},"checked":"2026-12-23"},
+        {"id":"thueringen-foerderportal","name":{"de":"Thüringer Förderportal","en":"Thuringia funding portal"},"operator":"Thüringer Aufbaubank","description":{"de":"Anträge auf Förderung. Privatpersonen melden sich mit der BundID an, Unternehmen mit Mein Unternehmenskonto.","en":"Funding applications. Private persons log in with BundID, businesses with Mein Unternehmenskonto."},"category":"business","level":"state","region":"TH","url":"https://thueringer-foerderportal.eu/","usage":"login","confidence":"official","source":{"url":"https://aufbaubank.de/dokumente/dokumente%20f%C3%BCr%20portal/15828.pdf","label":"Thüringer Aufbaubank: Anmeldung und Registrierung"},"checked":"2026-12-23"},
+        {"id":"thueringen-serviceportal","name":{"de":"Serviceportal Thüringen","en":"Service portal Thuringia"},"operator":"Freistaat Thüringen","description":{"de":"Das frühere Thüringer Servicekonto wurde Ende 2024 durch die BundID abgelöst, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Seite dazu wurde nicht gefunden.","en":"The former Thuringian service account was replaced by BundID at the end of 2024, according to a citizen-service directory. No official page for this was found."},"category":"portal","level":"state","region":"TH","url":"https://www.thueringen.de/serviceportal","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/thueringen/","label":"buergerservice.info: Thüringen"},"checked":"2026-12-23"},
+        {"id":"rheinland-pfalz","name":{"de":"Serviceportal Rheinland-Pfalz","en":"Service portal Rhineland-Palatinate"},"operator":"Land Rheinland-Pfalz","description":{"de":"Die BundID soll Anfang 2024 das frühere Nutzerkonto Rheinland-Pfalz abgelöst haben, so berichtet ein Bürgerservice-Verzeichnis. Eine amtliche Bestätigung wurde nicht gefunden.","en":"BundID is reported to have replaced the former Nutzerkonto Rheinland-Pfalz in early 2024, according to a citizen-service directory. No official confirmation was found."},"category":"portal","level":"state","region":"RP","url":"https://service.rlp.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/?p=1157","label":"buergerservice.info: Rheinland-Pfalz"},"checked":"2026-12-23"},
+        {"id":"muenchen","name":{"de":"Landeshauptstadt München: Online-Services","en":"City of Munich: online services"},"operator":"Landeshauptstadt München","description":{"de":"Für die Anmeldung bei den Online-Services können BayernID, BundID oder das ELSTER Unternehmenskonto genutzt werden. Bescheide kommen in das Postfach von BayernID oder BundID.","en":"You can log in to the online services with BayernID, BundID or the ELSTER business account. Notices arrive in the mailbox of BayernID or BundID."},"category":"portal","level":"municipal","region":"BY","url":"https://stadt.muenchen.de/infos/anmeldung-online-services.html","usage":"login","confidence":"official","source":{"url":"https://stadt.muenchen.de/infos/anmeldung-online-services.html","label":"stadt.muenchen.de: Anmeldung für Online-Services"},"checked":"2026-12-23"},
+        {"id":"landkreis-muenchen","name":{"de":"Landkreis München: Online-Services","en":"Munich district: online services"},"operator":"Landratsamt München","description":{"de":"Die Anmeldung bei den Online-Services geht mit BayernID, BundID oder ELSTER Unternehmenskonto. Für einige Services ist der Online-Ausweis nötig.","en":"Login to the online services works with BayernID, BundID or the ELSTER business account. Some services require the online ID card."},"category":"portal","level":"municipal","region":"BY","url":"https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/","usage":"login","confidence":"official","source":{"url":"https://www.landkreis-muenchen.de/buergerservice/anmeldung-fuer-online-services/","label":"landkreis-muenchen.de: Anmeldung für Online-Services"},"checked":"2026-12-23"},
+        {"id":"nuernberg","name":{"de":"Stadt Nürnberg: BundID","en":"City of Nuremberg: BundID"},"operator":"Stadt Nürnberg","description":{"de":"Die Stadt informiert in ihrem Behördenwegweiser über die BundID für Online-Anträge und bietet eine Anleitung zur Kontoerstellung.","en":"The city's authority guide explains BundID for online applications and offers a guide to creating the account."},"category":"portal","level":"municipal","region":"BY","url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html","usage":"login","confidence":"official","source":{"url":"https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/information/bundid.html","label":"nuernberg.de: BundID"},"checked":"2026-12-23"},
+        {"id":"mecklenburg-vorpommern","name":{"de":"MV-Serviceportal","en":"MV service portal"},"operator":"Land Mecklenburg-Vorpommern","description":{"de":"Das zentrale Verwaltungsportal des Landes. Ein Bürgerservice-Verzeichnis nennt die BundID als zentrales Nutzerkonto, die Mein-Unternehmenskonto-Anmeldung für Firmen bestätigt die IHK Schwerin. Eine amtliche Seite zur BundID für Privatpersonen wurde nicht gefunden.","en":"The state's central administrative portal. A citizen-service directory names BundID as the central user account; the IHK Schwerin confirms Mein Unternehmenskonto for companies. No official page about BundID for private persons was found."},"category":"portal","level":"state","region":"MV","url":"https://www.mv-serviceportal.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/mecklenburg-vorpommern/","label":"buergerservice.info: Mecklenburg-Vorpommern"},"checked":"2026-12-23"},
+        {"id":"schwerin","name":{"de":"Serviceportal der Landeshauptstadt Schwerin","en":"Service portal of the City of Schwerin"},"operator":"Landeshauptstadt Schwerin","description":{"de":"Die Stadt Schwerin stellte ihr Portal auf die BundID um. Der Nordkurier berichtete über die Löschung der alten Konten.","en":"The city of Schwerin switched its portal to BundID. The newspaper Nordkurier reported on the deletion of the old accounts."},"category":"portal","level":"municipal","region":"MV","url":"https://www.schwerin.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.nordkurier.de/regional/schwerin/konten-werden-geloescht-schwerin-startet-neues-portal-fuer-behoerdengaenge-3028599","label":"Nordkurier: Umstellung auf BundID"},"checked":"2026-12-23"},
+        {"id":"brandenburg","name":{"de":"Serviceportal Brandenburg","en":"Service portal Brandenburg"},"operator":"Land Brandenburg","description":{"de":"Ein Bürgerservice-Verzeichnis nennt die BundID für Online-Anträge in Brandenburg. Für Unternehmen empfiehlt das Landesamt für Umwelt Mein Unternehmenskonto. Eine amtliche Seite zur BundID wurde nicht gefunden.","en":"A citizen-service directory names BundID for online applications in Brandenburg. For companies the State Office for the Environment recommends Mein Unternehmenskonto. No official page about BundID was found."},"category":"portal","level":"state","region":"BB","url":"https://service.brandenburg.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/brandenburg/","label":"buergerservice.info: Brandenburg"},"checked":"2026-12-23"},
+        {"id":"saarland","name":{"de":"Serviceportal Saarland","en":"Service portal Saarland"},"operator":"Saarland","description":{"de":"Ein Bürgerservice-Verzeichnis nennt die BundID als Nutzerkonto für das Serviceportal des Saarlandes. Eine amtliche Bestätigung wurde nicht gefunden.","en":"A citizen-service directory names BundID as the user account for Saarland's service portal. No official confirmation was found."},"category":"portal","level":"state","region":"SL","url":"https://service.saarland.de/","usage":"login","confidence":"secondary","source":{"url":"https://www.buergerservice.info/saarland/","label":"buergerservice.info: Saarland"},"checked":"2026-12-23"}
         ]}''')
         # --- DATA END ---
 
@@ -103,7 +103,7 @@
         # One searchable text per entry, in both languages, so a search in German also finds the English wording.
         for _entry in SERVICES:
             _entry["haystack"] = " ".join([
-                _entry["name"]["de"], _entry["name"]["en"], _entry["desc"]["de"], _entry["desc"]["en"],
+                _entry["name"]["de"], _entry["name"]["en"], _entry["description"]["de"], _entry["description"]["en"],
                 _entry["operator"], DATA["regions"][_entry["region"]]["de"], DATA["regions"][_entry["region"]]["en"],
                 DATA["categories"][_entry["category"]]["de"], DATA["categories"][_entry["category"]]["en"],
             ]).lower()
@@ -116,11 +116,11 @@
             "site_name":      {"de": "BundID-Verzeichnis", "en": "BundID directory"},
             "unofficial":     {"de": "Inoffiziell", "en": "Unofficial"},
             "skip":           {"de": "Zum Inhalt springen", "en": "Skip to content"},
-            "nav_home":       {"de": "Start", "en": "Home"},
-            "nav_directory":  {"de": "Verzeichnis", "en": "Directory"},
-            "nav_start":      {"de": "BundID holen", "en": "Get BundID"},
-            "nav_states":     {"de": "Länder", "en": "States"},
-            "nav_cities":     {"de": "Städte", "en": "Cities"},
+            "menu_home":       {"de": "Start", "en": "Home"},
+            "menu_directory":  {"de": "Verzeichnis", "en": "Directory"},
+            "menu_start":      {"de": "BundID holen", "en": "Get BundID"},
+            "menu_states":     {"de": "Länder", "en": "States"},
+            "menu_cities":     {"de": "Städte", "en": "Cities"},
             "title_cities":   {"de": "Städte im Vergleich", "en": "Cities compared"},
             "cities_lead":    {"de": "Wie viele alltägliche Behördengänge lassen sich in einer Stadt online mit der BundID erledigen? Der Wert zeigt, was wir belegen konnten.",
                                "en": "How many everyday errands can be done online with BundID in a city? The score shows what we were able to confirm."},
@@ -140,7 +140,7 @@
             "band_little":    {"de": "Wenig belegt", "en": "Little confirmed"},
             "band_none":      {"de": "Zu wenige Prüfungen", "en": "Too few checks"},
             "score_label":    {"de": "Wert", "en": "Score"},
-            "rank_label":     {"de": "Platz {n}", "en": "Rank {n}"},
+            "rank_label":     {"de": "Platz {number}", "en": "Rank {number}"},
             "checks_done":    {"de": "{verified} von {done} Prüfungen bestätigt", "en": "{verified} of {done} checks confirmed"},
             "checks_few":     {"de": "Nur {done} von {total} Prüfungen möglich, nötig sind {minimum}.", "en": "Only {done} of {total} checks were possible, {minimum} are needed."},
             "city_status_verified":  {"de": "BundID bestätigt", "en": "BundID confirmed"},
@@ -155,8 +155,8 @@
             "city_checked":   {"de": "Geprüft am {date}", "en": "Checked on {date}"},
             "city_all":       {"de": "Alle Städte", "en": "All cities"},
             "city_full_page": {"de": "Seite ansehen", "en": "Open page"},
-            "nav_about":      {"de": "Methode", "en": "Method"},
-            "nav_api":        {"de": "Daten (JSON)", "en": "Data (JSON)"},
+            "menu_about":      {"de": "Methode", "en": "Method"},
+            "menu_api":        {"de": "Daten (JSON)", "en": "Data (JSON)"},
             "meta_description": {
                 "de": "Behördengänge digital erledigen: Inoffizielles, belegtes Verzeichnis deutscher Online-Dienste mit BundID-Anmeldung, nach Lebenslage und Bundesland.",
                 "en": "Handle government errands online: unofficial, source-linked directory of German online services with BundID login, by life situation and state.",
@@ -173,10 +173,10 @@
             "hero_button":    {"de": "Suchen", "en": "Search"},
             "popular":        {"de": "Häufig gesucht:", "en": "Often searched:"},
             "what_title":     {"de": "Was möchten Sie erledigen?", "en": "What do you want to get done?"},
-            "tile_count":     {"de": "{n} Dienste", "en": "{n} services"},
+            "tile_count":     {"de": "{number} Dienste", "en": "{number} services"},
             "tile_region_title": {"de": "Meine Stadt, mein Land", "en": "My city, my state"},
             "tile_region_text": {"de": "Landesportale und Städte, bei denen die BundID funktioniert.", "en": "State portals and cities where BundID works."},
-            "tile_region_count": {"de": "{n} Bundesländer", "en": "{n} states"},
+            "tile_region_count": {"de": "{number} Bundesländer", "en": "{number} states"},
             "start_title":    {"de": "Neu bei der BundID?", "en": "New to BundID?"},
             "start_lead": {
                 "de": "Die BundID ist Ihr digitaler Ausweis für Behörden-Websites. Mit einem Personalausweis mit Online-Funktion und einem NFC-Smartphone ist sie in wenigen Minuten angelegt.",
@@ -186,7 +186,7 @@
             "featured_title": {"de": "Häufig genutzte Dienste", "en": "Frequently used services"},
             "states_title":   {"de": "Ihr Bundesland, Ihre Stadt", "en": "Your state, your city"},
             "states_lead":    {"de": "Landesportale und Städte, die die BundID akzeptieren.", "en": "State portals and cities that accept BundID."},
-            "state_count":    {"de": "{n} Einträge", "en": "{n} entries"},
+            "state_count":    {"de": "{number} Einträge", "en": "{number} entries"},
             "state_count_one": {"de": "1 Eintrag", "en": "1 entry"},
             "state_count_none": {"de": "noch keine Einträge", "en": "no entries yet"},
             "notice_title":   {"de": "Nicht vollständig", "en": "Not complete"},
@@ -277,7 +277,7 @@
             # state pages
             "title_states":   {"de": "Bundesländer", "en": "States"},
             "states_page_lead": {"de": "Wählen Sie Ihr Land, um dessen Portal und die Städte mit BundID-Anmeldung zu sehen.", "en": "Choose your state to see its portal and the cities with BundID login."},
-            "land_federal":   {"de": "Bundesweite Dienste gelten in jedem Land: {n} Einträge, zum Beispiel Familienkasse, BAföG oder Elterngeld.", "en": "Nationwide services apply in every state: {n} entries, for example Family Benefits Office, BAföG or parental allowance."},
+            "land_federal":   {"de": "Bundesweite Dienste gelten in jedem Land: {number} Einträge, zum Beispiel Familienkasse, BAföG oder Elterngeld.", "en": "Nationwide services apply in every state: {number} entries, for example Family Benefits Office, BAföG or parental allowance."},
             "land_federal_link": {"de": "Alle bundesweiten Dienste", "en": "All nationwide services"},
             "land_entries":   {"de": "Portale und Städte", "en": "Portals and cities"},
 
@@ -353,12 +353,12 @@
         #  Helpers
         # ---------------------------------------------------------------------------------------------------------
         def choose_language(request, set_cookie):
-            """?lang=de|en wins and is remembered in a cookie; then the cookie; then the browser's language; then German."""
-            wanted = request.query.get("lang")
+            """?language=de|en wins and is remembered in a cookie; then the cookie; then the browser's language; then German."""
+            wanted = request.query.get("language")
             if wanted in ("de", "en"):
-                set_cookie("lang", wanted, max_age=31536000)
+                set_cookie("language", wanted, max_age=31536000)
                 return wanted
-            saved = request.cookies.get("lang")
+            saved = request.cookies.get("language")
             if saved in ("de", "en"):
                 return saved
             for part in request.headers.get("accept-language", "").split(","):
@@ -395,37 +395,37 @@
             return request.path + ("?" + query if query else "")
 
 
-        def format_date(iso_date, lang):
+        def format_date(iso_date, language):
             year, month, day = iso_date.split("-")
-            return "%s.%s.%s" % (day, month, year) if lang == "de" else iso_date
+            return "%s.%s.%s" % (day, month, year) if language == "de" else iso_date
 
 
-        def describe(entry, lang):
+        def describe(entry, language):
             """One entry with the texts in the reader's language, ready for a template."""
             return SimpleNamespace(
-                id=entry["id"], name=entry["name"][lang], desc=entry["desc"][lang], operator=entry["operator"],
+                id=entry["id"], name=entry["name"][language], description=entry["description"][language], operator=entry["operator"],
                 url=entry["url"], usage=entry["usage"], confidence=entry["confidence"],
-                category_key=entry["category"], category=DATA["categories"][entry["category"]][lang],
-                level_key=entry["level"], level=DATA["levels"][entry["level"]][lang],
-                region_key=entry["region"], region=DATA["regions"][entry["region"]][lang],
+                category_key=entry["category"], category=DATA["categories"][entry["category"]][language],
+                level_key=entry["level"], level=DATA["levels"][entry["level"]][language],
+                region_key=entry["region"], region=DATA["regions"][entry["region"]][language],
                 source_url=entry["source"]["url"], source_label=entry["source"]["label"],
-                checked=format_date(entry["checked"], lang),
-                note=entry.get("note", {}).get(lang),
+                checked=format_date(entry["checked"], language),
+                note=entry.get("note", {}).get(language),
             )
 
 
-        def describe_event(event, lang):
+        def describe_event(event, language):
             return SimpleNamespace(
-                id=event["id"], icon=event["icon"], hue=event["hue"], title=event["title"][lang], lead=event["lead"][lang],
+                id=event["id"], icon=event["icon"], hue=event["hue"], title=event["title"][language], lead=event["lead"][language],
                 service_ids=event["services"], count=len(event["services"]),
-                tips=[(tip[lang], tip["source"]) for tip in event.get("tips", [])],
+                tips=[(tip[language], tip["source"]) for tip in event.get("tips", [])],
             )
 
 
         # Everything that does not change between requests is worked out once, when the program starts.
-        VIEWS = {lang: {entry["id"]: describe(entry, lang) for entry in SERVICES} for lang in ("de", "en")}
-        EVENT_VIEWS = {lang: [describe_event(event, lang) for event in DATA["lifeevents"]] for lang in ("de", "en")}
-        EVENT_VIEW_BY_ID = {lang: {view.id: view for view in views} for lang, views in EVENT_VIEWS.items()}
+        VIEWS = {language: {entry["id"]: describe(entry, language) for entry in SERVICES} for language in ("de", "en")}
+        EVENT_VIEWS = {language: [describe_event(event, language) for event in DATA["lifeevents"]] for language in ("de", "en")}
+        EVENT_VIEW_BY_ID = {language: {view.id: view for view in views} for language, views in EVENT_VIEWS.items()}
         EVENTS_OF = {entry["id"]: [event["id"] for event in DATA["lifeevents"] if entry["id"] in event["services"]] for entry in SERVICES}
         LOCAL_COUNT = {code: sum(1 for entry in SERVICES if entry["region"] == code) for code in STATES}
         FEDERAL_COUNT = sum(1 for entry in SERVICES if entry["level"] == "federal")
@@ -451,33 +451,33 @@
         RATINGS = {city["id"]: rate_city(city) for city in RATING["cities"]}
         CITY_BY_ID = {city["id"]: city for city in RATING["cities"]}
         # best first: the score, then the number of confirmed services, then the number of completed checks; unrated cities last
-        CITY_ORDER = sorted(CITY_BY_ID, key=lambda cid: (RATINGS[cid]["score"] is None, -(RATINGS[cid]["score"] or 0), -RATINGS[cid]["verified"],
-                                                         -RATINGS[cid]["done"], CITY_BY_ID[cid]["name"]["de"]))
+        CITY_ORDER = sorted(CITY_BY_ID, key=lambda city_id: (RATINGS[city_id]["score"] is None, -(RATINGS[city_id]["score"] or 0), -RATINGS[city_id]["verified"],
+                                                         -RATINGS[city_id]["done"], CITY_BY_ID[city_id]["name"]["de"]))
 
 
-        def describe_city(city, lang):
+        def describe_city(city, language):
             counts = RATINGS[city["id"]]
             rank = CITY_ORDER.index(city["id"]) + 1 if counts["score"] is not None else 0
             rows = []
             for item in CHECKLIST:
                 found = city["items"][item["id"]]
-                rows.append(SimpleNamespace(key=item["id"], label=item["name"][lang], status=found["status"],
+                rows.append(SimpleNamespace(key=item["id"], label=item["name"][language], status=found["status"],
                                             url=found.get("url", ""), login_url=found.get("login_url", "")))
-            return SimpleNamespace(id=city["id"], name=city["name"][lang], rank=rank, rows=rows, portal=city["portal"],
-                                   state=DATA["regions"][city["region"]][lang], checked=format_date(city["checked"], lang), total=len(CHECKLIST),
+            return SimpleNamespace(id=city["id"], name=city["name"][language], rank=rank, rows=rows, portal=city["portal"],
+                                   state=DATA["regions"][city["region"]][language], checked=format_date(city["checked"], language), total=len(CHECKLIST),
                                    **counts)
 
 
-        CITY_VIEWS = {lang: [describe_city(CITY_BY_ID[cid], lang) for cid in CITY_ORDER] for lang in ("de", "en")}
-        CITY_VIEW_BY_ID = {lang: {view.id: view for view in views} for lang, views in CITY_VIEWS.items()}
+        CITY_VIEWS = {language: [describe_city(CITY_BY_ID[city_id], language) for city_id in CITY_ORDER] for language in ("de", "en")}
+        CITY_VIEW_BY_ID = {language: {view.id: view for view in views} for language, views in CITY_VIEWS.items()}
 
 
         def start_page(request, set_cookie, set_header):
-            """Everything a page needs about language, state and wording.  Returns `ui`: ui.lang, ui.t(...), ui.pick(...), ui.region ..."""
-            lang = choose_language(request, set_cookie)
+            """Everything a page needs about language, state and wording.  Returns `interface`: interface.language, interface.translate(...), interface.pick(...), interface.region ..."""
+            language = choose_language(request, set_cookie)
             region = choose_region(request, set_cookie)
             set_header("Vary", "Accept-Language, Cookie")
-            set_header("Content-Language", lang)
+            set_header("Content-Language", language)
             # No inline scripts or styles anywhere: the browser may refuse everything but our own files.
             set_header("Content-Security-Policy",
                        "default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; "
@@ -485,30 +485,30 @@
             set_header("Referrer-Policy", "no-referrer")
             set_header("Speculation-Rules", '"/assets/speculation.json"')
 
-            def t(key, **values):
-                text = TEXT[key][lang]
+            def translate(key, **values):
+                text = TEXT[key][language]
                 return text.format(**values) if values else text
 
             def pick(translations):
-                return translations[lang]
+                return translations[language]
 
             return SimpleNamespace(
-                lang=lang, t=t, pick=pick, region=region,
-                region_name=DATA["regions"][region][lang] if region else "",
-                state_options=[(code, DATA["regions"][code][lang]) for code in STATES],
-                switch={"de": change_query(request, lang="de", page=None), "en": change_query(request, lang="en", page=None)},
+                language=language, translate=translate, pick=pick, region=region,
+                region_name=DATA["regions"][region][language] if region else "",
+                state_options=[(code, DATA["regions"][code][language]) for code in STATES],
+                switch={"de": change_query(request, language="de", page=None), "en": change_query(request, language="en", page=None)},
             )
 
 
-        def count_text(ui, n):
-            if n == 0:
-                return ui.t("state_count_none")
-            return ui.t("state_count_one") if n == 1 else ui.t("state_count", n=n)
+        def count_text(interface, number):
+            if number == 0:
+                return interface.translate("state_count_none")
+            return interface.translate("state_count_one") if number == 1 else interface.translate("state_count", number=number)
 
 
         def find_entries(params):
-            """The entries that match q / category / level / region / usage (values that are not known are ignored)."""
-            words = params.get("q", "").lower().split()[:8]
+            """The entries that match search / category / level / region / usage (values that are not known are ignored)."""
+            words = params.get("search", "").lower().split()[:8]
             category, level = params.get("category", ""), params.get("level", "")
             region, usage = params.get("region", ""), params.get("usage", "")
             found = []
@@ -526,14 +526,14 @@
                     continue
                 found.append(entry)
 
-            found.sort(key=lambda e: (LEVEL_ORDER[e["level"]], DATA["regions"][e["region"]]["de"], e["name"]["de"].lower()))
+            found.sort(key=lambda entry: (LEVEL_ORDER[entry["level"]], DATA["regions"][entry["region"]]["de"], entry["name"]["de"].lower()))
             return found
 
 
         def entries_of_region(code):
             """State portal first, then the cities, of one state."""
             found = [entry for entry in SERVICES if entry["region"] == code]
-            found.sort(key=lambda e: (LEVEL_ORDER[e["level"]], e["name"]["de"].lower()))
+            found.sort(key=lambda entry: (LEVEL_ORDER[entry["level"]], entry["name"]["de"].lower()))
             return found
 
 
@@ -543,8 +543,8 @@
             return [entry for entry in entries_of_region(code) if entry["category"] in areas and entry["id"] not in event["services"]]
 
 
-        def not_included_in(code, lang):
-            return [(item["name"][lang], item["reason"][lang], item.get("url"))
+        def not_included_in(code, language):
+            return [(item["name"][language], item["reason"][language], item.get("url"))
                     for item in DATA["not_included"] if item.get("region") == code]
 
 
@@ -553,8 +553,8 @@
             return {key: value for key, value in entry.items() if key != "haystack"}
 
 
-        def options(group, lang, skip=()):
-            return [(code, label[lang]) for code, label in DATA[group].items() if code not in skip]
+        def options(group, language, skip=()):
+            return [(code, label[language]) for code, label in DATA[group].items() if code not in skip]
 
 
         def host_of(address):
@@ -619,7 +619,7 @@
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
         body {
             margin: 0; background: var(--paper); color: var(--ink);
-            font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            font: 1rem/1.6 system-interface, -apple-system, "Segoe UI", Roboto, sans-serif;
         }
         a { color: var(--accent); text-underline-offset: 0.16em; }
         a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
@@ -779,13 +779,13 @@
         .badge.band-broad { background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
         .badge.band-partial { background: var(--warn-bg); border-color: var(--warn-line); }
         table.checks td:nth-child(3) { font-size: 0.88rem; }
-        .st { display: inline-block; font-size: 0.82rem; padding: 0.05em 0.6em; border-radius: 999px; border: 1px solid var(--line); background: var(--soft-bg); white-space: nowrap; }
-        .st::before { margin-right: 0.35em; }
-        .st-verified { background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
-        .st-verified::before { content: "\2713"; }
-        .st-online::before { content: "\25CB"; }
-        .st-notfound::before { content: "\2013"; }
-        .st-unchecked::before { content: "?"; }
+        .status { display: inline-block; font-size: 0.82rem; padding: 0.05em 0.6em; border-radius: 999px; border: 1px solid var(--line); background: var(--soft-bg); white-space: nowrap; }
+        .status::before { margin-right: 0.35em; }
+        .status-verified { background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
+        .status-verified::before { content: "\2713"; }
+        .status-online::before { content: "\25CB"; }
+        .status-notfound::before { content: "\2013"; }
+        .status-unchecked::before { content: "?"; }
         ol.plain { margin: 0.4rem 0 0; padding-left: 1.4rem; }
         .muted { color: var(--muted); }
 
@@ -821,40 +821,40 @@
 
     <layout>
         <!doctype html>
-        <html lang="<show value="ui.lang" />">
+        <html lang="<show value="interface.language" />">
             <head>
                 <meta charset="utf-8">
                 <meta name="viewport" content="width=device-width, initial-scale=1">
-                <meta name="description" content="<show value="ui.t('meta_description')" />">
+                <meta name="description" content="<show value="interface.translate('meta_description')" />">
                 <meta name="color-scheme" content="light dark">
-                <title><show value="(page_title + ' | ' if page_title else '') + ui.t('site_name')" /></title>
+                <title><show value="(page_title + ' | ' if page_title else '') + interface.translate('site_name')" /></title>
                 <link rel="icon" href="data:,">
                 <include_stylesheet />
             </head>
 
             <body>
-                <a class="skip" href="#main"><show value="ui.t('skip')" /></a>
+                <a class="skip" href="#main"><show value="interface.translate('skip')" /></a>
 
                 <header class="top">
                     <div class="wrap">
-                        <a class="brand" href="/"><show value="ui.t('site_name')" /></a>
-                        <span class="tag"><show value="ui.t('unofficial')" /></span>
+                        <a class="brand" href="/"><show value="interface.translate('site_name')" /></a>
+                        <span class="tag"><show value="interface.translate('unofficial')" /></span>
 
-                        <nav aria-label="<show value="ui.t('site_name')" />">
-                            <a href="/" class="<show value="'on' if nav == 'home' else ''" />"><show value="ui.t('nav_home')" /></a>
-                            <a href="/verzeichnis" class="<show value="'on' if nav == 'directory' else ''" />"><show value="ui.t('nav_directory')" /></a>
-                            <a href="/land" class="<show value="'on' if nav == 'states' else ''" />"><show value="ui.t('nav_states')" /></a>
-                            <a href="/staedte" class="<show value="'on' if nav == 'cities' else ''" />"><show value="ui.t('nav_cities')" /></a>
-                            <a href="/start" class="<show value="'on' if nav == 'start' else ''" />"><show value="ui.t('nav_start')" /></a>
-                            <a href="/about" class="<show value="'on' if nav == 'about' else ''" />"><show value="ui.t('nav_about')" /></a>
+                        <nav aria-label="<show value="interface.translate('site_name')" />">
+                            <a href="/" class="<show value="'on' if active_menu_item == 'home' else ''" />"><show value="interface.translate('menu_home')" /></a>
+                            <a href="/verzeichnis" class="<show value="'on' if active_menu_item == 'directory' else ''" />"><show value="interface.translate('menu_directory')" /></a>
+                            <a href="/land" class="<show value="'on' if active_menu_item == 'states' else ''" />"><show value="interface.translate('menu_states')" /></a>
+                            <a href="/staedte" class="<show value="'on' if active_menu_item == 'cities' else ''" />"><show value="interface.translate('menu_cities')" /></a>
+                            <a href="/start" class="<show value="'on' if active_menu_item == 'start' else ''" />"><show value="interface.translate('menu_start')" /></a>
+                            <a href="/about" class="<show value="'on' if active_menu_item == 'about' else ''" />"><show value="interface.translate('menu_about')" /></a>
                         </nav>
 
                         <div class="languages" role="group" aria-label="Language / Sprache">
-                            <if condition="ui.lang == 'de'">
+                            <if condition="interface.language == 'de'">
                                 <strong lang="de" aria-current="true">DE</strong>
-                                <a lang="en" hreflang="en" href="<show value="ui.switch['en']" />">EN</a>
+                                <a lang="en" hreflang="en" href="<show value="interface.switch['en']" />">EN</a>
                             <otherwise />
-                                <a lang="de" hreflang="de" href="<show value="ui.switch['de']" />">DE</a>
+                                <a lang="de" hreflang="de" href="<show value="interface.switch['de']" />">DE</a>
                                 <strong lang="en" aria-current="true">EN</strong>
                             </if>
                         </div>
@@ -867,9 +867,9 @@
 
                 <footer>
                     <div class="wrap">
-                        <p><show value="ui.t('footer_unofficial')" /></p>
-                        <p><show value="ui.t('footer_cookies')" /></p>
-                        <p><show value="ui.t('data_version', version=data_version)" /> | <a href="/api/services"><show value="ui.t('nav_api')" /></a></p>
+                        <p><show value="interface.translate('footer_unofficial')" /></p>
+                        <p><show value="interface.translate('footer_cookies')" /></p>
+                        <p><show value="interface.translate('data_version', version=data_version)" /> | <a href="/api/services"><show value="interface.translate('menu_api')" /></a></p>
                     </div>
                 </footer>
 
@@ -880,51 +880,51 @@
 
 
     <partial name="entry_card">
-        <!-- One entry in a list.  Needs:  e (from VIEWS[...]), ui -->
+        <!-- One entry in a list.  Needs:  entry (from VIEWS[...]), interface -->
         <li class="card">
             <div class="badges">
-                <span class="badge"><show value="e.level" /><if condition="e.level_key != 'federal'">: <show value="e.region" /></if></span>
-                <span class="badge"><show value="e.category" /></span>
-                <span class="badge"><show value="ui.t('usage_' + e.usage)" /></span>
-                <span class="badge <show value="e.confidence" />"><show value="ui.t(e.confidence)" /></span>
+                <span class="badge"><show value="entry.level" /><if condition="entry.level_key != 'federal'">: <show value="entry.region" /></if></span>
+                <span class="badge"><show value="entry.category" /></span>
+                <span class="badge"><show value="interface.translate('usage_' + entry.usage)" /></span>
+                <span class="badge <show value="entry.confidence" />"><show value="interface.translate(entry.confidence)" /></span>
             </div>
 
-            <h3><a href="/e/<show value="e.id" />"><show value="e.name" /></a></h3>
-            <p class="grow"><show value="e.desc" /></p>
+            <h3><a href="/entry/<show value="entry.id" />"><show value="entry.name" /></a></h3>
+            <p class="grow"><show value="entry.description" /></p>
 
             <div class="links">
-                <a class="btn" href="<show value="e.url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('open_service')" /></a>
-                <a href="/e/<show value="e.id" />"><show value="ui.t('details')" /></a>
+                <a class="btn" href="<show value="entry.url" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('open_service')" /></a>
+                <a href="/entry/<show value="entry.id" />"><show value="interface.translate('details')" /></a>
             </div>
-            <p class="meta"><show value="ui.t('checked')" />: <show value="e.checked" /></p>
+            <p class="meta"><show value="interface.translate('checked')" />: <show value="entry.checked" /></p>
         </li>
     </partial>
 
 
     <partial name="topic_tile">
-        <!-- A big tile for a topic.  Needs:  ev (from EVENT_VIEWS[...]), ui -->
-        <a class="tile hue-<show value="ev.hue" />" href="/thema/<show value="ev.id" />">
-            <span class="tile-icon" aria-hidden="true"><show value="ev.icon" /></span>
-            <span class="tile-title"><show value="ev.title" /></span>
-            <span class="tile-text"><show value="ev.lead" /></span>
-            <span class="tile-count"><show value="ui.t('tile_count', n=ev.count)" /></span>
+        <!-- A big tile for a topic.  Needs:  event (from EVENT_VIEWS[...]), interface -->
+        <a class="tile hue-<show value="event.hue" />" href="/thema/<show value="event.id" />">
+            <span class="tile-icon" aria-hidden="true"><show value="event.icon" /></span>
+            <span class="tile-title"><show value="event.title" /></span>
+            <span class="tile-text"><show value="event.lead" /></span>
+            <span class="tile-count"><show value="interface.translate('tile_count', number=event.count)" /></span>
         </a>
     </partial>
 
 
     <partial name="region_picker">
-        <!-- Lets the visitor choose a state.  Needs:  ui, action (where the form goes) -->
+        <!-- Lets the visitor choose a state.  Needs:  interface, action (where the form goes) -->
         <form class="picker" method="get" action="<show value="action" />">
             <div>
-                <label for="land"><show value="ui.t('region_label')" /></label>
+                <label for="land"><show value="interface.translate('region_label')" /></label>
                 <select id="land" name="land">
-                    <option value="-"><show value="ui.t('region_clear')" /></option>
-                    <repeat for="code, label" in="ui.state_options">
-                        <option value="<show value="code" />"<show value="' selected' if ui.region == code else ''" />><show value="label" /></option>
+                    <option value="-"><show value="interface.translate('region_clear')" /></option>
+                    <repeat for="code, label" in="interface.state_options">
+                        <option value="<show value="code" />"<show value="' selected' if interface.region == code else ''" />><show value="label" /></option>
                     </repeat>
                 </select>
             </div>
-            <button class="primary" type="submit"><show value="ui.t('region_show')" /></button>
+            <button class="primary" type="submit"><show value="interface.translate('region_show')" /></button>
         </form>
     </partial>
 
@@ -935,67 +935,67 @@
     <page address="/" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
+            interface = start_page(request, set_cookie, set_header)
             page_title = ""
-            nav = "home"
+            active_menu_item = "home"
             data_version = DATA["version"]
 
-            events = EVENT_VIEWS[ui.lang]
-            featured = [VIEWS[ui.lang][service_id] for service_id in DATA["featured"]]
-            states = [(code, name, count_text(ui, LOCAL_COUNT[code])) for code, name in ui.state_options]
-            popular = ["Kindergeld", "BAföG", "Wohngeld", "Kfz", "Führungszeugnis", "Köln"] if ui.lang == "de" \
+            events = EVENT_VIEWS[interface.language]
+            featured = [VIEWS[interface.language][service_id] for service_id in DATA["featured"]]
+            states = [(code, name, count_text(interface, LOCAL_COUNT[code])) for code, name in interface.state_options]
+            popular = ["Kindergeld", "BAföG", "Wohngeld", "Kfz", "Führungszeugnis", "Köln"] if interface.language == "de" \
                 else ["child benefit", "BAföG", "housing", "vehicle", "certificate", "Cologne"]
         </logic>
 
         <content>
             <section class="hero">
-                <h1><show value="ui.t('hero_title')" /></h1>
-                <p class="lead"><show value="ui.t('hero_lead')" /></p>
+                <h1><show value="interface.translate('hero_title')" /></h1>
+                <p class="lead"><show value="interface.translate('hero_lead')" /></p>
 
                 <form class="searchbar" method="get" action="/verzeichnis" role="search">
-                    <input id="q" name="q" type="search" maxlength="80" placeholder="<show value="ui.t('hero_search_hint')" />" aria-label="<show value="ui.t('hero_search')" />">
-                    <button class="primary" type="submit"><show value="ui.t('hero_button')" /></button>
+                    <input id="search" name="search" type="search" maxlength="80" placeholder="<show value="interface.translate('hero_search_hint')" />" aria-label="<show value="interface.translate('hero_search')" />">
+                    <button class="primary" type="submit"><show value="interface.translate('hero_button')" /></button>
                 </form>
 
                 <div class="chips">
-                    <span><show value="ui.t('popular')" /></span>
+                    <span><show value="interface.translate('popular')" /></span>
                     <repeat for="word" in="popular">
-                        <a class="chip" href="/verzeichnis?q=<show value="word" />"><show value="word" /></a>
+                        <a class="chip" href="/verzeichnis?search=<show value="word" />"><show value="word" /></a>
                     </repeat>
                 </div>
             </section>
 
-            <h2><show value="ui.t('what_title')" /></h2>
+            <h2><show value="interface.translate('what_title')" /></h2>
             <div class="tiles">
-                <repeat for="ev" in="events">
-                    <include partial="topic_tile" ev="ev" ui="ui" />
+                <repeat for="event" in="events">
+                    <include partial="topic_tile" event="event" interface="interface" />
                 </repeat>
                 <a class="tile hue-slate" href="/land">
                     <span class="tile-icon" aria-hidden="true">🏛️</span>
-                    <span class="tile-title"><show value="ui.t('tile_region_title')" /></span>
-                    <span class="tile-text"><show value="ui.t('tile_region_text')" /></span>
-                    <span class="tile-count"><show value="ui.t('tile_region_count', n=len(STATES))" /></span>
+                    <span class="tile-title"><show value="interface.translate('tile_region_title')" /></span>
+                    <span class="tile-text"><show value="interface.translate('tile_region_text')" /></span>
+                    <span class="tile-count"><show value="interface.translate('tile_region_count', number=len(STATES))" /></span>
                 </a>
             </div>
 
             <section class="band">
                 <div>
-                    <h2><show value="ui.t('start_title')" /></h2>
-                    <p><show value="ui.t('start_lead')" /></p>
+                    <h2><show value="interface.translate('start_title')" /></h2>
+                    <p><show value="interface.translate('start_lead')" /></p>
                 </div>
-                <a class="btn" href="/start"><show value="ui.t('start_button')" /></a>
+                <a class="btn" href="/start"><show value="interface.translate('start_button')" /></a>
             </section>
 
-            <h2><show value="ui.t('featured_title')" /></h2>
+            <h2><show value="interface.translate('featured_title')" /></h2>
             <ul class="list">
-                <repeat for="e" in="featured">
-                    <include partial="entry_card" e="e" ui="ui" />
+                <repeat for="entry" in="featured">
+                    <include partial="entry_card" entry="entry" interface="interface" />
                 </repeat>
             </ul>
-            <p><a href="/verzeichnis"><show value="ui.t('all_entries')" /></a></p>
+            <p><a href="/verzeichnis"><show value="interface.translate('all_entries')" /></a></p>
 
-            <h2><show value="ui.t('states_title')" /></h2>
-            <p class="lead"><show value="ui.t('states_lead')" /></p>
+            <h2><show value="interface.translate('states_title')" /></h2>
+            <p class="lead"><show value="interface.translate('states_lead')" /></p>
             <div class="tiles">
                 <repeat for="code, name, count" in="states">
                     <a class="tile state" href="/land/<show value="code" />">
@@ -1006,8 +1006,8 @@
             </div>
 
             <div class="notice" role="note">
-                <strong><show value="ui.t('notice_title')" /></strong>
-                <p><show value="ui.t('notice', total=len(SERVICES))" /> <a href="/about"><show value="ui.t('notice_more')" /></a></p>
+                <strong><show value="interface.translate('notice_title')" /></strong>
+                <p><show value="interface.translate('notice', total=len(SERVICES))" /> <a href="/about"><show value="interface.translate('notice_more')" /></a></p>
             </div>
         </content>
 
@@ -1020,93 +1020,93 @@
     <page address="/thema/{event_id}" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            nav = "home"
+            interface = start_page(request, set_cookie, set_header)
+            active_menu_item = "home"
             data_version = DATA["version"]
 
             raw_event = EVENTS.get(route_parameters["event_id"])
-            ev = EVENT_VIEW_BY_ID[ui.lang].get(route_parameters["event_id"])
+            event = EVENT_VIEW_BY_ID[interface.language].get(route_parameters["event_id"])
 
-            if ev is None:
+            if event is None:
                 set_status(404)
-                page_title = ui.t("not_found_title")
+                page_title = interface.translate("not_found_title")
             else:
-                page_title = ev.title
-                services = [VIEWS[ui.lang][service_id] for service_id in ev.service_ids]
-                local = [VIEWS[ui.lang][entry["id"]] for entry in local_for_event(raw_event, ui.region)] if ui.region else []
-                skipped = not_included_in(ui.region, ui.lang) if ui.region else []
-                others = [other for other in EVENT_VIEWS[ui.lang] if other.id != ev.id]
+                page_title = event.title
+                services = [VIEWS[interface.language][service_id] for service_id in event.service_ids]
+                local = [VIEWS[interface.language][entry["id"]] for entry in local_for_event(raw_event, interface.region)] if interface.region else []
+                skipped = not_included_in(interface.region, interface.language) if interface.region else []
+                others = [other for other in EVENT_VIEWS[interface.language] if other.id != event.id]
         </logic>
 
         <content>
-            <if condition="ev is None">
-                <h1><show value="ui.t('not_found_title')" /></h1>
-                <p><a href="/"><show value="ui.t('back_home')" /></a></p>
+            <if condition="event is None">
+                <h1><show value="interface.translate('not_found_title')" /></h1>
+                <p><a href="/"><show value="interface.translate('back_home')" /></a></p>
             <otherwise />
-                <p class="crumbs"><a href="/"><show value="ui.t('nav_home')" /></a></p>
+                <p class="crumbs"><a href="/"><show value="interface.translate('menu_home')" /></a></p>
 
-                <div class="topic-head hue-<show value="ev.hue" />">
-                    <span class="tile-icon" aria-hidden="true"><show value="ev.icon" /></span>
-                    <h1><show value="ev.title" /></h1>
+                <div class="topic-head hue-<show value="event.hue" />">
+                    <span class="tile-icon" aria-hidden="true"><show value="event.icon" /></span>
+                    <h1><show value="event.title" /></h1>
                 </div>
-                <p class="lead"><show value="ev.lead" /></p>
+                <p class="lead"><show value="event.lead" /></p>
 
-                <h2 class="small"><show value="ui.t('steps_title')" /></h2>
+                <h2 class="small"><show value="interface.translate('steps_title')" /></h2>
                 <ol class="steps three">
-                    <li><div><h3><show value="ui.t('step1_title')" /></h3><p><show value="ui.t('step1_text')" /> <a href="/start"><show value="ui.t('start_button')" /></a></p></div></li>
-                    <li><div><h3><show value="ui.t('step2_title')" /></h3><p><show value="ui.t('step2_text')" /></p></div></li>
-                    <li><div><h3><show value="ui.t('step3_title')" /></h3><p><show value="ui.t('step3_text')" /></p></div></li>
+                    <li><div><h3><show value="interface.translate('step1_title')" /></h3><p><show value="interface.translate('step1_text')" /> <a href="/start"><show value="interface.translate('start_button')" /></a></p></div></li>
+                    <li><div><h3><show value="interface.translate('step2_title')" /></h3><p><show value="interface.translate('step2_text')" /></p></div></li>
+                    <li><div><h3><show value="interface.translate('step3_title')" /></h3><p><show value="interface.translate('step3_text')" /></p></div></li>
                 </ol>
 
-                <h2><show value="ui.t('services_title')" /></h2>
+                <h2><show value="interface.translate('services_title')" /></h2>
                 <ul class="list">
-                    <repeat for="e" in="services">
-                        <include partial="entry_card" e="e" ui="ui" />
+                    <repeat for="entry" in="services">
+                        <include partial="entry_card" entry="entry" interface="interface" />
                     </repeat>
                 </ul>
 
-                <h2><show value="ui.t('local_title', region=ui.region_name) if ui.region else ui.t('region_label')" /></h2>
-                <include partial="region_picker" ui="ui" action="request.path" />
-                <if condition="ui.region">
+                <h2><show value="interface.translate('local_title', region=interface.region_name) if interface.region else interface.translate('region_label')" /></h2>
+                <include partial="region_picker" interface="interface" action="request.path" />
+                <if condition="interface.region">
                     <ul class="list">
-                        <repeat for="e" in="local">
-                            <include partial="entry_card" e="e" ui="ui" />
+                        <repeat for="entry" in="local">
+                            <include partial="entry_card" entry="entry" interface="interface" />
                         <when_empty />
-                            <li class="card"><show value="ui.t('local_none')" /></li>
+                            <li class="card"><show value="interface.translate('local_none')" /></li>
                         </repeat>
                     </ul>
                     <if condition="skipped">
-                        <h2 class="small"><show value="ui.t('not_included_here')" /></h2>
+                        <h2 class="small"><show value="interface.translate('not_included_here')" /></h2>
                         <ul class="tips">
                             <repeat for="name, reason, link" in="skipped">
                                 <li><strong><show value="name" />:</strong> <show value="reason" />
-                                    <if condition="link"> <a href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('source')" /></a></if></li>
+                                    <if condition="link"> <a href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('source')" /></a></if></li>
                             </repeat>
                         </ul>
                     </if>
                 <otherwise />
-                    <p class="meta"><show value="ui.t('local_pick')" /></p>
+                    <p class="meta"><show value="interface.translate('local_pick')" /></p>
                 </if>
 
-                <if condition="ev.tips">
-                    <h2><show value="ui.t('tips_title')" /></h2>
-                    <ul class="tips hue-<show value="ev.hue" />">
-                        <repeat for="text, link" in="ev.tips">
+                <if condition="event.tips">
+                    <h2><show value="interface.translate('tips_title')" /></h2>
+                    <ul class="tips hue-<show value="event.hue" />">
+                        <repeat for="text, link" in="event.tips">
                             <li><show value="text" />
-                                <a class="meta" href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('source')" />: <show value="host_of(link)" /></a></li>
+                                <a class="meta" href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('source')" />: <show value="host_of(link)" /></a></li>
                         </repeat>
                     </ul>
                 </if>
 
                 <div class="notice" role="note">
-                    <strong><show value="ui.t('security_title')" /></strong>
-                    <p><show value="ui.t('security')" /></p>
+                    <strong><show value="interface.translate('security_title')" /></strong>
+                    <p><show value="interface.translate('security')" /></p>
                 </div>
 
-                <h2><show value="ui.t('more_topics')" /></h2>
+                <h2><show value="interface.translate('more_topics')" /></h2>
                 <div class="tiles">
                     <repeat for="other" in="others">
-                        <include partial="topic_tile" ev="other" ui="ui" />
+                        <include partial="topic_tile" event="other" interface="interface" />
                     </repeat>
                 </div>
             </if>
@@ -1121,51 +1121,51 @@
     <page address="/start" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("title_start")
-            nav = "start"
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("title_start")
+            active_menu_item = "start"
             data_version = DATA["version"]
             steps = START_STEPS
         </logic>
 
         <content>
-            <h1><show value="ui.t('title_start')" /></h1>
-            <p class="lead"><show value="ui.t('start_page_lead')" /></p>
+            <h1><show value="interface.translate('title_start')" /></h1>
+            <p class="lead"><show value="interface.translate('start_page_lead')" /></p>
 
             <ol class="steps">
                 <repeat for="step" in="steps">
                     <li>
                         <div>
-                            <h3><show value="ui.pick(step['title'])" /></h3>
-                            <p><show value="ui.pick(step['text'])" />
+                            <h3><show value="interface.pick(step['title'])" /></h3>
+                            <p><show value="interface.pick(step['text'])" />
                                 <if condition="step.get('link')"> <a href="<show value="step['link']" />" rel="noopener noreferrer" target="_blank"><show value="step['link_label']" /></a></if></p>
                         </div>
                     </li>
                 </repeat>
             </ol>
 
-            <h2><show value="ui.t('levels_title')" /></h2>
-            <p><show value="ui.t('levels_lead')" /></p>
+            <h2><show value="interface.translate('levels_title')" /></h2>
+            <p><show value="interface.translate('levels_lead')" /></p>
             <table class="levels">
-                <thead><tr><th scope="col"><show value="ui.t('level')" /></th><th scope="col">BundID</th></tr></thead>
+                <thead><tr><th scope="col"><show value="interface.translate('level')" /></th><th scope="col">BundID</th></tr></thead>
                 <tbody>
-                    <tr><td><strong><show value="ui.t('level_high')" /></strong></td><td><show value="ui.t('method_eid')" /></td></tr>
-                    <tr><td><strong><show value="ui.t('level_substantial')" /></strong></td><td><show value="ui.t('method_elster')" /></td></tr>
-                    <tr><td><strong><show value="ui.t('level_basic')" /></strong></td><td><show value="ui.t('method_password')" /></td></tr>
+                    <tr><td><strong><show value="interface.translate('level_high')" /></strong></td><td><show value="interface.translate('method_eid')" /></td></tr>
+                    <tr><td><strong><show value="interface.translate('level_substantial')" /></strong></td><td><show value="interface.translate('method_elster')" /></td></tr>
+                    <tr><td><strong><show value="interface.translate('level_basic')" /></strong></td><td><show value="interface.translate('method_password')" /></td></tr>
                 </tbody>
             </table>
-            <p class="meta"><show value="ui.t('levels_note')" />
-                <a href="https://service.wirtschaft.nrw/en/hilfe/nutzerkonto/" rel="noopener noreferrer" target="_blank"><show value="ui.t('levels_source')" /></a></p>
+            <p class="meta"><show value="interface.translate('levels_note')" />
+                <a href="https://service.wirtschaft.nrw/en/hilfe/nutzerkonto/" rel="noopener noreferrer" target="_blank"><show value="interface.translate('levels_source')" /></a></p>
 
             <div class="notice" role="note">
-                <strong><show value="ui.t('attack_title')" /></strong>
-                <p><show value="ui.t('attack_text')" />
-                    <a href="https://web.de/magazine/digital/bundid-konto-gesperrt-betroffene-42951652" rel="noopener noreferrer" target="_blank"><show value="ui.t('attack_source')" /></a></p>
+                <strong><show value="interface.translate('attack_title')" /></strong>
+                <p><show value="interface.translate('attack_text')" />
+                    <a href="https://web.de/magazine/digital/bundid-konto-gesperrt-betroffene-42951652" rel="noopener noreferrer" target="_blank"><show value="interface.translate('attack_source')" /></a></p>
             </div>
 
             <p class="links">
-                <a class="btn" href="https://id.bund.de" rel="noopener noreferrer" target="_blank"><show value="ui.t('open_bundid')" /></a>
-                <a class="btn ghost" href="/"><show value="ui.t('go_directory')" /></a>
+                <a class="btn" href="https://id.bund.de" rel="noopener noreferrer" target="_blank"><show value="interface.translate('open_bundid')" /></a>
+                <a class="btn ghost" href="/"><show value="interface.translate('go_directory')" /></a>
             </p>
         </content>
 
@@ -1178,16 +1178,16 @@
     <page address="/land" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("title_states")
-            nav = "states"
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("title_states")
+            active_menu_item = "states"
             data_version = DATA["version"]
-            states = [(code, name, count_text(ui, LOCAL_COUNT[code])) for code, name in ui.state_options]
+            states = [(code, name, count_text(interface, LOCAL_COUNT[code])) for code, name in interface.state_options]
         </logic>
 
         <content>
-            <h1><show value="ui.t('title_states')" /></h1>
-            <p class="lead"><show value="ui.t('states_page_lead')" /></p>
+            <h1><show value="interface.translate('title_states')" /></h1>
+            <p class="lead"><show value="interface.translate('states_page_lead')" /></p>
 
             <div class="tiles">
                 <repeat for="code, name, count" in="states">
@@ -1205,52 +1205,52 @@
     <page address="/land/{code}" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            nav = "states"
+            interface = start_page(request, set_cookie, set_header)
+            active_menu_item = "states"
             data_version = DATA["version"]
             code = route_parameters["code"].upper()
 
             if code not in STATES:
                 set_status(404)
-                page_title = ui.t("not_found_title")
+                page_title = interface.translate("not_found_title")
                 state_name = ""
             else:
-                state_name = DATA["regions"][code][ui.lang]
+                state_name = DATA["regions"][code][interface.language]
                 page_title = state_name
-                local = [VIEWS[ui.lang][entry["id"]] for entry in entries_of_region(code)]
-                skipped = not_included_in(code, ui.lang)
+                local = [VIEWS[interface.language][entry["id"]] for entry in entries_of_region(code)]
+                skipped = not_included_in(code, interface.language)
         </logic>
 
         <content>
             <if condition="code not in STATES">
-                <h1><show value="ui.t('not_found_title')" /></h1>
-                <p><a href="/land"><show value="ui.t('nav_states')" /></a></p>
+                <h1><show value="interface.translate('not_found_title')" /></h1>
+                <p><a href="/land"><show value="interface.translate('menu_states')" /></a></p>
             <otherwise />
-                <p class="crumbs"><a href="/land"><show value="ui.t('nav_states')" /></a></p>
+                <p class="crumbs"><a href="/land"><show value="interface.translate('menu_states')" /></a></p>
                 <h1><show value="state_name" /></h1>
-                <p class="lead"><show value="ui.t('land_federal', n=FEDERAL_COUNT)" />
-                    <a href="/verzeichnis?level=federal"><show value="ui.t('land_federal_link')" /></a></p>
+                <p class="lead"><show value="interface.translate('land_federal', number=FEDERAL_COUNT)" />
+                    <a href="/verzeichnis?level=federal"><show value="interface.translate('land_federal_link')" /></a></p>
 
-                <h2><show value="ui.t('land_entries')" /></h2>
+                <h2><show value="interface.translate('land_entries')" /></h2>
                 <ul class="list">
-                    <repeat for="e" in="local">
-                        <include partial="entry_card" e="e" ui="ui" />
+                    <repeat for="entry" in="local">
+                        <include partial="entry_card" entry="entry" interface="interface" />
                     <when_empty />
-                        <li class="card"><show value="ui.t('local_none')" /></li>
+                        <li class="card"><show value="interface.translate('local_none')" /></li>
                     </repeat>
                 </ul>
 
                 <if condition="skipped">
-                    <h2 class="small"><show value="ui.t('not_included_here')" /></h2>
+                    <h2 class="small"><show value="interface.translate('not_included_here')" /></h2>
                     <ul class="tips">
                         <repeat for="name, reason, link" in="skipped">
                             <li><strong><show value="name" />:</strong> <show value="reason" />
-                                <if condition="link"> <a href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('source')" /></a></if></li>
+                                <if condition="link"> <a href="<show value="link" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('source')" /></a></if></li>
                         </repeat>
                     </ul>
                 </if>
 
-                <p><a class="btn ghost" href="/land/<show value="code" />?land=<show value="code" />"><show value="ui.t('region_label')" />: <show value="state_name" /></a></p>
+                <p><a class="btn ghost" href="/land/<show value="code" />?land=<show value="code" />"><show value="interface.translate('region_label')" />: <show value="state_name" /></a></p>
             </if>
         </content>
 
@@ -1260,25 +1260,25 @@
     <page address="/staedte" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("title_cities")
-            nav = "cities"
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("title_cities")
+            active_menu_item = "cities"
             data_version = DATA["version"]
-            ranked = [city for city in CITY_VIEWS[ui.lang] if city.score is not None]
-            unrated = [city for city in CITY_VIEWS[ui.lang] if city.score is None]
-            checklist = [item["name"][ui.lang] for item in CHECKLIST]
+            ranked = [city for city in CITY_VIEWS[interface.language] if city.score is not None]
+            unrated = [city for city in CITY_VIEWS[interface.language] if city.score is None]
+            checklist = [item["name"][interface.language] for item in CHECKLIST]
         </logic>
 
         <content>
-            <h1><show value="ui.t('title_cities')" /></h1>
-            <p class="lead"><show value="ui.t('cities_lead')" /></p>
+            <h1><show value="interface.translate('title_cities')" /></h1>
+            <p class="lead"><show value="interface.translate('cities_lead')" /></p>
 
             <div class="notice" role="note">
-                <strong><show value="ui.t('cities_caution_title')" /></strong>
-                <p><show value="ui.t('cities_caution')" /></p>
+                <strong><show value="interface.translate('cities_caution_title')" /></strong>
+                <p><show value="interface.translate('cities_caution')" /></p>
             </div>
 
-            <h2><show value="ui.t('cities_ranked')" /></h2>
+            <h2><show value="interface.translate('cities_ranked')" /></h2>
             <ol class="ranking">
                 <repeat for="city" in="ranked">
                     <li class="card rank-card">
@@ -1287,32 +1287,32 @@
                             <h3><a href="/staedte/<show value="city.id" />"><show value="city.name" /></a>
                                 <span class="rank-state"><show value="city.state" /></span></h3>
                             <meter min="0" max="100" value="<show value="city.score" />"><show value="city.score" />%</meter>
-                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="ui.t('band_' + city.band)" /></span>
-                                <show value="ui.t('checks_done', verified=city.verified, done=city.done)" /></p>
+                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="interface.translate('band_' + city.band)" /></span>
+                                <show value="interface.translate('checks_done', verified=city.verified, done=city.done)" /></p>
                         </div>
-                        <div class="rank-score" aria-label="<show value="ui.t('score_label')" />">
-                            <strong><show value="city.score" /></strong><span><show value="ui.t('score_label')" /></span>
+                        <div class="rank-score" aria-label="<show value="interface.translate('score_label')" />">
+                            <strong><show value="city.score" /></strong><span><show value="interface.translate('score_label')" /></span>
                         </div>
                     </li>
                 </repeat>
             </ol>
 
-            <h2><show value="ui.t('cities_unrated')" /></h2>
-            <p><show value="ui.t('cities_unrated_note')" /></p>
+            <h2><show value="interface.translate('cities_unrated')" /></h2>
+            <p><show value="interface.translate('cities_unrated_note')" /></p>
             <ul class="list">
                 <repeat for="city" in="unrated">
                     <li class="card">
                         <h3><a href="/staedte/<show value="city.id" />"><show value="city.name" /></a>
                             <span class="rank-state"><show value="city.state" /></span></h3>
-                        <p class="rank-facts"><span class="badge"><show value="ui.t('band_none')" /></span>
-                            <show value="ui.t('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
+                        <p class="rank-facts"><span class="badge"><show value="interface.translate('band_none')" /></span>
+                            <show value="interface.translate('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
                     </li>
                 </repeat>
             </ul>
 
-            <h2><show value="ui.t('cities_how_title')" /></h2>
-            <p><show value="ui.t('cities_how', minimum=MIN_CHECKS)" /></p>
-            <h3 class="small"><show value="ui.t('cities_checklist')" /></h3>
+            <h2><show value="interface.translate('cities_how_title')" /></h2>
+            <p><show value="interface.translate('cities_how', minimum=MIN_CHECKS)" /></p>
+            <h3 class="small"><show value="interface.translate('cities_checklist')" /></h3>
             <ol class="plain">
                 <repeat for="name" in="checklist">
                     <li><show value="name" /></li>
@@ -1326,66 +1326,66 @@
     <page address="/staedte/{city_id}" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            nav = "cities"
+            interface = start_page(request, set_cookie, set_header)
+            active_menu_item = "cities"
             data_version = DATA["version"]
-            city = CITY_VIEW_BY_ID[ui.lang].get(route_parameters["city_id"])
+            city = CITY_VIEW_BY_ID[interface.language].get(route_parameters["city_id"])
             if city is None:
                 set_status(404)
-                page_title = ui.t("not_found_title")
+                page_title = interface.translate("not_found_title")
             else:
-                page_title = city.name + " | " + ui.t("title_cities")
-                portal = VIEWS[ui.lang][city.portal]
+                page_title = city.name + " | " + interface.translate("title_cities")
+                portal = VIEWS[interface.language][city.portal]
         </logic>
 
         <content>
             <if condition="city is None">
-                <h1><show value="ui.t('not_found_title')" /></h1>
-                <p><a href="/staedte"><show value="ui.t('title_cities')" /></a></p>
+                <h1><show value="interface.translate('not_found_title')" /></h1>
+                <p><a href="/staedte"><show value="interface.translate('title_cities')" /></a></p>
             <otherwise />
-                <p class="crumbs"><a href="/staedte"><show value="ui.t('city_all')" /></a></p>
+                <p class="crumbs"><a href="/staedte"><show value="interface.translate('city_all')" /></a></p>
                 <h1><show value="city.name" /> <span class="rank-state"><show value="city.state" /></span></h1>
 
                 <div class="card score-card">
                     <if condition="city.score is not None">
-                        <div class="rank-score big"><strong><show value="city.score" /></strong><span><show value="ui.t('score_label')" /></span></div>
+                        <div class="rank-score big"><strong><show value="city.score" /></strong><span><show value="interface.translate('score_label')" /></span></div>
                         <div class="rank-body">
                             <meter min="0" max="100" value="<show value="city.score" />"><show value="city.score" />%</meter>
-                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="ui.t('band_' + city.band)" /></span>
-                                <show value="ui.t('checks_done', verified=city.verified, done=city.done)" />
-                                <if condition="city.rank">&middot; <show value="ui.t('rank_label', n=city.rank)" /></if></p>
+                            <p class="rank-facts"><span class="badge band-<show value="city.band" />"><show value="interface.translate('band_' + city.band)" /></span>
+                                <show value="interface.translate('checks_done', verified=city.verified, done=city.done)" />
+                                <if condition="city.rank">&middot; <show value="interface.translate('rank_label', number=city.rank)" /></if></p>
                         </div>
                     <otherwise />
                         <div class="rank-body">
-                            <p class="rank-facts"><span class="badge"><show value="ui.t('band_none')" /></span>
-                                <show value="ui.t('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
+                            <p class="rank-facts"><span class="badge"><show value="interface.translate('band_none')" /></span>
+                                <show value="interface.translate('checks_few', done=city.done, total=city.total, minimum=MIN_CHECKS)" /></p>
                         </div>
                     </if>
                 </div>
 
                 <table class="levels checks">
                     <thead>
-                        <tr><th scope="col"><show value="ui.t('city_service')" /></th><th scope="col"><show value="ui.t('city_result')" /></th><th scope="col"><show value="ui.t('city_evidence')" /></th></tr>
+                        <tr><th scope="col"><show value="interface.translate('city_service')" /></th><th scope="col"><show value="interface.translate('city_result')" /></th><th scope="col"><show value="interface.translate('city_evidence')" /></th></tr>
                     </thead>
                     <tbody>
                         <repeat for="row" in="city.rows">
                             <tr>
                                 <td><show value="row.label" /></td>
-                                <td><span class="st st-<show value="row.status" />"><show value="ui.t('city_status_' + row.status)" /></span></td>
+                                <td><span class="status status-<show value="row.status" />"><show value="interface.translate('city_status_' + row.status)" /></span></td>
                                 <td>
-                                    <if condition="row.url"><a href="<show value="row.url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('city_full_page')" /> (<show value="host_of(row.url)" />)</a></if>
-                                    <if condition="row.login_url"><br /><a href="<show value="row.login_url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('city_login_page')" /> (<show value="host_of(row.login_url)" />)</a></if>
+                                    <if condition="row.url"><a href="<show value="row.url" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('city_full_page')" /> (<show value="host_of(row.url)" />)</a></if>
+                                    <if condition="row.login_url"><br /><a href="<show value="row.login_url" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('city_login_page')" /> (<show value="host_of(row.login_url)" />)</a></if>
                                 </td>
                             </tr>
                         </repeat>
                     </tbody>
                 </table>
 
-                <p class="muted"><show value="ui.t('city_checked', date=city.checked)" />. <a href="/e/<show value="city.portal" />"><show value="ui.t('city_portal')" />: <show value="portal.name" /></a></p>
+                <p class="muted"><show value="interface.translate('city_checked', date=city.checked)" />. <a href="/entry/<show value="city.portal" />"><show value="interface.translate('city_portal')" />: <show value="portal.name" /></a></p>
 
                 <div class="notice" role="note">
-                    <strong><show value="ui.t('cities_caution_title')" /></strong>
-                    <p><show value="ui.t('cities_caution')" /></p>
+                    <strong><show value="interface.translate('cities_caution_title')" /></strong>
+                    <p><show value="interface.translate('cities_caution')" /></p>
                 </div>
             </if>
         </content>
@@ -1399,40 +1399,40 @@
     <page address="/verzeichnis" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("title_directory")
-            nav = "directory"
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("title_directory")
+            active_menu_item = "directory"
             data_version = DATA["version"]
 
-            params = {key: query_parameters.get(key, "").strip()[:80] for key in ("q", "category", "level", "region", "usage", "page")}
+            params = {key: query_parameters.get(key, "").strip()[:80] for key in ("search", "category", "level", "region", "usage", "page")}
             matches = find_entries(params)
             pages = max(1, -(-len(matches) // PAGE_SIZE))
             page = page_number(params, pages)
-            shown = [VIEWS[ui.lang][entry["id"]] for entry in matches[(page - 1) * PAGE_SIZE: page * PAGE_SIZE]]
+            shown = [VIEWS[interface.language][entry["id"]] for entry in matches[(page - 1) * PAGE_SIZE: page * PAGE_SIZE]]
 
-            category_options = options("categories", ui.lang)
-            level_options = options("levels", ui.lang)
-            region_options = options("regions", ui.lang, skip=("DE",))
-            usage_options = [("login", ui.t("usage_login")), ("mailbox", ui.t("usage_mailbox"))]
-            filtered = any(params[key] for key in ("q", "category", "level", "region", "usage"))
+            category_options = options("categories", interface.language)
+            level_options = options("levels", interface.language)
+            region_options = options("regions", interface.language, skip=("DE",))
+            usage_options = [("login", interface.translate("usage_login")), ("mailbox", interface.translate("usage_mailbox"))]
+            filtered = any(params[key] for key in ("search", "category", "level", "region", "usage"))
             previous_page = change_query(request, page=page - 1 if page > 2 else None)
             next_page = change_query(request, page=page + 1)
         </logic>
 
         <content>
-            <h1><show value="ui.t('title_directory')" /></h1>
-            <p class="lead"><show value="ui.t('dir_lead')" /></p>
+            <h1><show value="interface.translate('title_directory')" /></h1>
+            <p class="lead"><show value="interface.translate('dir_lead')" /></p>
 
             <form class="filters" method="get" action="/verzeichnis" role="search">
                 <div class="wide">
-                    <label for="q"><show value="ui.t('search')" /></label>
-                    <input id="q" name="q" type="search" maxlength="80" value="<show value="params['q']" />" placeholder="<show value="ui.t('hero_search_hint')" />">
+                    <label for="search"><show value="interface.translate('search')" /></label>
+                    <input id="search" name="search" type="search" maxlength="80" value="<show value="params['search']" />" placeholder="<show value="interface.translate('hero_search_hint')" />">
                 </div>
 
                 <div>
-                    <label for="category"><show value="ui.t('category')" /></label>
+                    <label for="category"><show value="interface.translate('category')" /></label>
                     <select id="category" name="category">
-                        <option value=""><show value="ui.t('any')" /></option>
+                        <option value=""><show value="interface.translate('any')" /></option>
                         <repeat for="code, label" in="category_options">
                             <option value="<show value="code" />"<show value="' selected' if params['category'] == code else ''" />><show value="label" /></option>
                         </repeat>
@@ -1440,9 +1440,9 @@
                 </div>
 
                 <div>
-                    <label for="level"><show value="ui.t('level')" /></label>
+                    <label for="level"><show value="interface.translate('level')" /></label>
                     <select id="level" name="level">
-                        <option value=""><show value="ui.t('any')" /></option>
+                        <option value=""><show value="interface.translate('any')" /></option>
                         <repeat for="code, label" in="level_options">
                             <option value="<show value="code" />"<show value="' selected' if params['level'] == code else ''" />><show value="label" /></option>
                         </repeat>
@@ -1450,9 +1450,9 @@
                 </div>
 
                 <div>
-                    <label for="region"><show value="ui.t('region')" /></label>
+                    <label for="region"><show value="interface.translate('region')" /></label>
                     <select id="region" name="region">
-                        <option value=""><show value="ui.t('any')" /></option>
+                        <option value=""><show value="interface.translate('any')" /></option>
                         <repeat for="code, label" in="region_options">
                             <option value="<show value="code" />"<show value="' selected' if params['region'] == code else ''" />><show value="label" /></option>
                         </repeat>
@@ -1460,9 +1460,9 @@
                 </div>
 
                 <div>
-                    <label for="usage"><show value="ui.t('usage')" /></label>
+                    <label for="usage"><show value="interface.translate('usage')" /></label>
                     <select id="usage" name="usage">
-                        <option value=""><show value="ui.t('any')" /></option>
+                        <option value=""><show value="interface.translate('any')" /></option>
                         <repeat for="code, label" in="usage_options">
                             <option value="<show value="code" />"<show value="' selected' if params['usage'] == code else ''" />><show value="label" /></option>
                         </repeat>
@@ -1470,36 +1470,36 @@
                 </div>
 
                 <div class="wide actions">
-                    <button class="primary" type="submit"><show value="ui.t('apply')" /></button>
-                    <if condition="filtered"><a href="/verzeichnis"><show value="ui.t('reset')" /></a></if>
+                    <button class="primary" type="submit"><show value="interface.translate('apply')" /></button>
+                    <if condition="filtered"><a href="/verzeichnis"><show value="interface.translate('reset')" /></a></if>
                 </div>
             </form>
 
             <p class="count" aria-live="polite">
-                <show value="ui.t('results', shown=len(matches), total=len(SERVICES))" />
-                <if condition="pages > 1"> | <show value="ui.t('results_page', page=page, pages=pages)" /></if>
+                <show value="interface.translate('results', shown=len(matches), total=len(SERVICES))" />
+                <if condition="pages > 1"> | <show value="interface.translate('results_page', page=page, pages=pages)" /></if>
             </p>
 
             <ul class="list">
-                <repeat for="e" in="shown">
-                    <include partial="entry_card" e="e" ui="ui" />
+                <repeat for="entry" in="shown">
+                    <include partial="entry_card" entry="entry" interface="interface" />
                 <when_empty />
-                    <li class="card"><show value="ui.t('none')" /></li>
+                    <li class="card"><show value="interface.translate('none')" /></li>
                 </repeat>
             </ul>
 
             <if condition="pages > 1">
-                <nav class="pager" aria-label="<show value="ui.t('results_page', page=page, pages=pages)" />">
-                    <if condition="page > 1"><a rel="prev" href="<show value="previous_page" />"><show value="ui.t('previous')" /></a><otherwise /><span></span></if>
-                    <if condition="page < pages"><a rel="next" href="<show value="next_page" />"><show value="ui.t('next')" /></a></if>
+                <nav class="pager" aria-label="<show value="interface.translate('results_page', page=page, pages=pages)" />">
+                    <if condition="page > 1"><a rel="prev" href="<show value="previous_page" />"><show value="interface.translate('previous')" /></a><otherwise /><span></span></if>
+                    <if condition="page < pages"><a rel="next" href="<show value="next_page" />"><show value="interface.translate('next')" /></a></if>
                 </nav>
             </if>
 
             <div class="notice" role="note">
-                <strong><show value="ui.t('notice_title')" /></strong>
-                <p><show value="ui.t('notice', total=len(SERVICES))" /> <a href="/about"><show value="ui.t('notice_more')" /></a></p>
+                <strong><show value="interface.translate('notice_title')" /></strong>
+                <p><show value="interface.translate('notice', total=len(SERVICES))" /> <a href="/about"><show value="interface.translate('notice_more')" /></a></p>
             </div>
-            <p class="meta"><show value="ui.t('external_hint')" /></p>
+            <p class="meta"><show value="interface.translate('external_hint')" /></p>
         </content>
 
     </page>
@@ -1508,78 +1508,78 @@
     <!-- ===================================================================================================== -->
     <!--  One entry                                                                                             -->
     <!-- ===================================================================================================== -->
-    <page address="/e/{entry_id}" methods="GET">
+    <page address="/entry/{entry_id}" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            nav = "directory"
+            interface = start_page(request, set_cookie, set_header)
+            active_menu_item = "directory"
             data_version = DATA["version"]
 
-            e = VIEWS[ui.lang].get(route_parameters["entry_id"])
-            if e is None:
+            entry = VIEWS[interface.language].get(route_parameters["entry_id"])
+            if entry is None:
                 set_status(404)
-                page_title = ui.t("not_found_title")
+                page_title = interface.translate("not_found_title")
             else:
-                page_title = e.name
-                topics = [EVENT_VIEW_BY_ID[ui.lang][event_id] for event_id in EVENTS_OF[e.id]]
+                page_title = entry.name
+                topics = [EVENT_VIEW_BY_ID[interface.language][event_id] for event_id in EVENTS_OF[entry.id]]
         </logic>
 
         <content>
-            <if condition="e is None">
-                <h1><show value="ui.t('not_found_title')" /></h1>
-                <p><show value="ui.t('entry_not_found')" /> <a href="/verzeichnis"><show value="ui.t('back')" /></a></p>
+            <if condition="entry is None">
+                <h1><show value="interface.translate('not_found_title')" /></h1>
+                <p><show value="interface.translate('entry_not_found')" /> <a href="/verzeichnis"><show value="interface.translate('back')" /></a></p>
             <otherwise />
-                <p class="crumbs"><a href="/verzeichnis"><show value="ui.t('back')" /></a></p>
+                <p class="crumbs"><a href="/verzeichnis"><show value="interface.translate('back')" /></a></p>
 
                 <div class="badges">
-                    <span class="badge"><show value="e.level" /><if condition="e.level_key != 'federal'">: <show value="e.region" /></if></span>
-                    <span class="badge"><show value="e.category" /></span>
-                    <span class="badge <show value="e.confidence" />"><show value="ui.t(e.confidence)" /></span>
+                    <span class="badge"><show value="entry.level" /><if condition="entry.level_key != 'federal'">: <show value="entry.region" /></if></span>
+                    <span class="badge"><show value="entry.category" /></span>
+                    <span class="badge <show value="entry.confidence" />"><show value="interface.translate(entry.confidence)" /></span>
                 </div>
 
-                <h1><show value="e.name" /></h1>
-                <p class="lead"><show value="e.desc" /></p>
+                <h1><show value="entry.name" /></h1>
+                <p class="lead"><show value="entry.description" /></p>
 
                 <div class="panel">
                     <dl class="facts">
-                        <dt><show value="ui.t('usage')" /></dt>
-                        <dd><show value="ui.t('usage_' + e.usage + '_long')" /></dd>
+                        <dt><show value="interface.translate('usage')" /></dt>
+                        <dd><show value="interface.translate('usage_' + entry.usage + '_long')" /></dd>
 
-                        <dt><show value="ui.t('operator')" /></dt>
-                        <dd><show value="e.operator" /></dd>
+                        <dt><show value="interface.translate('operator')" /></dt>
+                        <dd><show value="entry.operator" /></dd>
 
-                        <if condition="e.note">
-                            <dt><show value="ui.t('note')" /></dt>
-                            <dd><show value="e.note" /></dd>
+                        <if condition="entry.note">
+                            <dt><show value="interface.translate('note')" /></dt>
+                            <dd><show value="entry.note" /></dd>
                         </if>
 
-                        <dt><show value="ui.t('source')" /></dt>
+                        <dt><show value="interface.translate('source')" /></dt>
                         <dd>
-                            <a href="<show value="e.source_url" />" rel="noopener noreferrer" target="_blank"><show value="e.source_label" /></a><br>
-                            <span class="meta"><show value="ui.t(e.confidence + '_long')" /></span>
+                            <a href="<show value="entry.source_url" />" rel="noopener noreferrer" target="_blank"><show value="entry.source_label" /></a><br>
+                            <span class="meta"><show value="interface.translate(entry.confidence + '_long')" /></span>
                         </dd>
 
-                        <dt><show value="ui.t('checked')" /></dt>
-                        <dd><show value="e.checked" /></dd>
+                        <dt><show value="interface.translate('checked')" /></dt>
+                        <dd><show value="entry.checked" /></dd>
 
                         <if condition="topics">
-                            <dt><show value="ui.t('topics')" /></dt>
+                            <dt><show value="interface.translate('topics')" /></dt>
                             <dd>
                                 <repeat for="topic" in="topics"><a class="chip" href="/thema/<show value="topic.id" />"><show value="topic.icon" /> <show value="topic.title" /></a> </repeat>
                             </dd>
                         </if>
                     </dl>
 
-                    <p><a class="btn" href="<show value="e.url" />" rel="noopener noreferrer" target="_blank"><show value="ui.t('open_service')" /></a>
-                        <span class="meta"><show value="e.url" /></span></p>
+                    <p><a class="btn" href="<show value="entry.url" />" rel="noopener noreferrer" target="_blank"><show value="interface.translate('open_service')" /></a>
+                        <span class="meta"><show value="entry.url" /></span></p>
                 </div>
 
                 <div class="notice" role="note">
-                    <strong><show value="ui.t('security_title')" /></strong>
-                    <p><show value="ui.t('security')" /></p>
+                    <strong><show value="interface.translate('security_title')" /></strong>
+                    <p><show value="interface.translate('security')" /></p>
                 </div>
 
-                <p class="meta"><show value="ui.t('external_hint')" /></p>
+                <p class="meta"><show value="interface.translate('external_hint')" /></p>
             </if>
         </content>
 
@@ -1592,21 +1592,21 @@
     <page address="/about" methods="GET">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("about_title")
-            nav = "about"
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("about_title")
+            active_menu_item = "about"
             data_version = DATA["version"]
-            excluded = [(ui.pick(item["name"]), ui.pick(item["reason"]), item.get("url")) for item in DATA["not_included"]]
-            not_researched = [ui.pick(item) for item in DATA["not_researched"]]
+            excluded = [(interface.pick(item["name"]), interface.pick(item["reason"]), item.get("url")) for item in DATA["not_included"]]
+            not_researched = [interface.pick(item) for item in DATA["not_researched"]]
             official_count = sum(1 for entry in SERVICES if entry["confidence"] == "official")
             secondary_count = len(SERVICES) - official_count
         </logic>
 
         <content>
-            <h1><show value="ui.t('about_title')" /></h1>
+            <h1><show value="interface.translate('about_title')" /></h1>
 
             <div class="prose">
-            <if condition="ui.lang == 'de'">
+            <if condition="interface.language == 'de'">
 
                 <h2>Was ist die BundID?</h2>
                 <p>Die BundID ist das zentrale Nutzerkonto des Bundes für Privatpersonen. Mit ihr melden Sie sich bei Online-Diensten von Bund, Ländern und Kommunen an und erhalten ein Postfach für Bescheide und Nachrichten. Betrieben wird sie vom Bundesinnenministerium (id.bund.de). Ein Konto lässt sich mit dem Online-Ausweis (höchstes Vertrauensniveau), mit einem ELSTER-Zertifikat, mit EU-Identitäten oder mit Benutzername und Passwort (Basisregistrierung) anlegen. Welches Niveau ein Dienst verlangt, entscheidet der Dienst. <a href="/start">So richten Sie die BundID ein.</a></p>
@@ -1636,10 +1636,10 @@
                 </ul>
 
                 <h2>Datenschutz</h2>
-                <p>Das Verzeichnis nutzt keine Werbung, keine Statistik-Dienste und kein JavaScript. Gespeichert werden höchstens zwei Cookies: <code>lang</code> (Sprache) und <code>land</code> (Bundesland), beide nur, wenn Sie etwas auswählen. Sie dienen allein der Darstellung.</p>
+                <p>Das Verzeichnis nutzt keine Werbung, keine Statistik-Dienste und kein JavaScript. Gespeichert werden höchstens zwei Cookies: <code>language</code> (Sprache) und <code>land</code> (Bundesland), beide nur, wenn Sie etwas auswählen. Sie dienen allein der Darstellung.</p>
 
                 <h2>Daten und Schnittstelle</h2>
-                <p>Die Daten sind frei abrufbar: <a href="/api/services"><code>/api/services</code></a> (mit den Filtern <code>q</code>, <code>category</code>, <code>level</code>, <code>region</code>, <code>usage</code>), <a href="/api/services/ba-eservices"><code>/api/services/{id}</code></a>, <a href="/api/lifeevents"><code>/api/lifeevents</code></a> und <a href="/api/meta"><code>/api/meta</code></a>. Neue Einträge kommen in <code>data/services.json</code> des Quellcodes.</p>
+                <p>Die Daten sind frei abrufbar: <a href="/api/services"><code>/api/services</code></a> (mit den Filtern <code>search</code>, <code>category</code>, <code>level</code>, <code>region</code>, <code>usage</code>), <a href="/api/services/ba-eservices"><code>/api/services/{id}</code></a>, <a href="/api/lifeevents"><code>/api/lifeevents</code></a> und <a href="/api/meta"><code>/api/meta</code></a>. Neue Einträge kommen in <code>data/services.json</code> des Quellcodes.</p>
 
                 <h2>Weiterführend</h2>
                 <ul>
@@ -1682,10 +1682,10 @@
                 </ul>
 
                 <h2>Privacy</h2>
-                <p>The directory uses no ads, no analytics and no JavaScript. At most two cookies are stored: <code>lang</code> (language) and <code>land</code> (state), only when you pick something. They are used for display only.</p>
+                <p>The directory uses no ads, no analytics and no JavaScript. At most two cookies are stored: <code>language</code> (language) and <code>land</code> (state), only when you pick something. They are used for display only.</p>
 
                 <h2>Data and interface</h2>
-                <p>The data can be fetched freely: <a href="/api/services"><code>/api/services</code></a> (with the filters <code>q</code>, <code>category</code>, <code>level</code>, <code>region</code>, <code>usage</code>), <a href="/api/services/ba-eservices"><code>/api/services/{id}</code></a>, <a href="/api/lifeevents"><code>/api/lifeevents</code></a> and <a href="/api/meta"><code>/api/meta</code></a>. New entries go into <code>data/services.json</code> of the source code.</p>
+                <p>The data can be fetched freely: <a href="/api/services"><code>/api/services</code></a> (with the filters <code>search</code>, <code>category</code>, <code>level</code>, <code>region</code>, <code>usage</code>), <a href="/api/services/ba-eservices"><code>/api/services/{id}</code></a>, <a href="/api/lifeevents"><code>/api/lifeevents</code></a> and <a href="/api/meta"><code>/api/meta</code></a>. New entries go into <code>data/services.json</code> of the source code.</p>
 
                 <h2>Further reading</h2>
                 <ul>
@@ -1710,7 +1710,7 @@
     <action address="/api/services" methods="GET">
         <logic>
             set_header("Access-Control-Allow-Origin", "*")
-            params = {key: query_parameters.get(key, "").strip()[:80] for key in ("q", "category", "level", "region", "usage")}
+            params = {key: query_parameters.get(key, "").strip()[:80] for key in ("search", "category", "level", "region", "usage")}
             matches = find_entries(params)
             respond_with_json({
                 "version": DATA["version"],
@@ -1785,15 +1785,15 @@ Allow: /
     <error_page status="any">
 
         <logic>
-            ui = start_page(request, set_cookie, set_header)
-            page_title = ui.t("not_found_title") if error_status == 404 else str(error_status)
-            nav = ""
+            interface = start_page(request, set_cookie, set_header)
+            page_title = interface.translate("not_found_title") if error_status == 404 else str(error_status)
+            active_menu_item = ""
             data_version = DATA["version"]
         </logic>
 
         <content>
             <h1><show value="error_status" /></h1>
-            <p><show value="ui.t('not_found_text') if error_status == 404 else (error_message or '')" /> <a href="/"><show value="ui.t('back_home')" /></a></p>
+            <p><show value="interface.translate('not_found_text') if error_status == 404 else (error_message or '')" /> <a href="/"><show value="interface.translate('back_home')" /></a></p>
         </content>
 
     </error_page>
