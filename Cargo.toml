@@ -13,9 +13,9 @@ name = "bundid-verzeichnis"
 path = "src/main.rs"
 
 [dependencies]
-# Nyx is a Rust framework now and is not published on crates.io: it comes from its Git repository.
-# Cargo.lock pins the exact commit; update it with `cargo update -p nyx-rust`.
-nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", branch = "main" }
+# Nyx is a Rust framework and is not published on crates.io: it comes from its Git repository, at a release tag.
+# To move to a newer Nyx, change the tag (for example v3.3.2) and run `cargo update -p nyx-rust`.
+nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", tag = "v3.3.1" }
 indexmap = { version = "2", features = ["serde"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }

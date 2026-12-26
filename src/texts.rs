@@ -1,4 +1,4 @@
-// Generated from the former bundid.nyx text table; edit freely.  (key, German, English)
+// The texts of the site: (key, German, English).  Every key needs both languages and the same {placeholders}.
 pub const TEXTS: &[(&str, &str, &str)] = &[
     (
         "site_name",

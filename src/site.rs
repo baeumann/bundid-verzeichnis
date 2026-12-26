@@ -311,7 +311,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn percent_rounds_like_python_does() {
+    fn percent_rounds_half_to_even() {
         assert_eq!(percent(1, 2), 50);
         assert_eq!(percent(1, 3), 33);
         assert_eq!(percent(2, 3), 67);

@@ -55,9 +55,9 @@ jobs:
             throw "Release tag $env:GITHUB_REF_NAME does not match the Cargo version v$version. Either push the tag v$version or change the version in Cargo.toml."
           }
       - name: Test
-        run: cargo test --release
+        run: cargo test --locked --release
       - name: Build
-        run: cargo build --release
+        run: cargo build --locked --release
       - name: Start the program once and ask for the home page
         shell: pwsh
         run: |

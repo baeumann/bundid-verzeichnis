@@ -899,7 +899,7 @@ fn expected_ratings() -> Vec<(String, u64, u64, Option<u64>)> {
                 .collect();
             let done = states.iter().filter(|s| **s != "unchecked").count() as u64;
             let verified = states.iter().filter(|s| **s == "verified").count() as u64;
-            // round half to even, like the original implementation
+            // round half to even, as the site does
             let exact = 100.0 * verified as f64 / done.max(1) as f64;
             let score = (done >= min).then(|| {
                 let floor = exact.floor();

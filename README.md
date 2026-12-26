@@ -51,11 +51,10 @@ Behind a reverse proxy that does TLS, leave the TLS variables unset and set `NYX
 
 ### Where Nyx comes from
 
-Nyx is a Rust framework and is **not on crates.io**: `Cargo.toml` takes it from its Git repository
-(`nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", branch = "main" }`). The first
-`cargo build` creates `Cargo.lock`, which pins the exact Nyx commit: **commit `Cargo.lock`**, so builds are
-repeatable, and move to a newer Nyx on purpose with `cargo update -p nyx-rust`. While the Nyx repository is private,
-Cargo needs a login, for example `git config --global credential.helper store` with a token, or
+Nyx is a Rust framework and is **not on crates.io**: `Cargo.toml` takes it from its Git repository at a release tag
+(`nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", tag = "v3.3.1" }`), and `Cargo.lock` pins
+the exact commit. To move to a newer Nyx, change the tag and run `cargo update -p nyx-rust`, then `cargo test`.
+While the Nyx repository is private, Cargo needs a login, for example a Git credential helper with a token, or
 `CARGO_NET_GIT_FETCH_WITH_CLI=true` with a configured Git credential; in GitHub Actions add the repository secret
 `NYX_TOKEN` (a token that can read the Nyx repository), the workflows use it when it exists.
 
@@ -193,8 +192,8 @@ betrieben. Nicht aufgenommen wurden Angebote, deren BundID-Anbindung nicht beleg
 DRV-Kundenportal, Digitale Rentenübersicht, Bremen, Schleswig-Holstein, hochschulstart.de). Nicht untersucht wurden
 BAMF, Auswärtiges Amt, Zoll, BZSt, Wehrdienst, Ausländerbehörden und alle Städte und Kreise außer den aufgeführten.
 
-Starten: `cargo run --release` (Rust-Toolchain nötig; Nyx wird beim ersten Build aus seinem Git-Repository geholt, danach
-`Cargo.lock` einchecken). Einstellungen über `NYX_HOST`, `NYX_PORT`, `NYX_TLS_CERT`, `NYX_TLS_KEY`. Daten ergänzen:
+Starten: `cargo run --release` (Rust-Toolchain nötig; Nyx wird beim ersten Build aus seinem Git-Repository geholt, Version
+v3.3.1 laut `Cargo.toml` und `Cargo.lock`). Einstellungen über `NYX_HOST`, `NYX_PORT`, `NYX_TLS_CERT`, `NYX_TLS_KEY`. Daten ergänzen:
 Eintrag in `data/services.json` hinzufügen, neu bauen und `cargo test` ausführen (siehe oben). Die fertige Programmdatei
 liegt nach `cargo build --release` unter `target/release/`.
 
