@@ -1,36 +1,54 @@
-name: Test
+name: Tests
 
-# Checks the data, the embedded copy of the data and the whole app on every push and pull request.
+# Formatting, lints and the tests on Linux; the tests also run on Windows and macOS.
+# Nyx is a Git dependency.  While the nyx repository is private, add a repository secret NYX_TOKEN
+# (a token that can read it); without the secret nothing changes.
 on:
   push:
-    branches: ["**"]
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+
 jobs:
   test:
-    runs-on: ubuntu-24.04   # ubuntu-latest no longer offers Python 3.9
-    timeout-minutes: 15
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    # The hosted macOS runners are sometimes not available; that must not turn the whole run red.
+    continue-on-error: ${{ matrix.experimental }}
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.12", "3.13"]
+        include:
+          - { os: ubuntu-latest,  experimental: false }
+          - { os: windows-latest, experimental: false }
+          - { os: macos-latest,   experimental: true }
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
-        with:
-          python-version: ${{ matrix.python-version }}
-      - name: Get nyx (nyx.py and build.py, as nyx.lock says)
-        run: python get_nyx.py
+      - name: Let Cargo read a private nyx repository (only when the secret NYX_TOKEN is set)
+        shell: bash
         env:
-          NYX_TOKEN: ${{ secrets.NYX_TOKEN }}     # only needed while the nyx repository is private
-      - name: Check the data
+          NYX_TOKEN: ${{ secrets.NYX_TOKEN }}
         run: |
-          python tools/data_check.py
-          python tools/embed_data.py --check
-      - name: Tests (pages are translated at start)
-        run: python tests/test_bundid.py
-      - name: Tests (pages compiled ahead of time, as in the native program)
-        run: NYX_AOT_SELFTEST=1 python tests/test_bundid.py
+          if [ -n "$NYX_TOKEN" ]; then
+            git config --global url."https://x-access-token:${NYX_TOKEN}@github.com/".insteadOf "https://github.com/"
+          fi
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo fmt --all -- --check
+      - name: Clippy
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo clippy --all-targets -- -D warnings
+      - name: Test
+        run: cargo test

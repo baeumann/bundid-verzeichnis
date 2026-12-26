@@ -1,0 +1,138 @@
+name: Release
+
+# Push a tag that is "v" + the version in Cargo.toml (version 3.0.0 -> tag v3.0.0).  The workflow builds the program
+# for Linux and Windows (and macOS when its runner is available), starts it once, and publishes the archives
+# with a SHA256SUMS file as a GitHub release.
+#
+#   grep -m1 '^version' Cargo.toml
+#   git tag v3.0.0 && git push origin v3.0.0
+#
+# While the nyx repository is private, add a repository secret NYX_TOKEN (a token that can read it).
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+
+jobs:
+  build:
+    name: Build (${{ matrix.platform }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.experimental }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest,  platform: linux,   experimental: false }
+          - { os: windows-latest, platform: windows, experimental: false }
+          - { os: macos-latest,   platform: macos,   experimental: true }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Let Cargo read a private nyx repository (only when the secret NYX_TOKEN is set)
+        shell: bash
+        env:
+          NYX_TOKEN: ${{ secrets.NYX_TOKEN }}
+        run: |
+          if [ -n "$NYX_TOKEN" ]; then
+            git config --global url."https://x-access-token:${NYX_TOKEN}@github.com/".insteadOf "https://github.com/"
+          fi
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Check the release tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        run: |
+          $metadata = cargo metadata --format-version 1 --no-deps | ConvertFrom-Json
+          $version = $metadata.packages[0].version
+          if ($env:GITHUB_REF_NAME -ne "v$version") {
+            throw "Release tag $env:GITHUB_REF_NAME does not match the Cargo version v$version. Either push the tag v$version or change the version in Cargo.toml."
+          }
+      - name: Test
+        run: cargo test --release
+      - name: Build
+        run: cargo build --release
+      - name: Start the program once and ask for the home page
+        shell: pwsh
+        run: |
+          $binary = Join-Path "target/release" "bundid-verzeichnis"
+          if ($IsWindows) { $binary += ".exe" }
+          $env:NYX_PORT = "18080"
+          $process = Start-Process -FilePath $binary -PassThru
+          try {
+            $ok = $false
+            for ($i = 0; $i -lt 40 -and -not $ok; $i++) {
+              Start-Sleep -Milliseconds 500
+              try { $ok = (Invoke-WebRequest -UseBasicParsing "http://127.0.0.1:18080/health").StatusCode -eq 200 } catch { }
+            }
+            if (-not $ok) { throw "The program did not answer on /health" }
+            $page = Invoke-WebRequest -UseBasicParsing "http://127.0.0.1:18080/?language=en"
+            if ($page.Content -notmatch "Unofficial") { throw "Unexpected home page" }
+          } finally {
+            Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue
+          }
+      - name: Package
+        shell: pwsh
+        run: |
+          $triple = ((rustc -vV | Select-String '^host: ').ToString() -replace '^host: ', '')
+          $stage = Join-Path $env:RUNNER_TEMP "bundid-verzeichnis-$triple"
+          $release = Join-Path $PWD "release"
+          New-Item -ItemType Directory -Force -Path $stage, $release | Out-Null
+          $binary = "target/release/bundid-verzeichnis"
+          if ($IsWindows) { $binary += ".exe" }
+          Copy-Item -LiteralPath $binary -Destination $stage
+          Copy-Item -LiteralPath README.md, LICENSE -Destination $stage
+          if ($IsWindows) {
+            Compress-Archive -Path (Join-Path $stage "*") -DestinationPath (Join-Path $release "bundid-verzeichnis-$triple.zip") -Force
+          } else {
+            tar -czf (Join-Path $release "bundid-verzeichnis-$triple.tar.gz") -C $stage bundid-verzeichnis README.md LICENSE
+            if ($LASTEXITCODE -ne 0) { throw "Archive creation failed" }
+          }
+      - uses: actions/upload-artifact@v6
+        with:
+          name: bundid-release-${{ matrix.platform }}
+          path: release/*
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: Publish GitHub release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: bundid-release-*
+          path: release
+          merge-multiple: true
+      - name: Check that the required archives exist
+        run: |
+          ls -l release
+          missing=0
+          for platform in x86_64-unknown-linux-gnu x86_64-pc-windows-msvc; do
+            if ! ls release/bundid-verzeichnis-$platform.* >/dev/null 2>&1; then
+              echo "::error::No release archive for $platform"
+              missing=1
+            fi
+          done
+          if ! ls release/bundid-verzeichnis-*-apple-darwin.* >/dev/null 2>&1; then
+            echo "::warning::No macOS archive in this release (the macOS runner was unavailable or its build failed)"
+          fi
+          exit $missing
+      - name: Generate checksums
+        run: sha256sum release/bundid-verzeichnis-* > release/SHA256SUMS
+      - name: Publish assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # No checkout in this job: tell gh the repository instead of letting it look for a .git folder.
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "$GITHUB_REF_NAME" release/bundid-verzeichnis-* release/SHA256SUMS --verify-tag --generate-notes --title "BundID-Verzeichnis $GITHUB_REF_NAME"

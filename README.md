@@ -4,10 +4,8 @@ An **unofficial**, bilingual (German / English) web app that helps people use Ge
 online services and portals where you can log in with **BundID**, grouped by what a citizen wants to get done: family,
 work, studying, housing, cars, documents, business, and "my city / my state".
 
-It is a single [nyx](https://github.com/baeumann/nyx) app: one file (`bundid.nyx`), Python standard library only, no
-JavaScript, no tracker. The framework itself is not copied into this repository: `get_nyx.py` downloads `nyx.py`
-and `build.py` from the nyx repository (see "Run it"). The app can run with `python nyx.py` or be built into one
-native program.
+It is a [Nyx](https://github.com/baeumann/nyx) app written in Rust: one small crate, server-rendered HTML, no
+JavaScript, no tracker, and the data compiled into the program, so the result is **one file** that needs no data folder.
 
 > Deutsche Fassung: [weiter unten](#deutsch).
 
@@ -33,33 +31,33 @@ Contributions that add verified entries are the best way to improve this. See "A
 
 ## Run it
 
-Python 3.9 or newer, nothing to install:
+You need a current stable Rust toolchain (`rustup`). Nothing else.
 
-    python get_nyx.py                                 # fetches nyx.py and build.py from the nyx repository
-    python nyx.py --no-tls                            # http://127.0.0.1:8000 (the only .nyx file here is the app)
+    cargo run --release                               # http://127.0.0.1:8000
 
-Change the port with `--port 8080`. Behind a reverse proxy that does TLS, use `--no-tls`. All options of nyx work
-(`--host`, `--workers`, `--log`, ...), see the nyx README.
+Settings are environment variables (the ones every Nyx app understands):
 
-### Where nyx comes from
+| Variable | Meaning | Default |
+|---|---|---|
+| `NYX_HOST` | Address to listen on (`0.0.0.0` only if clients connect to the program directly) | `127.0.0.1` |
+| `NYX_PORT` | Port | `8000` |
+| `NYX_TLS_CERT`, `NYX_TLS_KEY` | Certificate and private key (set both) to serve https directly | unset |
+| `NYX_COOKIE_SECURE` | `true` marks the two cookies `Secure` when a proxy does the TLS | `false` |
 
-`nyx.lock` names the nyx repository and the version this app runs on (`repo`, `ref`, `min_version`). `nyx.py` and
-`build.py` are downloaded next to `bundid.nyx` and are ignored by git. `get_nyx.py` is a copy of the script that lives in
-the nyx repository; it is committed here and updates itself, so a fix in nyx reaches this app by running it, not by
-copying files.
+Behind a reverse proxy that does TLS, leave the TLS variables unset and set `NYX_COOKIE_SECURE=true`.
 
-    python get_nyx.py                                 # forced download: nyx.py, build.py and get_nyx.py itself
-    python get_nyx.py --pin                           # pin ref to its commit and write a hash per file into nyx.lock
-    python get_nyx.py --ref v3.2.0                    # follow another branch, tag or commit
-    python get_nyx.py --check                         # are the files there, and do they match the pins? (no network)
+    NYX_PORT=8080 cargo run --release
+    cargo build --release                             # target/release/bundid-verzeichnis is the finished program
 
-Every run downloads everything again and replaces the files, and prints what changed (`downloaded again, unchanged`, or
-`nyx.py: updated 3.2.0 -> 3.3.0`). Nothing is replaced unless all downloads and checks succeeded; with no connection it
-fails and leaves the project as it was. After `--pin` the lock names one commit and a download that does not match the
-hashes is refused. Only the standard library is used. If the nyx repository is private, set `NYX_TOKEN` to a token that
-can read it (in GitHub Actions, as a repository secret of the same name). The app needs nyx 3.3.0 or newer, so publish
-nyx 3.3.0 before the first download. To start without the script: download `get_nyx.py` from the nyx repository once
-(the command is in its docstring and in the nyx README).
+### Where Nyx comes from
+
+Nyx is a Rust framework and is **not on crates.io**: `Cargo.toml` takes it from its Git repository
+(`nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", branch = "main" }`). The first
+`cargo build` creates `Cargo.lock`, which pins the exact Nyx commit: **commit `Cargo.lock`**, so builds are
+repeatable, and move to a newer Nyx on purpose with `cargo update -p nyx-rust`. While the Nyx repository is private,
+Cargo needs a login, for example `git config --global credential.helper store` with a token, or
+`CARGO_NET_GIT_FETCH_WITH_CLI=true` with a configured Git credential; in GitHub Actions add the repository secret
+`NYX_TOKEN` (a token that can read the Nyx repository), the workflows use it when it exists.
 
 ## What is in the app
 
@@ -74,7 +72,7 @@ nyx 3.3.0 before the first download. To start without the script: download `get_
 | `/entry/<id>` | One entry with source and check date |
 | `/about` | Method, limits, privacy |
 | `/api/services`, `/api/services/<id>`, `/api/lifeevents`, `/api/cities`, `/api/meta` | JSON, open CORS |
-| `/health`, `/metrics` | Health and runtime metrics from nyx |
+| `/health`, `/metrics` | Health and runtime metrics from Nyx |
 
 Language: `?language=de` or `?language=en` (kept in a cookie), otherwise the browser's `Accept-Language`, otherwise German.
 State: `?land=HH` (kept in a cookie), `?land=-` clears it. These are the only two cookies.
@@ -105,48 +103,28 @@ civil-status certificates, trade registration, resident parking permit, dog tax,
   Schwerin), **5 rated** and 4 not rated yet (Bonn, Hamburg, Neuss, Schwerin). Several city portals could not be read
   by the research tool, so the ranking is indicative. Adding evidence for the unchecked cells is the best way to improve it.
 - The data is in `data/services.json` under `city_ratings`; every confirmed or online cell carries the URL it rests on.
-  To add or change a check, edit that cell (status `verified`, `online`, `notfound`, `unchecked`, plus `url`), then run
-  the data check, `tools/embed_data.py` and the tests.
+  To add or change a check, edit that cell (status `verified`, `online`, `notfound`, `unchecked`, plus `url`) and run
+  `cargo test`.
 
 ## Performance and privacy
 
 - Every page is server-rendered HTML with **zero JavaScript**. The only request after the page is one stylesheet, which
   is cached for a year (its address carries a version: `/assets/app.css?v=...`).
-- The database is not used for pages at all: the data is in memory, prepared at start. nyx's own metrics
-  (`/metrics`, `latency_ms`) show about 1 ms per page on the development machine; a full page load in Chrome takes
-  about 40 to 50 ms there. If a page feels slower on your machine, compare `latency_ms` with the "Waiting for server
-  response" time in the browser's network tab: the difference is the browser, not the server.
+- Nothing is read from disk or a database while serving: the data is in memory, prepared at start.
 - Chrome and Edge prefetch a page when you hover a link (a rule file sent in the `Speculation-Rules` header, no
   JavaScript), and page changes fade smoothly (CSS view transitions). Links that carry a query (language switch, state
   picker) are never prefetched because they set a cookie. Long lists skip drawing cards that are off screen.
-- The texts of all entries are prepared once when the program starts, so a page is a few template lookups:
-  roughly 2 to 4 ms per page on the development machine (`tests` check that a search page takes under 250 ms).
 - Light and dark mode follow the system setting; the layout works from phones to wide screens; keyboard navigation and
   a skip link are built in.
-- A strict Content-Security-Policy (`default-src 'none'`, own stylesheet only), `Referrer-Policy: no-referrer`, and
-  `rel="noopener noreferrer"` on every external link. Nothing is loaded from another host.
+- A strict Content-Security-Policy (`default-src 'none'`, own stylesheet only), `Referrer-Policy: no-referrer`,
+  `X-Content-Type-Options: nosniff`, and `rel="noopener noreferrer"` on every external link. Nothing is loaded from
+  another host.
 - No analytics and no third-party requests. Cookies: `language` and `land`, only when you choose.
-- The native program is **not** faster than `python nyx.py` (see the nyx README, "One native program"). You build it
-  to ship one file, not for speed.
-
-## Build one native program
-
-    python get_nyx.py                                 # if not done yet
-    pip install -r requirements-build.txt             # nuitka, zstandard (and a C compiler)
-    python build.py --self-signed localhost --name bundid-verzeichnis
-    ./dist/bundid-verzeichnis --port 8443
-
-There is no file name to give: the folder has one app, and `build.py` builds the only `.nyx` file in it.
-
-`build.py` checks the app, compiles every page ahead of time, embeds app and certificate, starts the result once and
-tests it. For your own certificate use `--certificate server.pem --private-key server.key`. The GitHub workflow
-`.github/workflows/build.yml` builds for Linux, macOS and Windows (run it from the Actions tab or push a tag `v*`).
-The data is inside `bundid.nyx`, so the program needs no data folder.
 
 ## The data
 
-`data/services.json` is the source of truth. `bundid.nyx` contains a generated copy between the lines
-`# --- DATA BEGIN` and `# --- DATA END`; never edit that block by hand.
+`data/services.json` is the source of truth and is compiled into the program (`include_str!`), so **after every change
+rebuild**. There is no second copy to keep in sync.
 
 ### Add an entry
 
@@ -170,23 +148,28 @@ The data is inside `bundid.nyx`, so the program needs no data folder.
    (JSON has no comments; leave them out.) Use only the page that states the BundID connection as `source`.
 2. To show it on a life-situation page, add its id to `services` of that item in `lifeevents`. To make it a popular
    service on the home page, add it to `featured`.
-3. Run:
-
-        python tools/data_check.py        # validates every field; prints "ok" or the problems
-        python tools/embed_data.py        # copies the data into bundid.nyx
-        python tests/test_bundid.py       # all tests
-
-   Texts must not contain `<`, `>` or three single quotes in a row (the data lives inside the `.nyx` file).
+3. Run `cargo test`. The data test checks every field (both languages, ids, https addresses, dates, state codes, that
+   every referenced id exists, the city checklist) and prints what is wrong.
 
 ## Tests
 
-    python tests/test_bundid.py                       # starts the real server on a free port
-    NYX_AOT_SELFTEST=1 python tests/test_bundid.py    # same, with pages compiled ahead of time
-    NYX_RUN="./dist/bundid-verzeichnis" python tests/test_bundid.py    # test a built program
+    cargo test
 
-They cover the data (schema, sources, embedded copy up to date, texts complete in both languages), every page in both
-languages, search and filters, the JSON API, 404s, the cookies, security headers, escaping of user input, "no inline
-script or style", "every external link is safe", and the honesty statements.
+The tests call the real router in-process, so no port is needed. They cover the data (schema, sources, texts complete in
+both languages, every text key used by a page exists), every page in both languages, search and filters, the JSON API,
+404s, the cookies, security headers, escaping of user input, "no inline script or style", "every external link is
+safe", the city ranking against the written rules, and the honesty statements. GitHub Actions runs formatting
+(`cargo fmt`), lints (`cargo clippy -D warnings`) and the tests on Linux, Windows and macOS (`test.yml`).
+
+## Release
+
+`release.yml` builds, tests and starts the program on Linux, Windows and macOS and publishes the archives with a
+`SHA256SUMS` file. The tag must be `v` + the version in `Cargo.toml`:
+
+    grep -m1 '^version' Cargo.toml     # version = "3.0.0"  ->  tag v3.0.0
+    git tag v3.0.0 && git push origin v3.0.0
+
+A tag that does not match is rejected with a message naming the tag it expected.
 
 ## Licence
 
@@ -210,8 +193,9 @@ betrieben. Nicht aufgenommen wurden Angebote, deren BundID-Anbindung nicht beleg
 DRV-Kundenportal, Digitale Rentenübersicht, Bremen, Schleswig-Holstein, hochschulstart.de). Nicht untersucht wurden
 BAMF, Auswärtiges Amt, Zoll, BZSt, Wehrdienst, Ausländerbehörden und alle Städte und Kreise außer den aufgeführten.
 
-Starten: `python get_nyx.py` (lädt nyx aus dem nyx-Repository herunter, siehe `nyx.lock`), dann `python nyx.py --no-tls`. Daten ergänzen: Eintrag in `data/services.json` hinzufügen, dann
-`python tools/data_check.py`, `python tools/embed_data.py` und `python tests/test_bundid.py` ausführen (siehe oben).
-Native Programmdatei: `python build.py --self-signed localhost` (ohne Dateinamen, der Ordner hat genau eine App).
+Starten: `cargo run --release` (Rust-Toolchain nötig; Nyx wird beim ersten Build aus seinem Git-Repository geholt, danach
+`Cargo.lock` einchecken). Einstellungen über `NYX_HOST`, `NYX_PORT`, `NYX_TLS_CERT`, `NYX_TLS_KEY`. Daten ergänzen:
+Eintrag in `data/services.json` hinzufügen, neu bauen und `cargo test` ausführen (siehe oben). Die fertige Programmdatei
+liegt nach `cargo build --release` unter `target/release/`.
 
 **Städte-Wertung:** `/staedte` zählt bei zehn Alltagsleistungen, wie viele wir als „online mit BundID-Anmeldung“ belegen konnten (bestätigt geteilt durch die abgeschlossenen Prüfungen). Das ist kein amtliches Urteil und keine Schufa-Note; „nicht gefunden“ heißt nicht „gibt es nicht“. Städte mit weniger als 6 abgeschlossenen Prüfungen werden nicht bewertet.

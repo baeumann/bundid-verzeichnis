@@ -1,12 +1,5 @@
-__pycache__/
-*.pyc
-dist/
-build/
+/target/
 *.db
 *.db-*
-.nyx_secret
 *.pem
 *.key
-*-data/
-/nyx.py
-/build.py

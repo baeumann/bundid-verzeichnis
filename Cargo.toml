@@ -1,0 +1,31 @@
+[package]
+name = "bundid-verzeichnis"
+version = "3.0.0"
+edition = "2021"
+description = "Unofficial, bilingual directory of German online services where you can log in with BundID (a Nyx app)"
+license = "MIT"
+repository = "https://github.com/baeumann/bundid-verzeichnis"
+readme = "README.md"
+publish = false
+
+[[bin]]
+name = "bundid-verzeichnis"
+path = "src/main.rs"
+
+[dependencies]
+# Nyx is a Rust framework now and is not published on crates.io: it comes from its Git repository.
+# Cargo.lock pins the exact commit; update it with `cargo update -p nyx-rust`.
+nyx = { package = "nyx-rust", git = "https://github.com/baeumann/nyx", branch = "main" }
+indexmap = { version = "2", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tower = { version = "0.5", features = ["util"] }
+regex = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
