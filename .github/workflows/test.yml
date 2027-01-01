@@ -1,6 +1,6 @@
 name: Tests
 
-# Formatting, lints and the tests on Linux; the tests also run on Windows and macOS.
+# Formatting, lints and the tests on Linux; the tests also run on Windows.
 # Nyx is a Git dependency.  While the nyx repository is private, add a repository secret NYX_TOKEN
 # (a token that can read it); without the secret nothing changes.
 on:
@@ -20,16 +20,13 @@ jobs:
   test:
     name: Test (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
-    # The hosted macOS runners are sometimes not available; that must not turn the whole run red.
-    continue-on-error: ${{ matrix.experimental }}
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { os: ubuntu-latest,  experimental: false }
-          - { os: windows-latest, experimental: false }
-          - { os: macos-latest,   experimental: true }
+        # No macOS here: GitHub often has no macOS runner, and a job that never gets one turns the whole run red,
+        # even with continue-on-error. The release workflow still builds a macOS program, after publishing.
+        os: [ubuntu-latest, windows-latest]
     steps:
       - uses: actions/checkout@v5
       - name: Let Cargo read a private nyx repository (only when the secret NYX_TOKEN is set)

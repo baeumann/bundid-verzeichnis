@@ -3,3 +3,6 @@
 *.db-*
 *.pem
 *.key
+dist/
+__pycache__/
+.nyx_secret

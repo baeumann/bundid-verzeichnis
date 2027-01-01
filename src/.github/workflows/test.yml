@@ -1,0 +1,51 @@
+name: Tests
+
+# Formatting, lints and the tests on Linux; the tests also run on Windows.
+# Nyx is a Git dependency.  While the nyx repository is private, add a repository secret NYX_TOKEN
+# (a token that can read it); without the secret nothing changes.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        # No macOS here: GitHub often has no macOS runner, and a job that never gets one turns the whole run red,
+        # even with continue-on-error. The release workflow still builds a macOS program, after publishing.
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Let Cargo read a private nyx repository (only when the secret NYX_TOKEN is set)
+        shell: bash
+        env:
+          NYX_TOKEN: ${{ secrets.NYX_TOKEN }}
+        run: |
+          if [ -n "$NYX_TOKEN" ]; then
+            git config --global url."https://x-access-token:${NYX_TOKEN}@github.com/".insteadOf "https://github.com/"
+          fi
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo fmt --all -- --check
+      - name: Clippy
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Test
+        run: cargo test --locked

@@ -158,12 +158,13 @@ The tests call the real router in-process, so no port is needed. They cover the 
 both languages, every text key used by a page exists), every page in both languages, search and filters, the JSON API,
 404s, the cookies, security headers, escaping of user input, "no inline script or style", "every external link is
 safe", the city ranking against the written rules, and the honesty statements. GitHub Actions runs formatting
-(`cargo fmt`), lints (`cargo clippy -D warnings`) and the tests on Linux, Windows and macOS (`test.yml`).
+(`cargo fmt`), lints (`cargo clippy -D warnings`) and the tests on Linux and Windows (`test.yml`).
 
 ## Release
 
-`release.yml` builds, tests and starts the program on Linux, Windows and macOS and publishes the archives with a
-`SHA256SUMS` file. The tag must be `v` + the version in `Cargo.toml`:
+`release.yml` builds, tests and starts the program on Linux and Windows and publishes the archives with a
+`SHA256SUMS` file. The macOS (Intel) program is added to the release afterwards, if GitHub has a runner for it.
+The tag must be `v` (or `v.`) + the version in `Cargo.toml`:
 
     grep -m1 '^version' Cargo.toml     # version = "3.0.0"  ->  tag v3.0.0
     git tag v3.0.0 && git push origin v3.0.0
